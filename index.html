@@ -88,12 +88,13 @@ section[lang=zh-Hant]{font-family:"Noto Sans TC","Noto Sans KR",system-ui,sans-s
 @media(max-width:600px){.langbar{justify-content:center;gap:2px;padding:6px 4px}.langbar button{padding:5px 8px;font-size:12px}}
 .cls{max-width:820px;margin:0 auto 26px;padding:12px 12px 14px;border:1px solid var(--line);border-radius:20px;background:color-mix(in srgb,var(--sky2) 60%,transparent);scroll-margin-top:56px}.cls>.guide{margin-bottom:10px}.cls>.guide:last-child{margin-bottom:0}.clsh{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:900;margin:2px 4px 12px;line-height:1.3}.clsico{width:38px;height:38px;border-radius:11px;background:var(--sky);color:#fff;display:grid;place-items:center;flex:none}nav.cnav{display:grid;gap:8px}.nlab img{flex:none}.cls .gcls{display:none}nav.cnav{grid-template-columns:max-content 1fr;column-gap:10px}.nrow{display:contents}.nchips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.nrow a.nlab{background:transparent;color:#fff;box-shadow:none;padding:4px 0;min-height:44px;gap:6px;font-size:13px}.nrow a.nlab:hover,.nrow a.nlab:focus-visible{background:transparent;text-decoration:underline}@media(max-width:600px){nav.cnav{grid-template-columns:1fr}.nrow a.nlab{min-height:28px;margin-top:4px}.cls{padding:8px 8px 10px}}
 .guide{scroll-margin-top:56px}
-.hpic{position:absolute;inset:0 0 0 auto;width:min(70%,900px);background:var(--hp,none) center 30%/cover no-repeat;opacity:0;transition:opacity .3s;pointer-events:none;-webkit-mask-image:linear-gradient(to right,transparent,#000 40%);mask-image:linear-gradient(to right,transparent,#000 40%)}header>.wrap{z-index:1}@media(hover:hover){header:has(.nrow[data-k=frost]:hover) .hpic{--hp:url(img/bg_frost.webp);opacity:.75}header:has(.nrow[data-k=beat]:hover) .hpic{--hp:url(img/bg_beat.webp);opacity:.75}header:has(.nrow[data-k=twin]:hover) .hpic{--hp:url(img/bg_twin.webp);opacity:.75}header:has(.nrow[data-k=storm]:hover) .hpic{--hp:url(img/bg_storm.webp);opacity:.75}header:has(.nrow[data-k=verdant]:hover) .hpic{--hp:url(img/bg_verdant.webp);opacity:.75}header:has(.nrow[data-k=wind]:hover) .hpic{--hp:url(img/bg_wind.webp);opacity:.75}header:has(.nrow[data-k=heavy]:hover) .hpic{--hp:url(img/bg_heavy.webp);opacity:.75}header:has(.nrow[data-k=marks]:hover) .hpic{--hp:url(img/bg_marks.webp);opacity:.75}}
+.hpic{position:absolute;inset:0 0 0 auto;width:min(70%,900px);background:var(--hp,none) center 30%/cover no-repeat;opacity:0;transition:opacity .3s;pointer-events:none;-webkit-mask-image:linear-gradient(to right,transparent,#000 40%);mask-image:linear-gradient(to right,transparent,#000 40%)}header>.wrap{z-index:1}@media(hover:hover){header:has(.nrow[data-k=frost]:hover) .hpic{--hp:url(img/bg_frost.webp);opacity:.75}header:has(.nrow[data-k=beat]:hover) .hpic{--hp:url(img/bg_beat.webp);opacity:.75}header:has(.nrow[data-k=twin]:hover) .hpic{--hp:url(img/bg_twin.webp);opacity:.75}header:has(.nrow[data-k=storm]:hover) .hpic{--hp:url(img/bg_storm.webp);opacity:.75}header:has(.nrow[data-k=verdant]:hover) .hpic{--hp:url(img/bg_verdant.webp);opacity:.75}header:has(.nrow[data-k=wind]:hover) .hpic{--hp:url(img/bg_wind.webp);opacity:.75}header:has(.nrow[data-k=heavy]:hover) .hpic{--hp:url(img/bg_heavy.webp);opacity:.75}
+header:has(.nrow[data-k=shield]:hover) .hpic{--hp:url(img/bg_shield.webp);opacity:.75}header:has(.nrow[data-k=marks]:hover) .hpic{--hp:url(img/bg_marks.webp);opacity:.75}}
 </style>
 </head>
 <body>
 <div class="langbar" role="group" aria-label="Language"><button type="button" data-set="ko">한국어</button><button type="button" data-set="ja">日本語</button><button type="button" data-set="zhTW">繁體中文</button><button type="button" data-set="en">English</button></div>
-<section class="lang" data-lang="ko" lang="ko" hidden><header><div class="hpic" aria-hidden="true"></div><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><circle cx="120" cy="80" r="46"/><circle cx="70" cy="110" r="34"/><circle cx="160" cy="118" r="30"/><rect x="60" y="110" width="110" height="38" rx="19"/></g></svg><div class="wrap"><h1>블루 프로토콜: 스타 레조넌스<br>S4 직업 공략 번역 모음</h1><p class="lead">해외 커뮤니티 공략을 한국 서버 용어로 번역·정리했어요. 직업을 누르면 펼쳐지고, 챕터를 누르면 내용이 보여요.</p><nav class="cnav"><div class="nrow" data-k="frost"><a class="nlab" href="#cls-frost-ko"><img src="img/cls_frost.webp" alt="" width="20" height="20">프로스트메이지</a><span class="nchips"><a href="#frost-ko" class="">얼창<span class="ncnt">×2</span></a><a href="#frostbeam-ko" class="">얼빔</a></span></div><div class="nrow" data-k="beat"><a class="nlab" href="#cls-beat-ko"><img src="img/cls_beat.webp" alt="" width="20" height="20">비트퍼포머</a><span class="nchips"><a href="#concerto-ko" class="">협주<span class="ncnt">×2</span></a><a href="#disso-ko" class="">음파</a></span></div><div class="nrow" data-k="twin"><a class="nlab" href="#cls-twin-ko"><img src="img/cls_twin.webp" alt="" width="20" height="20">트윈스트라이커</a><span class="nchips"><a href="#formless-ko" class="">무상</a><a href="#crimson-ko" class="">적홍</a></span></div><div class="nrow" data-k="storm"><a class="nlab" href="#cls-storm-ko"><img src="img/cls_storm.webp" alt="" width="20" height="20">스톰블레이드</a><span class="nchips"><a href="#moon-ko" class="">월광<span class="ncnt">×2</span></a><a href="#iaido-ko" class="">발도</a></span></div><div class="nrow" data-k="verdant"><a class="nlab" href="#cls-verdant-ko"><img src="img/cls_verdant.webp" alt="" width="20" height="20">실반오라클</a><span class="nchips"><a href="#smite-ko" class="">숲의 심판<span class="ncnt">×2</span></a><a href="#lifebind-ko" class="">숲의 치유<span class="ncnt">×2</span></a></span></div><div class="nrow" data-k="wind"><a class="nlab" href="#cls-wind-ko"><img src="img/cls_wind.webp" alt="" width="20" height="20">윈드나이트</a><span class="nchips"><a href="#skyward-ko" class="">난무</a><a href="#vanguard-ko" class="">질풍</a></span></div><div class="nrow" data-k="heavy"><a class="nlab" href="#cls-heavy-ko"><img src="img/cls_heavy.webp" alt="" width="20" height="20">헤비가디언</a><span class="nchips"><a href="#earthforth-ko" class="">암방</a></span></div><div class="nrow" data-k="marks"><a class="nlab" href="#cls-marks-ko"><img src="img/cls_marks.webp" alt="" width="20" height="20">디바인아처</a><span class="nchips"><a href="#falcon-ko" class="">매활<span class="ncnt">×2</span></a><a href="#wild-ko" class="">늑활</a></span></div></nav></div></header><main><section class="cls" id="cls-frost-ko"><h2 class="clsh"><span class="clsico"><img src="img/cls_frost.webp" alt="" width="28" height="28"></span>프로스트메이지</h2>
+<section class="lang" data-lang="ko" lang="ko" hidden><header><div class="hpic" aria-hidden="true"></div><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><circle cx="120" cy="80" r="46"/><circle cx="70" cy="110" r="34"/><circle cx="160" cy="118" r="30"/><rect x="60" y="110" width="110" height="38" rx="19"/></g></svg><div class="wrap"><h1>블루 프로토콜: 스타 레조넌스<br>S4 직업 공략 번역 모음</h1><p class="lead">해외 커뮤니티 공략을 한국 서버 용어로 번역·정리했어요. 직업을 누르면 펼쳐지고, 챕터를 누르면 내용이 보여요.</p><nav class="cnav"><div class="nrow" data-k="frost"><a class="nlab" href="#cls-frost-ko"><img src="img/cls_frost.webp" alt="" width="20" height="20">프로스트메이지</a><span class="nchips"><a href="#frost-ko" class="">얼창<span class="ncnt">×2</span></a><a href="#frostbeam-ko" class="">얼빔</a></span></div><div class="nrow" data-k="beat"><a class="nlab" href="#cls-beat-ko"><img src="img/cls_beat.webp" alt="" width="20" height="20">비트퍼포머</a><span class="nchips"><a href="#concerto-ko" class="">협주<span class="ncnt">×2</span></a><a href="#disso-ko" class="">음파</a></span></div><div class="nrow" data-k="twin"><a class="nlab" href="#cls-twin-ko"><img src="img/cls_twin.webp" alt="" width="20" height="20">트윈스트라이커</a><span class="nchips"><a href="#formless-ko" class="">무상</a><a href="#crimson-ko" class="">적홍</a></span></div><div class="nrow" data-k="storm"><a class="nlab" href="#cls-storm-ko"><img src="img/cls_storm.webp" alt="" width="20" height="20">스톰블레이드</a><span class="nchips"><a href="#moon-ko" class="">월광<span class="ncnt">×2</span></a><a href="#iaido-ko" class="">발도</a></span></div><div class="nrow" data-k="verdant"><a class="nlab" href="#cls-verdant-ko"><img src="img/cls_verdant.webp" alt="" width="20" height="20">실반오라클</a><span class="nchips"><a href="#smite-ko" class="">숲의 심판<span class="ncnt">×2</span></a><a href="#lifebind-ko" class="">숲의 치유<span class="ncnt">×2</span></a></span></div><div class="nrow" data-k="wind"><a class="nlab" href="#cls-wind-ko"><img src="img/cls_wind.webp" alt="" width="20" height="20">윈드나이트</a><span class="nchips"><a href="#skyward-ko" class="">난무</a><a href="#vanguard-ko" class="">질풍</a></span></div><div class="nrow" data-k="heavy"><a class="nlab" href="#cls-heavy-ko"><img src="img/cls_heavy.webp" alt="" width="20" height="20">헤비가디언</a><span class="nchips"><a href="#earthforth-ko" class="">암방</a></span></div><div class="nrow" data-k="shield"><a class="nlab" href="#cls-shield-ko"><img src="img/cls_shield.webp" alt="" width="20" height="20">실드나이트</a><span class="nchips"><a href="#radiant-ko" class="">광휘의 축복</a></span></div><div class="nrow" data-k="marks"><a class="nlab" href="#cls-marks-ko"><img src="img/cls_marks.webp" alt="" width="20" height="20">디바인아처</a><span class="nchips"><a href="#falcon-ko" class="">매활<span class="ncnt">×2</span></a><a href="#wild-ko" class="">늑활</a></span></div></nav></div></header><main><section class="cls" id="cls-frost-ko"><h2 class="clsh"><span class="clsico"><img src="img/cls_frost.webp" alt="" width="28" height="28"></span>프로스트메이지</h2>
 <details class="guide" id="frost-ko"><summary><span class="gname">얼창</span><span class="gcls">프로스트메이지</span><span class="gcount">8장</span><span class="gby">by ear123</span><span class="gsrv">Global</span><span class="gver">12/3판 <span>(12/07)</span></span></summary><div class="gbody"><p class="credit">원문: <a href="https://docs.google.com/document/d/1qU7JklDV8-gIsovIdkoDmABx4ciAXgyiyfj0dn6dIgU/edit?tab=t.4wvaxrbtqbe9#heading=h.ncmvveax3eg8" target="_blank" rel="noopener">ear123 ↗</a></p><details class="ch"><summary><span class="no">1</span>원페이지요약</summary><div class="ch-body"><h1 id="아이시클피디아--얼창스피어-계열-공략">아이시클피디아 — 얼창(스피어 계열) 공략</h1>
 <p class="sub">원작: ear123 (The Iciclepedia) · 한국어 번역판 · S4 기준</p>
 
@@ -8039,6 +8040,219 @@ S3에서는 진실 인자로 능력치 공명 과부하 유지율을 아주 높�
 </ul>
 </div></details></div></details>
 </section>
+<section class="cls" id="cls-shield-ko"><h2 class="clsh"><span class="clsico"><img src="img/cls_shield.webp" alt="" width="28" height="28"></span>실드나이트</h2>
+<details class="guide" id="radiant-ko"><summary><span class="gname">광휘의 축복</span><span class="gcls">실드나이트</span><span class="gcount">7장</span><span class="gby">by 欧派</span><span class="gsrv cn">CN</span><span class="gver">S4 360</span></summary><div class="gbody"><p class="credit">원문: <a href="https://xhgm-mmm.cn/" target="_blank" rel="noopener">欧派 ↗</a> (게시: 缪缪缪)</p><details class="ch"><summary><span class="no">1</span>능력치 배분</summary><div class="ch-body"><h1 id="r-360-장비-광휘의-축복-공략-by-欧派-ko">360 장비 광휘의 축복 공략 by 欧派</h1>
+<p class="sub">중국 서버 공략이에요. 능력치 배분표·중급 노드 효과·옵션 계산표만 번역했고, 나머지 게임 화면은 원본 그대로예요</p>
+<ul>
+<li>원작자 B站: <a href="https://space.bilibili.com/407098223" target="_blank" rel="noopener">https://space.bilibili.com/407098223</a> · ID: セツナは未来をつかむ (세츠나는 미래를 붙잡는다)</li>
+<li>안녕하세요, 派예요. 이번엔 360 장비 광휘의 축복의 육성 공략과 주의할 점을 가져왔어요</li>
+</ul>
+<h2 id="r-능력치-배분-ko">능력치 배분</h2>
+<ul>
+<li>능력치 배분표 원본: <a href="https://pan.quark.cn/s/ac092fd209dd?pwd=zqbn" target="_blank" rel="noopener">https://pan.quark.cn/s/ac092fd209dd?pwd=zqbn</a> (추출 코드 zqbn)</li>
+<div style="overflow-x:auto"><table><thead><tr><th>부위</th><th>보라 옵션</th><th>장비 능력치</th><th>재련</th><th>인장</th><th>힘 계열 미출현</th></tr></thead><tbody><tr><td>무기</td><td>370 빨간 무기</td><td>속공 35000 · 숙련 35000</td><td>–</td><td>–</td><td>–</td></tr><tr><td>투구</td><td>370 세트</td><td>속공 14875 · 숙련 14875</td><td>숙련 4050</td><td>숙련 4040 · 만능 3520</td><td>–</td></tr><tr><td>갑옷</td><td>370 세트</td><td>속공 14875 · 숙련 14875</td><td>숙련 4050</td><td>숙련 4040 · 만능 3520</td><td>–</td></tr><tr><td>장갑</td><td>370 세트</td><td>속공 14875 · 숙련 14875</td><td>숙련 4050</td><td>숙련 4040 · 만능 3520</td><td>–</td></tr><tr><td>신발</td><td>370 세트</td><td>속공 14875 · 숙련 14875</td><td>숙련 4050</td><td>숙련 4040 · 만능 3520</td><td>–</td></tr><tr><td>귀걸이</td><td>–</td><td>속공 13500 · 만능 6750</td><td>숙련 4050</td><td>–</td><td>숙련</td></tr><tr><td>목걸이</td><td>–</td><td>숙련 13500 · 만능 6750</td><td>숙련 4050</td><td>–</td><td>속공</td></tr><tr><td>반지</td><td>–</td><td>숙련 13500 · 속공 6750</td><td>숙련 4050</td><td>–</td><td>행운</td></tr><tr><td>팔찌(왼쪽)</td><td>370 세트</td><td>속공 14875 · 숙련 14875</td><td>숙련 4050</td><td>숙련 3000 · 만능 2480</td><td>–</td></tr><tr><td>팔찌(오른쪽)</td><td>370 세트</td><td>속공 14875 · 숙련 14875</td><td>숙련 4050</td><td>숙련 3000 · 만능 2480</td><td>–</td></tr><tr><td>탈리스만</td><td>–</td><td>숙련 13500 · 속공 6750</td><td>숙련 4050</td><td>숙련 3000 · 만능 2480</td><td>만능</td></tr></tbody></table></div>
+</ul>
+<div style="overflow-x:auto"><table><thead><tr><th>능력치</th><th>장비 고정값</th><th>고정 추가</th><th>% 곱연산</th><th>고정값 최종 %</th><th>% 합연산</th><th>기본 능력치</th><th>패널 능력치</th></tr></thead><tbody><tr><td>치명타</td><td>0</td><td>0</td><td>0.00%</td><td>0.00%</td><td>0.00%</td><td>5.00%</td><td>5.00%</td></tr><tr><td>속공</td><td>151250</td><td>0</td><td>0.00%</td><td>43.04%</td><td>0.00%</td><td>0.00%</td><td>43.04%</td></tr><tr><td>행운</td><td>0</td><td>0</td><td>0.00%</td><td>0.00%</td><td>0.00%</td><td>5.00%</td><td>5.00%</td></tr><tr><td>숙련</td><td>230410</td><td>0</td><td>0.00%</td><td>53.51%</td><td>0.00%</td><td>6.00%</td><td>59.51%</td></tr><tr><td>만능</td><td>35020</td><td>0</td><td>0.00%</td><td>23.82%</td><td>0.00%</td><td>0.00%</td><td>23.82%</td></tr></tbody></table></div>
+<h2 id="r-능력치-방향-ko">능력치 방향</h2>
+<ul>
+<li><strong>숙련 (라이트포지드 배리어 체력 증가 효과 상승):</strong> 360 장비 광휘의 축복은 주로 큰 숙련을 쌓아요. 6부위 세트는 전부 속공·숙련, 장신구 4개는 되도록 숙련 큰 수치·속공 작은 수치. 없으면 속공 큰 수치·만능 작은 수치, 또는 숙련 큰 수치·만능 작은 수치</li>
+<li><strong>속공 (칙령 회복 시간·로테이션 단축):</strong> 260 장비보다 360 장비는 속공이 약 3% 올라요. 냉혹한 정벌을 켜지 않았을 때 칙령 회복 시간은 5.37초, 냉혹한 정벌을 켜고 용감무쌍 10스택까지 치면 3.26초, 생명 파동(+10% 속공)을 들면 3.06초예요</li>
+<li>정말 속공을 쌓기 싫어도, 솔직히 다른 데 줄 능력치가 없어요. 나중에 브레이크 담당이 되는 것과 초기 칙령 회복 시간의 여유를 생각하면, 얌전히 속공을 쌓는 게 나아요</li>
+<li><strong>만능:</strong> 인장이 공짜로 주는 능력치예요. 대미지 감면엔 거의 영향이 없어서 일부러 쌓을 필요 없어요</li>
+<li><strong>보라 옵션 (상급 옵션):</strong> 보통 공격 속도, 물리 공격력을 쌓아요. 브레이크가 필요할 때만 브레이크 효율을 조정하세요. 주로 서리 오우거를 든 보스전에 영향이 있어요</li>
+<li>다만 브레이크 효율은 파티 로테이션에 맞춰 조정해야 해요. 높을수록 좋은 게 아닐 때도 있어요. 냉혹한 정벌이나 다른 스킬을 직접 조절하고, 위치를 바꾸고, 손을 멈추세요. <strong>브레이크를 미리 터뜨리지 마세요</strong></li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">2</span>특성</summary><div class="ch-body"><h2 id="r-특성-ko">특성</h2>
+<figure><img src="img/radiant_i22.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>ps: 개인적으로는 왼쪽 대미지 특성을 조금 남겨 두길 추천해요. 예를 들면 냉혹한 정벌 외부 폭발(냉혹함 환원), 심판 추격. 격려의 성가 기원심상을 좋아하면서 대미지 특성을 안 찍으면 OT(어그로 뺏김)가 아주 쉽게 나요</li>
+<li>특성 방향: S4 광휘의 축복은 오른쪽 신성 인장 루트를 골라요. 찍는 법은 위와 같아요. 신성 인장은 S4 광휘의 축복 4부위 세트 효과를 발동해서 대미지 감면을 줘요</li>
+<li>광휘의 축복 특성은 크게 바뀐 게 없어서 더 설명하지 않을게요. 그림대로 찍으면 돼요</li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">3</span>기원심상</summary><div class="ch-body"><h2 id="r-1-첫-추천은-당연히-환멸-붕괴-ko">1. 첫 추천은 당연히 환멸 붕괴</h2>
+<figure><img src="img/radiant_i25.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>장점:</strong> 환멸 붕괴는 시동이 빠르고 대미지도 빨리 나와요. 기원 대미지 감면 10%가 바로 붙고 OT도 잘 안 나요. 던전 중간이든 보스전이든 고를 수 있고, 특히 많이 움직이는 환경에선 이게 정답이에요</li>
+<li><strong>단점:</strong> 대미지 상한이 낮아서 제자리 환경에선 끓어오르는 전의만 못해요. 지원 능력도 없어서 격려의 성가만 못해요. 작은 노드 효과도 그저 그래요</li>
+</ul>
+<h2 id="r-2-제자리-환경은-끓어오르는-전의-ko">2. 제자리 환경은 끓어오르는 전의</h2>
+<figure><img src="img/radiant_i26.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>장점:</strong> 스택을 다 채우면 기원 대미지 감면 최대 12%, 적 공격력 6% 감소, 최대 체력 18%를 줘요. 작은 노드 효과도 꽤 좋고 대미지 상한도 높아요</li>
+<li><strong>단점:</strong> 스택을 쌓아야 해요. 가장 빨라도 5~6초에 1스택이고, 회피나 이동하면 스택이 떨어져요. 다 쌓는 데 시간이 많이 걸려요. 많이 움직이는 환경에선 쓰지 않는 게 좋고, 보통 보스를 제자리에서 칠 때만 들어요</li>
+</ul>
+<h2 id="r-3-파티-지원은-격려의-성가-ko">3. 파티 지원은 격려의 성가</h2>
+<figure><img src="img/radiant_i29.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>장점:</strong> 파티를 지원할 수 있어요. 기본 효과(격려) + 강화(송가 증폭) + 작은 노드(파갑의 찬가)를 합치면 파티원에게 기원 대미지 9.05%를 줘요. 사망 면역(영혼 수호의 선율)도 찍을 수 있어서 파티 지원엔 최고예요</li>
+<li><strong>단점:</strong> 솔직히 별로 추천하고 싶지 않아요. S4에선 탱커에게 고정 대미지가 없으면 던전 중간에 OT가 아주 쉽게 나요 (큰 기갑 중장갑 한번 겪어 보세요). 고정 대미지 특성을 안 좋아하는 사람은 더 그래요</li>
+<li>힐러와 얘기해 보세요. 힐러가 격려의 성가를 안 들면 드세요. 힐러가 들고 있는데 나도 들고 싶다면 작은 노드(파갑의 찬가)만 의미가 있어서 파티원에게 기원 대미지 5%만 줘요. 다른 노드 효과는 없는 거나 마찬가지예요</li>
+<li>결국 격려의 성가를 들지는 파티원에 달렸어요</li>
+</ul>
+<h2 id="r-잡담-ko">잡담</h2>
+<ul>
+<li>S4 기획자가 탱커에게 고정 대미지를 조금은 주고 싶은데, 너무 높게는 주기 싫었던 게 보여요. 그래서 탱커의 고정 대미지, 받는 대미지 비율, 위협 수치를 미친 듯이 손봤죠. 시즌 기원심상도 엉망진창으로 바뀌어서 이도 저도 아니에요</li>
+<li>고정 대미지를 넣으려면 스택을 쌓아야 하고, 격려로 지원만 하려 해도 작은 노드는 더 별로예요. 제가 보기엔 참 묘해요. 탱커 대미지가 너무 낮아서 던전 중간 OT가 심하니까 기획자가 갈팡질팡하는 거겠죠</li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">4</span>인자 분석</summary><div class="ch-body"><h2 id="r-인자-중급-노드-효과-ko">인자 중급 노드 효과</h2>
+<figure><img src="img/radiant_node_ko.webp" loading="lazy" alt=""></figure>
+<h2 id="r-1-실드-나이트-영감-인자-x6-g3-ko">1. 실드 나이트 영감 인자 X6·G3</h2>
+<figure><img src="img/radiant_i34.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>결의의 빛 +1. 얼마나 오래 함께했는지 모르겠어요. 던전 중간 몹몰이든 광휘의 축복 자체 로테이션이든 아주 쓸 만한 인자예요</li>
+</ul>
+<h2 id="r-2-안정-인자-x4-g3-ko">2. 안정 인자 X4·G3</h2>
+<figure><img src="img/radiant_i35.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i36.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>맞을 때마다 스택이 쌓여 최대 12% 대미지 감면을 줘요. 스택 쌓기가 싫으면 안정 인자 X1·G3을 들어도 돼요. 가까울수록 감면이 높아서 최대 8%를 줘요</li>
+</ul>
+<h2 id="r-3-실드-나이트-안정-인자-x1-g3-x2-g3-ko">3. 실드 나이트 안정 인자 X1·G3 / X2·G3</h2>
+<figure><img src="img/radiant_i39.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i40.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>X1</strong>은 모든 환경에 맞고 범용성이 아주 높아요. 예: 1) 시작할 때 광명의 방패 꽉 채우기 2) 힐러가 감면을 많이 줘서 광명의 방패를 쌓을 기회가 있을 때 3) 아군 쉴드 안에 있거나, 역할 스킬·감면 스킬을 다 켰을 때 4) 결의의 빛을 켤 때 등. 뭘 들지 모르겠으면 X1을 들면 틀림없어요</li>
+<li><strong>X2</strong>는 감면을 많이 주지만, 광명의 방패가 사라졌을 때만 주고 지속 시간도 짧아요. 실전에서 광휘의 축복은 방패가 계속 사라졌다 돌아왔다 하지 않아요</li>
+<li>광휘의 축복의 광명의 방패는 폭딜 타이밍(예: 감면을 다 쓸 때)에 쌓을 수 있어요. 쌓이는 속도는 느리지만 분명히 쌓여요. 그래서 X2를 들지는 솔직히 자기 조작에 달렸어요 (어쨌든 저는 감면 5.4%를 손해 보더라도 범용성 높은 X1을 들어요)</li>
+</ul>
+<h2 id="r-4-실드-나이트-특이점-인자-x3-g3-x4-g3-ko">4. 실드 나이트 특이점 인자 X3·G3 / X4·G3</h2>
+<figure><img src="img/radiant_i41.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i42.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>결의 ×1.5 인자를 들려면 결의 감면 비율과 결의 전에 받는 대미지를 계산해야 해요. 결의 전에 받는 대미지가 너무 낮으면 (결의를 못 뚫거나 크게 못 뚫는 두 경우) 결의 ×1.5 인자는 오히려 손해예요. 그래도 고난도 던전엔 필수예요</li>
+<li><strong>물몸 인자(특이점 인자 X4)는 정말 위험해요, 여러분.</strong> 받는 대미지 +50%가 일반 대미지 감면 구간에 들어가서 받는 대미지 배율을 크게 바꿔요</li>
+<li>제 대략적인 계산으로는 이 인자를 들면 받는 대미지가 70.42% 늘어요. (일반 대미지 감면 구간이 29%에서 −21%가 돼요. 몬스터 공격력이 100이면 원래 71을 받던 게 121을 받아요. 50/71 = 70.42%를 더 받는 거라, 설명에 적힌 50%가 아니에요)</li>
+<li>물몸 인자는 버틸 수 있을 때 드세요. 대미지를 조금 보탤 수 있어요</li>
+<li>ps: 탱커는 다들 미친 듯이 딜하고 싶은 마음이 있죠</li>
+</ul>
+<figure><img src="img/radiant_i30.webp" loading="lazy" alt=""></figure>
+<h2 id="r-5-실드-나이트-영감-인자-x7-g3-x5-g3-x8-g3-ko">5. 실드 나이트 영감 인자 X7·G3 / X5·G3 / X8·G3</h2>
+<figure><img src="img/radiant_i45.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i46.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i47.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>X7:</strong> 신성한 빛 환형 참격을 들면 선봉 추격에 칼빛 2줄이 붙어서 원래 2타가 4타가 돼요. 보기에 꽤 멋져요</li>
+<li><strong>X5:</strong> 자동 성스러운 검 인자는 지금 버그가 있어서 아무 효과도 안 붙어요. 나중에 고쳐지면 들어도 돼요</li>
+<li><strong>X8:</strong> 큰 디바인 서클 어때요? (큰 디바인 서클을 쓰고 나서 파티 음성: "내 디바인 서클 크지 않아?" 파티원: "뭐래.")</li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">5</span>인자 옵션 장착</summary><div class="ch-body"><h2 id="r-능력치-영흔-ko">능력치 영흔</h2>
+<figure><img src="img/radiant_dr_ko.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>능력치 영흔 10칸에는 전부 <strong>"기원 대미지 감면 +1.67%"</strong>를 넣어요</li>
+<li>"+10% 숙련 −6% 행운"도, "체력 +2.5%"도 필요 없어요. 생각 없이 기원 대미지 감면을 꽉 채우면 돼요</li>
+<li>(관심 있으면 광휘의 축복 옵션 수익표에 직접 숫자를 넣어 보세요)</li>
+<li>광휘의 축복 옵션 수익표 원본: <a href="https://pan.quark.cn/s/06ab562453ee?pwd=juk5" target="_blank" rel="noopener">https://pan.quark.cn/s/06ab562453ee?pwd=juk5</a> (추출 코드 juk5)</li>
+</ul>
+<h3 id="r-광휘의-축복-성유물-옵션-수익-계산-시즌-대미지-감면-체력-옵션-ko">광휘의 축복 영흔 옵션 수익 계산 (시즌 대미지 감면·체력 옵션)</h3>
+<div style="overflow-x:auto"><table><thead><tr><th>기본 체력</th><th>빨간 무기 보너스</th><th>특성 보너스</th><th>모듈 보너스</th><th>옵션 보너스</th><th>체력 총 보너스</th><th>평소 체력</th><th>숙련</th><th>라이트포지드 배리어 증가율 (숙련 1%당 3%)</th><th>배리어 1층 최종 체력 보너스 (기본 2%)</th><th>배리어 층수 (최대 12)</th><th>현재 배리어가 주는 최종 체력</th><th>최종 체력</th><th>옵션 없는 최종 체력</th><th>옵션이 주는 체력</th><th>결의 14% 감면으로 환산</th><th>결의 21% 감면으로 환산</th></tr></thead><tbody><tr><td>650000</td><td>15.00%</td><td>12.00%</td><td>3.00%</td><td>0.00%</td><td>30.00%</td><td>845000</td><td>60.00%</td><td>180%</td><td>5.600%</td><td>12</td><td>67.20%</td><td>1412840</td><td>1412840</td><td>0</td><td>0</td><td>0</td></tr><tr><td>650000</td><td>15.00%</td><td>12.00%</td><td>3.00%</td><td><strong>25.00%</strong></td><td>55.00%</td><td>1007500</td><td>60.00%</td><td>180%</td><td>5.600%</td><td>12</td><td>67.20%</td><td>1684540</td><td>1412840</td><td><strong>271700</strong></td><td><strong>38038</strong></td><td><strong>57057</strong></td></tr></tbody></table></div>
+<ul>
+<li>모듈 보너스: 원래는 4%인데, 여기선 계산하기 쉽게 5레벨 모듈로 잡았어요</li>
+<li>인자 옵션의 체력 보너스는 빨간 무기·특성·모듈과 합연산이에요. 예: 빨간 무기 15% + 특성 12% + 모듈 3% + 옵션 25%</li>
+<li>체력 옵션 보너스가 37% 이상이어야 결의 EHP가 16.7% 시즌 대미지 감면 옵션보다 높아져요. 하지만 지금 금색은 체력 25%뿐이에요</li>
+</ul>
+<h3 id="r-결의의-빛과-특이점-인자-체력-200만-ko">결의의 빛과 특이점 인자 (체력 200만)</h3>
+<div style="overflow-x:auto"><table><thead><tr><th>체력</th><th>결의의 빛 감면 비율</th><th>결의의 빛 감면 고정값</th><th>결의 전 받는 대미지</th><th>최종 받는 대미지</th></tr></thead><tbody><tr><td>2000000</td><td>14%</td><td>280000</td><td>350000</td><td>70000</td></tr><tr><td>2000000</td><td>21%</td><td>420000</td><td>350000</td><td>70000</td></tr></tbody></table></div>
+<ul>
+<li>1. 대미지 < 35만: 인자 없는 쪽이 나아요 (고정 감면 28만 > 최소 보장)</li>
+<li>2. 대미지 > 35만: 인자 있는 쪽이 나아요 (최소 20% 받음 < 고정 감면)</li>
+<li>3. 35만 = 28만 ÷ (1 − 20%). 인자 없을 때 받는 대미지 = 인자 있을 때 최소 보장 대미지가 되는 분기점</li>
+<li>4. 52.5만 = 42만 ÷ (1 − 20%). 인자 있을 때 이론 감면 = 최소 보장 대미지가 되는 분기점</li>
+<li>370 장비로 체력 200만이 된다고 치면, 1.5배 결의 인자를 들었을 때 결의 전에 한 방에 최대 52.5만까지 받을 수 있어요. 이걸 넘으면 여러 적을 상대할 때 직업을 바꾸거나, 숲의 치유를 부르거나, 그것도 안 되면 탱커를 그만두고 딜러로 가세요 (이미 결의가 크게 뚫린 상태예요). 솔직히 체력 200만은 못 찍을 것 같지만요</li>
+</ul>
+<h3 id="r-결의의-빛과-특이점-인자-체력-150만-ko">결의의 빛과 특이점 인자 (체력 150만)</h3>
+<div style="overflow-x:auto"><table><thead><tr><th>체력</th><th>결의의 빛 감면 비율</th><th>결의의 빛 감면 고정값</th><th>결의 전 받는 대미지</th><th>최종 받는 대미지</th></tr></thead><tbody><tr><td>1500000</td><td>14%</td><td>210000</td><td>262500</td><td>52500</td></tr><tr><td>1500000</td><td>21%</td><td>315000</td><td>262500</td><td>52500</td></tr></tbody></table></div>
+<ul>
+<li>1. 대미지 < 26.25만: 인자 없는 쪽이 나아요 (고정 감면 21만 > 최소 보장)</li>
+<li>2. 대미지 > 26.25만: 인자 있는 쪽이 나아요 (최소 20% 받음 < 고정 감면)</li>
+<li>3. 26.25만 = 21만 ÷ (1 − 20%). 인자 없을 때 받는 대미지 = 인자 있을 때 최소 보장 대미지가 되는 분기점</li>
+<li>4. 39.375만 = 31.5만 ÷ (1 − 20%). 인자 있을 때 이론 감면 = 최소 보장 대미지가 되는 분기점</li>
+<li>인자를 들면 어떤 경우든 결의 전 대미지의 최소 20%는 받아요</li>
+</ul>
+<h3 id="r-유효-체력-ehp-비교-ko">유효 체력 (EHP) 비교</h3>
+<p class="sub">기본 시즌 대미지 감면 시작값 31.6% (노드 10% + 인자 12% + 9.6%)</p>
+<div style="overflow-x:auto"><table><thead><tr><th>옵션</th><th>체력</th><th>결의 제외 유효 체력</th><th>결의 14% 감면값</th><th>결의 21% 감면값</th><th>실제 유효 체력 (결의 14%)</th><th>실제 유효 체력 (결의 21%)</th></tr></thead><tbody><tr><td>시즌 대미지 감면 16.7%</td><td>1412840</td><td>2732765.957</td><td>197797.6</td><td>296696.4</td><td><strong>2930563.557</strong></td><td><strong>3029462.357</strong></td></tr><tr><td>체력 25%</td><td>1684540</td><td>2462777.778</td><td>235835.6</td><td>353753.4</td><td><strong>2698613.378</strong></td><td><strong>2816531.178</strong></td></tr></tbody></table></div>
+<ul>
+<li>EHP = 체력 / (1 − 시즌 대미지 감면) + 결의 감면값. 한 방에 죽는 선이라고 이해하면 돼요</li>
+</ul>
+<h3 id="r-결론-ko">결론</h3>
+<ul>
+<li><strong>어떤 경우든 (옵션을 넣기 전 평소 체력이 얼마든) 시즌 대미지 감면 옵션이 체력 옵션보다 좋아요.</strong> 체력 옵션 보너스가 37% 이상이 아니라면요. 그게 되면 금색 체력 옵션 3.7%만큼 결의 EHP가 높아져요</li>
+<li>체력 옵션을 쌓으면 평소 체력이 보기 좋은 건 이해해요. 하지만 실제 수익은 시즌 대미지 감면 옵션에 한참 못 미쳐요. 게다가 1.5배 결의를 들면 결의 전 대미지의 최소 20%는 받으니, 이럴 땐 <strong>시즌 대미지 감면 옵션이 더 필요해요</strong></li>
+<li>((X×1.3×1.672)/(1−0.483)) + (X×1.3×1.672)×0.14 = ((X×1.55×1.672)/(1−0.316)) + (X×1.55×1.672)×0.14. <strong>유일한 해는 X = 0이에요</strong></li>
+<li>X는 기본 체력이에요. 옵션을 넣기 전 평소 체력이라고 이해해도 돼요 (정확히는 아니지만요)</li>
+<li>이 식은 "16.7% 시즌 대미지 감면 옵션"과 "25% 체력 옵션"의 수익이 완전히 같아지는 지점을 뜻해요</li>
+<li>즉 기본 체력이 얼마든 <strong>"16.7% 대미지 감면 옵션"의 수익이 항상 "25% 체력 옵션"보다 커요</strong></li>
+<li>ps: 기본 체력을 직접 바꿔 보며 표가 어떻게 변하는지 확인할 수 있어요</li>
+<li>ps: 사실 광휘의 축복은 <strong>결의를 켜지 않아도 한 방에 죽는 선이 꽤 높아요.</strong> 결의 전 유효 체력(시즌 대미지 감면 + 라이트포지드 배리어가 주는 체력)이 크기 때문이에요. 결의는 잦은 대미지를 막는 용도예요. 그래서 <strong>한 방 즉사기(거룡의 발톱 제외)</strong>는 결의를 켜든 안 켜든 상관없어요. 체력으로 버티는 거예요. 알겠죠?</li>
+</ul>
+<h3 id="r-받는-대미지-비교-ko">받는 대미지 비교</h3>
+<div style="overflow-x:auto"><table><thead><tr><th>옵션</th><th>처음 받는 대미지</th><th>받는 대미지 배율</th><th>결의 감면 (14%)</th><th>최종 받는 대미지</th><th>결의 21% 감면값</th><th>최종 받는 대미지</th></tr></thead><tbody><tr><td>시즌 대미지 감면 48.3% (16.7% 옵션), 체력 1412840</td><td>517,183.33</td><td>0.517</td><td>197797.6</td><td>69586.18161</td><td>296696.4</td><td>−29312.61839</td></tr><tr><td>시즌 대미지 감면 31.6% (25% 체력 옵션), 체력 1684540</td><td>517,183.33</td><td>0.684</td><td>235835.6</td><td>117917.7977</td><td>353753.4</td><td>−0.00228</td></tr></tbody></table></div>
+<ul>
+<li>결의 전 대미지의 20%를 무조건 받는 건 빼고 계산했어요. 그래도 시즌 대미지 감면 쪽이 받는 대미지가 항상 가장 낮아요</li>
+</ul>
+<h3 id="r-왜-이런-결론이-나올까-ko">왜 이런 결론이 나올까?</h3>
+<ul>
+<li>사실 간단해요. <strong>받는 대미지 배율</strong>을 잘 보세요. 하나는 0.517, 하나는 0.684예요</li>
+<li>시즌 대미지 감면은 <strong>받는 대미지 배율을 바꿔요 (곱셈)</strong>. 체력은 <strong>결의 감면만 바꿔요 (뺄셈)</strong></li>
+<li>지금은 <strong>곱셈 쪽 변동이 뺄셈보다 커서</strong>, 받는 대미지 배율을 바꾸는 쪽의 수익이 높아요. 알겠죠?</li>
+<li>(그럼 언제 뺄셈이 곱셈보다 클까요? 있긴 있어요. <strong>체력 +100%</strong>를 해 보세요. 아쉽게도 금색 체력은 최대 <strong>+25%</strong>라서 불가능해요)</li>
+<li>그리고 산적 호위대장, 화염 오우거 같은 걸 들면 어떻냐고 묻지 마세요. 옵션 수익과 무슨 상관인지 모르겠어요. <strong>들 거면 두 경우 다 똑같이 드는 거잖아요. 기본 체력도 다 같고요.</strong> 환산하면 양쪽에 똑같이 ×N이 붙어서 결국 약분돼요. 없는 거나 마찬가지예요</li>
+<li>지금 변수는 받는 대미지 배율과 결의 감면뿐이에요. 솔직히 이것도 이해가 안 되면 AI한테 물어보세요. 저도 더는 방법이 없어요</li>
+</ul>
+<h2 id="r-클래스-영흔-ko">클래스 영흔</h2>
+<figure><img src="img/radiant_i59.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i60.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i61.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>클래스 영흔 10칸은 아무거나 돼요. 지금은 영향이 없으니 전투력 높은 걸 고르면 돼요</li>
+<li>물몸 인자를 들 거면 성스러운 검, 안 들 거면 냉혹한 정벌이나 냉혹한 정벌 외부 폭발 배율이에요. 하지만 억지로 맞추는 건 추천하지 않아요</li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">6</span>모듈</summary><div class="ch-body"><h2 id="r-모듈-ko">모듈</h2>
+<figure><img src="img/radiant_i62.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>물리 저항과 마법 저항은 필수</strong>예요. 기본 모듈이라 맞추기도 쉬워요. 마법 저항은 인내·체력·마법 감소를, 물리 저항은 물리 감소를 줘요. 특성과 합치면 물리 감소 15%예요</li>
+<li>공격 속도 집중력 (선택): 손맛이 좋아져요</li>
+<li>생명 파동 (선택): 생명 파동(속공)이면 속공 113%까지 가서 칙령 회복 시간이 3.06초예요</li>
+<li>절경 수호 (선택): 대미지 감면 3.5%만 보고 들어도 돼요</li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">7</span>배틀 이매진</summary><div class="ch-body"><h2 id="r-배틀-이매진-ko">배틀 이매진</h2>
+<ul>
+<li>이매진은 비용이 크니까 잘 생각하고 만드세요! 아깝다 싶거나 망설여진다면, <strong>망설임 = 만들지 마세요</strong></li>
+<li>지금 꼭 만들 이매진은 <strong>덴벨과 산적 두목</strong>이에요. 나머지는 알아서 판단하세요. 아래는 제가 평소 자주 쓰는 조합이에요</li>
+</ul>
+<h2 id="r-던전-중간-ko">던전 중간</h2>
+<figure><img src="img/radiant_i63.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>보통은 <strong>0단계 덴벨 + 5단계 산적 두목</strong>이면 돼요 (산적 두목 액티브는 파티 공격력 증가, 패시브는 적을 태워서 어그로를 안정시켜요)</li>
+</ul>
+<figure><img src="img/radiant_i64.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>던전 중간 압박이 크면 <strong>0단계 덴벨 + 5단계 서리 오우거</strong> (서리 오우거 액티브로 적을 얼리고 빠르게 브레이크해서 생존 부담을 줄여요)</li>
+<li>던전 중간 이매진 구성은 아주 유연해요. 파티 구성에 맞춰 바꾸세요. 어떤 파티는 몹몰이용 덴벨이 아예 없어도 돼요</li>
+</ul>
+<h2 id="r-보스전-ko">보스전</h2>
+<figure><img src="img/radiant_i68.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>10인 로테이션:</strong> 5단계 티나 + 5단계 산적 두목</li>
+<li>티나: 파티 스킬 쿨타임 속도 100% 증가, 20초 지속. 60초 동안 약화</li>
+<li>산적 두목: 넓은 범위에서 파티원 공격력 10%, 자신은 30% 증가, 15초 지속</li>
+</ul>
+<figure><img src="img/radiant_i69.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>5인 로테이션:</strong> 5단계 공허 감시자 / 5단계 몽현의 숙주 + 5단계 산적 두목</li>
+<li>공허 감시자는 범위가 좁아서 거의 근접 파티원만 받아요. 원거리 파티원을 불러서 같이 받아도 돼요. 대신 공허 감시자의 패시브 범위 대미지는 범위가 넓어서 던전 중간에 들어도 꽤 좋고 OT도 잘 안 나요</li>
+<li>몽현의 숙주는 S4 바위 방패 전용 새 이매진이에요. 광휘의 축복도 쓸 수 있지만 일반 플레이어에겐 추천하지 않아요 (보스전은 산적 두목과 몽현의 숙주를 써도 돼요). 감시자와 몽현의 숙주를 안 들 거면 사실 들 게 별로 없어요 (5단계 타타, 5단계 파파라로 파티원을 지켜도 돼요)</li>
+<li>공허 감시자 액티브: 좁은 범위에서 파티원 공격 속도 6%, 공격력 6%, 시전 속도 12% 증가. 자신에겐 2.5배 적용, 15초 지속</li>
+</ul>
+<figure><img src="img/radiant_i70.webp" loading="lazy" alt=""></figure>
+<p class="sub">공허 감시자 패시브</p>
+<figure><img src="img/radiant_i71.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>특별히 브레이크가 필요하면 5단계 서리 오우거 + 5단계 산적 두목</li>
+<li>여기까지 360 장비 광휘의 축복 공략이었어요. 질문이나 얘기할 게 있으면 개인 메시지 주세요. 派였어요, 다음에 봐요!</li>
+</ul>
+</div></details></div></details>
+</section>
 <section class="cls" id="cls-marks-ko"><h2 class="clsh"><span class="clsico"><img src="img/cls_marks.webp" alt="" width="28" height="28"></span>디바인아처</h2>
 <details class="guide" id="falcon-ko"><summary><span class="gname">매활</span><span class="gcls">디바인아처</span><span class="gcount">1장</span><span class="gby">by Elnath</span><span class="gsrv">Global</span><span class="gver">11/23판 <span>(11/23)</span></span></summary><div class="gbody"><p class="credit">원문: <a href="https://docs.google.com/document/d/1yBmvZRYrb1-oUlpJ06maoKdvcRWe_OwzBqqElHvBXi0/edit?tab=t.41d9lerlpbno#heading=h.vcousanf6wqi" target="_blank" rel="noopener">Elnath ↗</a></p><div class="ch-body"><h1 id="-매활-s4-공략--익스플로전-샷-빌드-by-elnath">🦅 매활 S4 공략 — 익스플로전 샷 빌드 (by Elnath)</h1>
 <p>※ 11/23 갱신본 기준. 스킬 설명이나 기본 플레이는 다루지 않고, 장비·특성·인자·로테이션만 정리한 공략이에요.</p>
@@ -8440,7 +8654,7 @@ S3에서는 진실 인자로 능력치 공명 과부하 유지율을 아주 높�
 </div></div></details>
 </section>
 </main><footer>각 공략의 저작권은 원작자에게 있어요. 원문 기준일 이후 패치로 내용이 달라질 수 있어요.</footer></section>
-<section class="lang" data-lang="ja" lang="ja" hidden><header><div class="hpic" aria-hidden="true"></div><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><circle cx="120" cy="80" r="46"/><circle cx="70" cy="110" r="34"/><circle cx="160" cy="118" r="30"/><rect x="60" y="110" width="110" height="38" rx="19"/></g></svg><div class="wrap"><h1>ブループロトコル：スターレゾナンス<br>S4 職業ガイド翻訳集</h1><p class="lead">海外コミュニティのガイドを日本語クライアントの用語で翻訳・整理しました。職業を押すと開き、章を押すと内容が表示されます。</p><nav class="cnav"><div class="nrow" data-k="frost"><a class="nlab" href="#cls-frost-ja"><img src="img/cls_frost.webp" alt="" width="20" height="20">フロストメイジ</a><span class="nchips"><a href="#frost-ja" class="">氷牙型<span class="ncnt">×2</span></a><a href="#frostbeam-ja" class="">霜天型</a></span></div><div class="nrow" data-k="beat"><a class="nlab" href="#cls-beat-ja"><img src="img/cls_beat.webp" alt="" width="20" height="20">ビートパフォーマー</a><span class="nchips"><a href="#concerto-ja" class="">響奏型<span class="ncnt">×2</span></a><a href="#disso-ja" class="">狂音型</a></span></div><div class="nrow" data-k="twin"><a class="nlab" href="#cls-twin-ja"><img src="img/cls_twin.webp" alt="" width="20" height="20">ツインストライカー</a><span class="nchips"><a href="#formless-ja" class="">双炎型</a><a href="#crimson-ja" class="">炎舞型</a></span></div><div class="nrow" data-k="storm"><a class="nlab" href="#cls-storm-ja"><img src="img/cls_storm.webp" alt="" width="20" height="20">ストームブレイド</a><span class="nchips"><a href="#moon-ja" class="">月影型<span class="ncnt">×2</span></a><a href="#iaido-ja" class="">雷刃型</a></span></div><div class="nrow" data-k="verdant"><a class="nlab" href="#cls-verdant-ja"><img src="img/cls_verdant.webp" alt="" width="20" height="20">ヴァーダントオラクル</a><span class="nchips"><a href="#smite-ja" class="">威咲型<span class="ncnt">×2</span></a><a href="#lifebind-ja" class="">森癒型<span class="ncnt">×2</span></a></span></div><div class="nrow" data-k="wind"><a class="nlab" href="#cls-wind-ja"><img src="img/cls_wind.webp" alt="" width="20" height="20">ゲイルランサー</a><span class="nchips"><a href="#skyward-ja" class="">乱風型</a><a href="#vanguard-ja" class="">烈風型</a></span></div><div class="nrow" data-k="heavy"><a class="nlab" href="#cls-heavy-ja"><img src="img/cls_heavy.webp" alt="" width="20" height="20">ヘヴィガーディアン</a><span class="nchips"><a href="#earthforth-ja" class="">剛身型</a></span></div><div class="nrow" data-k="marks"><a class="nlab" href="#cls-marks-ja"><img src="img/cls_marks.webp" alt="" width="20" height="20">ディバインアーチャー</a><span class="nchips"><a href="#falcon-ja" class="">鷹弓型<span class="ncnt">×2</span></a><a href="#wild-ja" class="">狼弓型</a></span></div></nav></div></header><main><section class="cls" id="cls-frost-ja"><h2 class="clsh"><span class="clsico"><img src="img/cls_frost.webp" alt="" width="28" height="28"></span>フロストメイジ</h2>
+<section class="lang" data-lang="ja" lang="ja" hidden><header><div class="hpic" aria-hidden="true"></div><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><circle cx="120" cy="80" r="46"/><circle cx="70" cy="110" r="34"/><circle cx="160" cy="118" r="30"/><rect x="60" y="110" width="110" height="38" rx="19"/></g></svg><div class="wrap"><h1>ブループロトコル：スターレゾナンス<br>S4 職業ガイド翻訳集</h1><p class="lead">海外コミュニティのガイドを日本語クライアントの用語で翻訳・整理しました。職業を押すと開き、章を押すと内容が表示されます。</p><nav class="cnav"><div class="nrow" data-k="frost"><a class="nlab" href="#cls-frost-ja"><img src="img/cls_frost.webp" alt="" width="20" height="20">フロストメイジ</a><span class="nchips"><a href="#frost-ja" class="">氷牙型<span class="ncnt">×2</span></a><a href="#frostbeam-ja" class="">霜天型</a></span></div><div class="nrow" data-k="beat"><a class="nlab" href="#cls-beat-ja"><img src="img/cls_beat.webp" alt="" width="20" height="20">ビートパフォーマー</a><span class="nchips"><a href="#concerto-ja" class="">響奏型<span class="ncnt">×2</span></a><a href="#disso-ja" class="">狂音型</a></span></div><div class="nrow" data-k="twin"><a class="nlab" href="#cls-twin-ja"><img src="img/cls_twin.webp" alt="" width="20" height="20">ツインストライカー</a><span class="nchips"><a href="#formless-ja" class="">双炎型</a><a href="#crimson-ja" class="">炎舞型</a></span></div><div class="nrow" data-k="storm"><a class="nlab" href="#cls-storm-ja"><img src="img/cls_storm.webp" alt="" width="20" height="20">ストームブレイド</a><span class="nchips"><a href="#moon-ja" class="">月影型<span class="ncnt">×2</span></a><a href="#iaido-ja" class="">雷刃型</a></span></div><div class="nrow" data-k="verdant"><a class="nlab" href="#cls-verdant-ja"><img src="img/cls_verdant.webp" alt="" width="20" height="20">ヴァーダントオラクル</a><span class="nchips"><a href="#smite-ja" class="">威咲型<span class="ncnt">×2</span></a><a href="#lifebind-ja" class="">森癒型<span class="ncnt">×2</span></a></span></div><div class="nrow" data-k="wind"><a class="nlab" href="#cls-wind-ja"><img src="img/cls_wind.webp" alt="" width="20" height="20">ゲイルランサー</a><span class="nchips"><a href="#skyward-ja" class="">乱風型</a><a href="#vanguard-ja" class="">烈風型</a></span></div><div class="nrow" data-k="heavy"><a class="nlab" href="#cls-heavy-ja"><img src="img/cls_heavy.webp" alt="" width="20" height="20">ヘヴィガーディアン</a><span class="nchips"><a href="#earthforth-ja" class="">剛身型</a></span></div><div class="nrow" data-k="shield"><a class="nlab" href="#cls-shield-ja"><img src="img/cls_shield.webp" alt="" width="20" height="20">シールドファイター</a><span class="nchips"><a href="#radiant-ja" class="">光盾型</a></span></div><div class="nrow" data-k="marks"><a class="nlab" href="#cls-marks-ja"><img src="img/cls_marks.webp" alt="" width="20" height="20">ディバインアーチャー</a><span class="nchips"><a href="#falcon-ja" class="">鷹弓型<span class="ncnt">×2</span></a><a href="#wild-ja" class="">狼弓型</a></span></div></nav></div></header><main><section class="cls" id="cls-frost-ja"><h2 class="clsh"><span class="clsico"><img src="img/cls_frost.webp" alt="" width="28" height="28"></span>フロストメイジ</h2>
 <details class="guide" id="frost-ja"><summary><span class="gname">氷牙型</span><span class="gcls">フロストメイジ</span><span class="gcount">全8章</span><span class="gby">by ear123</span><span class="gsrv">Global</span><span class="gver">12/3版 <span>(12/07)</span></span></summary><div class="gbody"><p class="credit">原文: <a href="https://docs.google.com/document/d/1qU7JklDV8-gIsovIdkoDmABx4ciAXgyiyfj0dn6dIgU/edit?tab=t.4wvaxrbtqbe9#heading=h.ncmvveax3eg8" target="_blank" rel="noopener">ear123 ↗</a></p><details class="ch"><summary><span class="no">1</span>1ページ要約</summary><div class="ch-body"><h1 id="アイシクルペディア--氷牙型ガイド">アイシクルペディア — 氷牙型ガイド</h1>
 <p class="sub">原作：ear123（The Iciclepedia）・日本語翻訳版・S4準拠</p>
 
@@ -16386,6 +16600,219 @@ S3では真実の因子で能力共鳴オーバーロードの維持率をかな
 </ul>
 </div></details></div></details>
 </section>
+<section class="cls" id="cls-shield-ja"><h2 class="clsh"><span class="clsico"><img src="img/cls_shield.webp" alt="" width="28" height="28"></span>シールドファイター</h2>
+<details class="guide" id="radiant-ja"><summary><span class="gname">光盾型</span><span class="gcls">シールドファイター</span><span class="gcount">全7章</span><span class="gby">by 欧派</span><span class="gsrv cn">CN</span><span class="gver">S4 360</span></summary><div class="gbody"><p class="credit">原文: <a href="https://xhgm-mmm.cn/" target="_blank" rel="noopener">欧派 ↗</a> (投稿：缪缪缪)</p><details class="ch"><summary><span class="no">1</span>ステータス配分</summary><div class="ch-body"><h1 id="r-360装備-光盾型ガイド-by-欧派-ja">360装備 光盾型ガイド by 欧派</h1>
+<p class="sub">中国サーバーのガイドです。ステータス配分表・中級ノード効果・オプション計算表だけ翻訳し、他のゲーム画面は原文のままです</p>
+<ul>
+<li>作者のbilibili：<a href="https://space.bilibili.com/407098223" target="_blank" rel="noopener">https://space.bilibili.com/407098223</a> · ID：セツナは未来をつかむ</li>
+<li>こんにちは、派です。今回は360装備の光盾型の育成ガイドと注意点をお届けします</li>
+</ul>
+<h2 id="r-ステータス配分-ja">ステータス配分</h2>
+<ul>
+<li>ステータス配分表の原本：<a href="https://pan.quark.cn/s/ac092fd209dd?pwd=zqbn（抽出コード" target="_blank" rel="noopener">https://pan.quark.cn/s/ac092fd209dd?pwd=zqbn（抽出コード</a> zqbn）</li>
+<div style="overflow-x:auto"><table><thead><tr><th>部位</th><th>紫オプション</th><th>装備ステータス</th><th>再鋳造</th><th>刻印</th><th>筋力系は出ない</th></tr></thead><tbody><tr><td>武器</td><td>370 赤武器</td><td>ファスト 35000 · 器用さ 35000</td><td>–</td><td>–</td><td>–</td></tr><tr><td>頭</td><td>370 セット</td><td>ファスト 14875 · 器用さ 14875</td><td>器用さ 4050</td><td>器用さ 4040 · 万能 3520</td><td>–</td></tr><tr><td>胴</td><td>370 セット</td><td>ファスト 14875 · 器用さ 14875</td><td>器用さ 4050</td><td>器用さ 4040 · 万能 3520</td><td>–</td></tr><tr><td>手</td><td>370 セット</td><td>ファスト 14875 · 器用さ 14875</td><td>器用さ 4050</td><td>器用さ 4040 · 万能 3520</td><td>–</td></tr><tr><td>足</td><td>370 セット</td><td>ファスト 14875 · 器用さ 14875</td><td>器用さ 4050</td><td>器用さ 4040 · 万能 3520</td><td>–</td></tr><tr><td>イヤリング</td><td>–</td><td>ファスト 13500 · 万能 6750</td><td>器用さ 4050</td><td>–</td><td>器用さ</td></tr><tr><td>ネックレス</td><td>–</td><td>器用さ 13500 · 万能 6750</td><td>器用さ 4050</td><td>–</td><td>ファスト</td></tr><tr><td>指輪</td><td>–</td><td>器用さ 13500 · ファスト 6750</td><td>器用さ 4050</td><td>–</td><td>幸運</td></tr><tr><td>腕輪（左）</td><td>370 セット</td><td>ファスト 14875 · 器用さ 14875</td><td>器用さ 4050</td><td>器用さ 3000 · 万能 2480</td><td>–</td></tr><tr><td>腕輪（右）</td><td>370 セット</td><td>ファスト 14875 · 器用さ 14875</td><td>器用さ 4050</td><td>器用さ 3000 · 万能 2480</td><td>–</td></tr><tr><td>護符</td><td>–</td><td>器用さ 13500 · ファスト 6750</td><td>器用さ 4050</td><td>器用さ 3000 · 万能 2480</td><td>万能</td></tr></tbody></table></div>
+</ul>
+<div style="overflow-x:auto"><table><thead><tr><th>ステータス</th><th>装備の固定値</th><th>固定加算</th><th>%乗算</th><th>固定値の最終%</th><th>%加算</th><th>初期ステータス</th><th>パネルステータス</th></tr></thead><tbody><tr><td>会心</td><td>0</td><td>0</td><td>0.00%</td><td>0.00%</td><td>0.00%</td><td>5.00%</td><td>5.00%</td></tr><tr><td>ファスト</td><td>151250</td><td>0</td><td>0.00%</td><td>43.04%</td><td>0.00%</td><td>0.00%</td><td>43.04%</td></tr><tr><td>幸運</td><td>0</td><td>0</td><td>0.00%</td><td>0.00%</td><td>0.00%</td><td>5.00%</td><td>5.00%</td></tr><tr><td>器用さ</td><td>230410</td><td>0</td><td>0.00%</td><td>53.51%</td><td>0.00%</td><td>6.00%</td><td>59.51%</td></tr><tr><td>万能</td><td>35020</td><td>0</td><td>0.00%</td><td>23.82%</td><td>0.00%</td><td>0.00%</td><td>23.82%</td></tr></tbody></table></div>
+<h2 id="r-ステータスの考え方-ja">ステータスの考え方</h2>
+<ul>
+<li><strong>器用さ（光盾障壁のHP上昇効果が上がる）：</strong> 360装備の光盾型は主に器用さ大を積みます。6部位セットはすべてファスト・器用さ、アクセサリー4つはなるべく器用さ大・ファスト小。なければファスト大・万能小、または器用さ大・万能小</li>
+<li><strong>ファスト（光力の回復時間・ローテ短縮）：</strong> 260装備と比べて360装備はファストが約3%上がります。コンクエストを使っていないときの光力回復時間は5.37秒、コンクエスト中に剛勇無畏10スタックまで含めると3.26秒、HP変動（ファスト+10%）を持てば3.06秒です</li>
+<li>どうしてもファストを積みたくなくても、正直ほかに振れるステータスはありません。後半にブレイク役になることや初期の光力回復時間の余裕を考えると、素直にファストを積む方が良いです</li>
+<li><strong>万能：</strong> 刻印がタダでくれるステータスです。ダメージ軽減にはほとんど影響しないので、わざわざ積む必要はありません</li>
+<li><strong>紫オプション（上級オプション）：</strong> 普通は攻撃速度、物理攻撃力を積みます。ブレイクが必要なときだけブレイク効率を調整してください。主にフロストオーガを持つボス戦に影響します</li>
+<li>ただしブレイク効率はパーティーのローテに合わせて調整する必要があり、高いほど良いとは限りません。コンクエストや他のスキルを自分で調整し、位置を変え、手を止めてください。<strong>ブレイクを早めないでください</strong></li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">2</span>アビリティ</summary><div class="ch-body"><h2 id="r-アビリティ-ja">アビリティ</h2>
+<figure><img src="img/radiant_i22.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>ps：個人的には左側のダメージアビリティを少し残すのをおすすめします。例えばコンクエストの外向き爆裂（冷酷回帰）、裁決追撃。激励聖歌の心象が好きなのにダメージアビリティを取らないと、とてもOT（ヘイトを取られる）しやすいです</li>
+<li>アビリティの方向：S4の光盾型は右側の聖印ルートを選びます。取り方は上の通り。聖印はS4光盾型の4部位セット効果を発動し、ダメージ軽減をくれます</li>
+<li>光盾型のアビリティは大きな変更がないので、これ以上は説明しません。図の通りに取ればOKです</li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">3</span>祈りの心象</summary><div class="ch-body"><h2 id="r-1-一番のおすすめはもちろん幻滅の崩界-ja">1. 一番のおすすめはもちろん幻滅の崩界</h2>
+<figure><img src="img/radiant_i25.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>長所：</strong> 幻滅の崩界は立ち上がりが早く、ダメージもすぐ出ます。祈りダメージ軽減10%がすぐ付き、OTもしにくいです。道中でもボス戦でも選べ、特に動きの多い環境ではこれ一択です</li>
+<li><strong>短所：</strong> ダメージ上限が低く、棒立ち環境では戦意激動に及びません。サポート能力もなく、激励聖歌にも及びません。小ノードの効果もいまひとつです</li>
+</ul>
+<h2 id="r-2-棒立ち環境なら戦意激動-ja">2. 棒立ち環境なら戦意激動</h2>
+<figure><img src="img/radiant_i26.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>長所：</strong> スタックを満たすと祈りダメージ軽減最大12%、敵の攻撃力6%減少、最大HP18%をくれます。小ノードの効果もかなり良く、ダメージ上限も高いです</li>
+<li><strong>短所：</strong> スタックを溜める必要があります。最速でも5〜6秒で1スタック、回避や移動でスタックが落ち、満タンまで時間がかかります。動きの多い環境では使わない方が良く、普通はボスを棒立ちで殴るときだけ持ちます</li>
+</ul>
+<h2 id="r-3-パーティーのサポートなら激励聖歌-ja">3. パーティーのサポートなら激励聖歌</h2>
+<figure><img src="img/radiant_i29.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>長所：</strong> パーティーをサポートできます。初期効果（激励）＋強化（賛歌強化）＋小ノード（破甲賛歌）を合わせると、味方に祈りダメージ9.05%を与えます。瀕死回避（護魂絶唱）も取れるので、サポートには最適です</li>
+<li><strong>短所：</strong> 正直あまりおすすめしたくありません。S4ではタンクに固定ダメージがないと道中でとてもOTしやすいです（大型メカの重装を一度経験してみてください）。固定ダメージのアビリティが好きでない人は特にそうです</li>
+<li>ヒーラーと相談してください。ヒーラーが激励聖歌を持たないなら持ちましょう。ヒーラーが持っていて自分も持ちたいなら、小ノード（破甲賛歌）しか意味がなく、味方への祈りダメージは5%だけ。他のノード効果はないのと同じです</li>
+<li>結局、激励聖歌を持つかどうかは味方次第です</li>
+</ul>
+<h2 id="r-雑談-ja">雑談</h2>
+<ul>
+<li>S4の企画はタンクに少しは固定ダメージを持たせたいけど、高すぎるのは嫌だったのが見て取れます。それでタンクの固定ダメージ、被ダメ比率、恐怖値を狂ったように調整しました。シーズンの心象もめちゃくちゃに変えられて、どっちつかずです</li>
+<li>固定ダメージを出すにはスタックが必要で、激励でサポートだけしたくても小ノードはさらにいまひとつ。私から見ると実に妙です。タンクのダメージが低すぎて道中のOTがひどいから、企画が迷走しているんでしょうね</li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">4</span>因子分析</summary><div class="ch-body"><h2 id="r-因子の中級ノード効果-ja">因子の中級ノード効果</h2>
+<figure><img src="img/radiant_node_ja.webp" loading="lazy" alt=""></figure>
+<h2 id="r-1-シールドファイター-想像因子x6-g3-ja">1. シールドファイター・想像因子X6・G3</h2>
+<figure><img src="img/radiant_i34.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>セイクリッドオース+1。どれだけ長く一緒にいたか分かりません。道中のまとめでも光盾型の自己ローテでも、とても使える因子です</li>
+</ul>
+<h2 id="r-2-恒常性因子x4-g3-ja">2. 恒常性因子X4・G3</h2>
+<figure><img src="img/radiant_i35.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i36.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>被弾でスタックが溜まり、最大12%のダメージ軽減をくれます。スタックが面倒なら恒常性因子X1・G3でもOK。近いほど軽減が高く、最大8%です</li>
+</ul>
+<h2 id="r-3-シールドファイター-恒常性因子x1-g3-x2-g3-ja">3. シールドファイター・恒常性因子X1・G3 / X2・G3</h2>
+<figure><img src="img/radiant_i39.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i40.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>X1</strong>はどんな環境にも合い、汎用性がとても高いです。例：1）開幕で光明の盾を満タンにする 2）ヒーラーが軽減を多くくれて光明の盾を溜めるチャンスがあるとき 3）味方のシールドの中にいたり、ロールスキル・軽減スキルを全部使ったとき 4）セイクリッドオースを使うとき など。どれを持つか迷ったらX1で間違いありません</li>
+<li><strong>X2</strong>は軽減が大きいですが、光明の盾が消えたときだけで、持続も短いです。実戦の光盾型は盾が消えたり戻ったりを繰り返すわけではありません</li>
+<li>光盾型の光明の盾はバースト時（例：軽減を全部切るとき）に溜まります。溜まる速度は遅いですが、確かに溜まります。なのでX2を持つかは正直自分の操作次第です（とにかく私は軽減5.4%を損しても汎用性の高いX1を持ちます）</li>
+</ul>
+<h2 id="r-4-シールドファイター-特異因子x3-g3-x4-g3-ja">4. シールドファイター・特異因子X3・G3 / X4・G3</h2>
+<figure><img src="img/radiant_i41.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i42.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>決意×1.5因子を持つなら、決意の軽減率と決意前に受けるダメージを計算する必要があります。決意前の被ダメが低すぎると（決意を貫通しない・大きく貫通しない2つのケース）、決意×1.5因子はむしろマイナスです。それでも高難度ダンジョンには必須です</li>
+<li><strong>紙装甲因子（特異因子X4）は本当に危険です、皆さん。</strong> 被ダメージ+50%が一般ダメージ軽減の区分に入り、被ダメージ倍率を大きく変えます</li>
+<li>ざっくり計算すると、この因子を持つと被ダメージが70.42%増えます。（一般ダメージ軽減の区分が29%から−21%になります。モンスターの攻撃力が100なら本来71受けていたのが121受けるようになり、50/71 = 70.42%多く受けます。説明にある50%ではありません）</li>
+<li>紙装甲因子は耐えられるときに持ってください。ダメージを少し補えます</li>
+<li>ps：タンクはみんな狂ったように火力を出したい心を持っています</li>
+</ul>
+<figure><img src="img/radiant_i30.webp" loading="lazy" alt=""></figure>
+<h2 id="r-5-シールドファイター-想像因子x7-g3-x5-g3-x8-g3-ja">5. シールドファイター・想像因子X7・G3 / X5・G3 / X8・G3</h2>
+<figure><img src="img/radiant_i45.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i46.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i47.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>X7：</strong> サーキュラースラッシュを持つとヴァンガードラッシュに剣閃が2本付き、本来2段が4段になります。見た目がかなり良いです</li>
+<li><strong>X5：</strong> 自動ホーリーソード因子は今バグがあって何の効果も付きません。今後修正されたら持ってもOK</li>
+<li><strong>X8：</strong> 大きいホーリーリングはいかが？（大きいホーリーリングを出した後のパーティーボイス：「私のホーリーリング大きくない？」 味方：「は？」）</li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">5</span>因子オプションの装着</summary><div class="ch-body"><h2 id="r-ステータス刻痕-ja">ステータス刻痕</h2>
+<figure><img src="img/radiant_dr_ja.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>ステータス刻痕10枠には、すべて<strong>「祈りダメージ軽減+1.67%」</strong>を入れます</li>
+<li>「+10%器用さ −6%幸運」も「HP+2.5%」も要りません。何も考えず祈りダメージ軽減を満タンにすればOKです</li>
+<li>（興味があれば、光盾型のオプション収益表に自分で数値を入れてみてください）</li>
+<li>光盾型のオプション収益表の原本：<a href="https://pan.quark.cn/s/06ab562453ee?pwd=juk5（抽出コード" target="_blank" rel="noopener">https://pan.quark.cn/s/06ab562453ee?pwd=juk5（抽出コード</a> juk5）</li>
+</ul>
+<h3 id="r-光盾型-聖遺物オプション収益計算-シーズンダメージ軽減-hpオプション-ja">光盾型 刻痕オプション収益計算（シーズンダメージ軽減・HPオプション）</h3>
+<div style="overflow-x:auto"><table><thead><tr><th>初期HP</th><th>赤武器ボーナス</th><th>アビリティボーナス</th><th>モジュールボーナス</th><th>オプションボーナス</th><th>HP合計ボーナス</th><th>平常時HP</th><th>器用さ</th><th>光盾障壁の上昇率（器用さ1%につき3%）</th><th>障壁1層の最終HPボーナス（初期2%）</th><th>障壁の層数（最大12）</th><th>現在の障壁が与える最終HP</th><th>最終HP</th><th>オプションなしの最終HP</th><th>オプションが与えるHP</th><th>決意14%軽減に換算</th><th>決意21%軽減に換算</th></tr></thead><tbody><tr><td>650000</td><td>15.00%</td><td>12.00%</td><td>3.00%</td><td>0.00%</td><td>30.00%</td><td>845000</td><td>60.00%</td><td>180%</td><td>5.600%</td><td>12</td><td>67.20%</td><td>1412840</td><td>1412840</td><td>0</td><td>0</td><td>0</td></tr><tr><td>650000</td><td>15.00%</td><td>12.00%</td><td>3.00%</td><td><strong>25.00%</strong></td><td>55.00%</td><td>1007500</td><td>60.00%</td><td>180%</td><td>5.600%</td><td>12</td><td>67.20%</td><td>1684540</td><td>1412840</td><td><strong>271700</strong></td><td><strong>38038</strong></td><td><strong>57057</strong></td></tr></tbody></table></div>
+<ul>
+<li>モジュールボーナス：本来は4%ですが、ここでは計算しやすいようにLv.5モジュールで取っています</li>
+<li>因子オプションのHPボーナスは赤武器・アビリティ・モジュールと加算です。例：赤武器15%＋アビリティ12%＋モジュール3%＋オプション25%</li>
+<li>HPオプションのボーナスが37%以上でないと、決意のEHPが16.7%のシーズンダメージ軽減オプションを上回りません。でも今の金色はHP25%しかありません</li>
+</ul>
+<h3 id="r-セイクリッドオースと特異因子-hp200万-ja">セイクリッドオースと特異因子（HP200万）</h3>
+<div style="overflow-x:auto"><table><thead><tr><th>HP</th><th>セイクリッドオースの軽減率</th><th>セイクリッドオースの軽減固定値</th><th>決意前に受けるダメージ</th><th>最終的に受けるダメージ</th></tr></thead><tbody><tr><td>2000000</td><td>14%</td><td>280000</td><td>350000</td><td>70000</td></tr><tr><td>2000000</td><td>21%</td><td>420000</td><td>350000</td><td>70000</td></tr></tbody></table></div>
+<ul>
+<li>1. ダメージ < 35万：因子なしの方が良い（固定軽減28万 > 最低保証）</li>
+<li>2. ダメージ > 35万：因子ありの方が良い（最低20%被ダメ < 固定軽減）</li>
+<li>3. 35万 = 28万 ÷ (1 − 20%)。因子なしの被ダメ = 因子ありの最低保証ダメージになる分岐点</li>
+<li>4. 52.5万 = 42万 ÷ (1 − 20%)。因子ありの理論軽減 = 最低保証ダメージになる分岐点</li>
+<li>370装備でHP200万になるとすると、1.5倍の決意因子を持てば決意前に1発で最大52.5万まで受けられます。これを超えると、複数の敵を相手にするときはクラス変更を考えるか、森癒を呼ぶか、それも無理ならタンクをやめてアタッカーに回ってください（すでに決意を大きく貫通されています）。正直HP200万には届かないと思いますけどね</li>
+</ul>
+<h3 id="r-セイクリッドオースと特異因子-hp150万-ja">セイクリッドオースと特異因子（HP150万）</h3>
+<div style="overflow-x:auto"><table><thead><tr><th>HP</th><th>セイクリッドオースの軽減率</th><th>セイクリッドオースの軽減固定値</th><th>決意前に受けるダメージ</th><th>最終的に受けるダメージ</th></tr></thead><tbody><tr><td>1500000</td><td>14%</td><td>210000</td><td>262500</td><td>52500</td></tr><tr><td>1500000</td><td>21%</td><td>315000</td><td>262500</td><td>52500</td></tr></tbody></table></div>
+<ul>
+<li>1. ダメージ < 26.25万：因子なしの方が良い（固定軽減21万 > 最低保証）</li>
+<li>2. ダメージ > 26.25万：因子ありの方が良い（最低20%被ダメ < 固定軽減）</li>
+<li>3. 26.25万 = 21万 ÷ (1 − 20%)。因子なしの被ダメ = 因子ありの最低保証ダメージになる分岐点</li>
+<li>4. 39.375万 = 31.5万 ÷ (1 − 20%)。因子ありの理論軽減 = 最低保証ダメージになる分岐点</li>
+<li>因子を持つと、どんな場合でも決意前ダメージの最低20%は受けます</li>
+</ul>
+<h3 id="r-有効hp-ehp-の比較-ja">有効HP（EHP）の比較</h3>
+<p class="sub">シーズンダメージ軽減の初期値31.6%（ノード10%＋因子12%＋9.6%）</p>
+<div style="overflow-x:auto"><table><thead><tr><th>オプション</th><th>HP</th><th>決意を除く有効HP</th><th>決意14%の軽減値</th><th>決意21%の軽減値</th><th>実際の有効HP（決意14%）</th><th>実際の有効HP（決意21%）</th></tr></thead><tbody><tr><td>シーズンダメージ軽減16.7%</td><td>1412840</td><td>2732765.957</td><td>197797.6</td><td>296696.4</td><td><strong>2930563.557</strong></td><td><strong>3029462.357</strong></td></tr><tr><td>HP25%</td><td>1684540</td><td>2462777.778</td><td>235835.6</td><td>353753.4</td><td><strong>2698613.378</strong></td><td><strong>2816531.178</strong></td></tr></tbody></table></div>
+<ul>
+<li>EHP = HP / (1 − シーズンダメージ軽減) ＋ 決意の軽減値。即死ラインと考えればOKです</li>
+</ul>
+<h3 id="r-結論-ja">結論</h3>
+<ul>
+<li><strong>どんな場合でも（オプションを入れる前の平常時HPがいくつでも）、シーズンダメージ軽減オプションはHPオプションより上です。</strong> HPオプションのボーナスが37%以上でない限り。そうなれば金色HPオプション3.7%分、決意のEHPが上がります</li>
+<li>HPオプションを積むと平常時HPの見た目が良いのは分かります。でも実際の収益はシーズンダメージ軽減オプションに遠く及びません。しかも1.5倍の決意を持つと決意前ダメージの最低20%は受けるので、この場合は<strong>なおさらシーズンダメージ軽減オプションが必要</strong>です</li>
+<li>((X×1.3×1.672)/(1−0.483)) + (X×1.3×1.672)×0.14 = ((X×1.55×1.672)/(1−0.316)) + (X×1.55×1.672)×0.14。<strong>唯一の解は X = 0</strong></li>
+<li>Xは初期HPです。オプションを入れる前の平常時HPと考えてもOK（厳密には違いますが）</li>
+<li>この式は「16.7%シーズンダメージ軽減オプション」と「25% HPオプション」の収益が完全に等しくなる状態を表します</li>
+<li>つまり初期HPがいくつでも、<strong>「16.7%軽減オプション」の収益は常に「25% HPオプション」より大きい</strong>です</li>
+<li>ps：初期HPを自分で変えて、表の変化を確かめられます</li>
+<li>ps：実は光盾は<strong>決意を使わなくても即死ラインがかなり高い</strong>です。決意前の有効HP（シーズンダメージ軽減＋光盾障壁が与えるHP）が大きいからです。決意は高頻度のダメージを防ぐためのものです。だから<strong>単発の即死技（巨竜の爪痕を除く）</strong>は決意を使っても使わなくても関係ありません。HPで耐えるんです。分かりました？</li>
+</ul>
+<h3 id="r-被ダメージの比較-ja">被ダメージの比較</h3>
+<div style="overflow-x:auto"><table><thead><tr><th>オプション</th><th>最初に受けるダメージ</th><th>被ダメージ倍率</th><th>決意の軽減（14%）</th><th>最終的に受けるダメージ</th><th>決意21%の軽減値</th><th>最終的に受けるダメージ</th></tr></thead><tbody><tr><td>シーズンダメージ軽減48.3%（16.7%オプション）、HP1412840</td><td>517,183.33</td><td>0.517</td><td>197797.6</td><td>69586.18161</td><td>296696.4</td><td>−29312.61839</td></tr><tr><td>シーズンダメージ軽減31.6%（25% HPオプション）、HP1684540</td><td>517,183.33</td><td>0.684</td><td>235835.6</td><td>117917.7977</td><td>353753.4</td><td>−0.00228</td></tr></tbody></table></div>
+<ul>
+<li>決意前ダメージの20%を必ず受ける分は計算に入れていません。それでもシーズンダメージ軽減の方が被ダメージは常に一番低いです</li>
+</ul>
+<h3 id="r-なぜこの結論になるのか-ja">なぜこの結論になるのか？</h3>
+<ul>
+<li>実は簡単です。<strong>被ダメージ倍率</strong>をよく見てください。片方は0.517、もう片方は0.684です</li>
+<li>シーズンダメージ軽減は<strong>被ダメージ倍率を変えます（乗算）</strong>。HPは<strong>決意の軽減だけを変えます（減算）</strong></li>
+<li>今は<strong>乗算の変動が減算より大きい</strong>ので、被ダメージ倍率を変える方の収益が高いんです。分かりました？</li>
+<li>（では減算が乗算より大きくなるのはいつ？ありますよ。<strong>HP+100%</strong>を試してみてください。残念ながら金色HPは最大<strong>+25%</strong>なので無理です）</li>
+<li>それから山賊の護衛隊長やフレイムオーガを持ったらどうなるのか、とは聞かないでください。オプション収益と何の関係があるのか分かりません。<strong>持つなら両方のケースで同じく持つでしょう？初期HPもみんな同じですよね？</strong> 換算すれば両方に同じ×Nが付いて最後に約分され、ないのと同じです</li>
+<li>今の変数は被ダメージ倍率と決意の軽減だけです。正直これでも分からないなら、AIに直接聞いてください。私ももうお手上げです</li>
+</ul>
+<h2 id="r-クラス刻痕-ja">クラス刻痕</h2>
+<figure><img src="img/radiant_i59.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i60.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i61.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>クラス刻痕10枠は何でもOK。今は影響がないので、戦闘力の高いものを選べば十分です</li>
+<li>紙装甲因子を持つならホーリーソード、持たないならコンクエストかコンクエスト外向き爆裂の倍率。ただ、無理に追うのはおすすめしません</li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">6</span>モジュール</summary><div class="ch-body"><h2 id="r-モジュール-ja">モジュール</h2>
+<figure><img src="img/radiant_i62.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>物理耐性と魔法耐性は必須</strong>です。基本のモジュールで揃えやすいです。魔法耐性は耐久・HP・魔法軽減を、物理耐性は物理軽減をくれます。アビリティと合わせると物理軽減15%です</li>
+<li>集中・攻撃速度（選択）：操作感が良くなります</li>
+<li>HP変動（選択）：HP変動（ファスト）ならファスト113%まで行き、光力回復時間が3.06秒になります</li>
+<li>絶境守護（選択）：ダメージ軽減3.5%だけを見て持ってもOKです</li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">7</span>バトルイマジン</summary><div class="ch-body"><h2 id="r-バトルイマジン-ja">バトルイマジン</h2>
+<ul>
+<li>イマジンはコストが大きいので、よく考えてから作ってください！ もったいないと思ったり迷ったりするなら、<strong>迷い = 作らない</strong></li>
+<li>今必ず作るイマジンは<strong>デンヴェルと異国の山賊長ヒグマ</strong>です。他は自分で判断してください。下は私が普段よく使う組み合わせです</li>
+</ul>
+<h2 id="r-道中-ja">道中</h2>
+<figure><img src="img/radiant_i63.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>普通は<strong>0段階デンヴェル＋5段階異国の山賊長ヒグマ</strong>でOK（山賊長のアクティブはパーティーの攻撃力アップ、パッシブは敵を燃やしてヘイトを安定させます）</li>
+</ul>
+<figure><img src="img/radiant_i64.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>道中の圧が強いなら<strong>0段階デンヴェル＋5段階フロストオーガ</strong>（フロストオーガのアクティブで敵を凍らせ、素早くブレイクして生存の負担を減らします）</li>
+<li>道中のイマジン構成はとても柔軟です。パーティー構成に合わせて調整してください。まとめ用のデンヴェルが要らないパーティーもあります</li>
+</ul>
+<h2 id="r-ボス戦-ja">ボス戦</h2>
+<figure><img src="img/radiant_i68.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>10人ローテ：</strong> 5段階ティナ＋5段階異国の山賊長ヒグマ</li>
+<li>ティナ：パーティーのスキルCT速度+100%、20秒持続。60秒間弱体</li>
+<li>異国の山賊長ヒグマ：広範囲で味方の攻撃力+10%、自分は+30%、15秒持続</li>
+</ul>
+<figure><img src="img/radiant_i69.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>5人ローテ：</strong> 5段階クロックゲイザー／5段階夢現の宿主＋5段階異国の山賊長ヒグマ</li>
+<li>クロックゲイザーは範囲が狭く、ほぼ近接の味方しか受けられません。遠距離の味方を呼んで一緒に受けてもOK。ただしクロックゲイザーのパッシブ範囲ダメージは範囲が広いので、道中で持ってもかなり良く、OTもしにくいです</li>
+<li>夢現の宿主はS4の岩盾専用の新イマジンです。光盾型も使えますが、一般プレイヤーにはおすすめしません（ボス戦は異国の山賊長ヒグマと夢現の宿主でもOK）。クロックゲイザーと夢現の宿主を持たないなら、実はあまり持つものがありません（5段階タータ、5段階ファルファラで味方を守ってもOK）</li>
+<li>クロックゲイザーのアクティブ：狭い範囲で味方の攻撃速度+6%、攻撃力+6%、詠唱速度+12%。自分には2.5倍、15秒持続</li>
+</ul>
+<figure><img src="img/radiant_i70.webp" loading="lazy" alt=""></figure>
+<p class="sub">クロックゲイザーのパッシブ</p>
+<figure><img src="img/radiant_i71.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>特にブレイクが必要なら5段階フロストオーガ＋5段階異国の山賊長ヒグマ</li>
+<li>以上、360装備の光盾型ガイドでした。質問や相談があれば個別メッセージをください。派でした、また次回！</li>
+</ul>
+</div></details></div></details>
+</section>
 <section class="cls" id="cls-marks-ja"><h2 class="clsh"><span class="clsico"><img src="img/cls_marks.webp" alt="" width="28" height="28"></span>ディバインアーチャー</h2>
 <details class="guide" id="falcon-ja"><summary><span class="gname">鷹弓型</span><span class="gcls">ディバインアーチャー</span><span class="gcount">全1章</span><span class="gby">by Elnath</span><span class="gsrv">Global</span><span class="gver">11/23版 <span>(11/23)</span></span></summary><div class="gbody"><p class="credit">原文: <a href="https://docs.google.com/document/d/1yBmvZRYrb1-oUlpJ06maoKdvcRWe_OwzBqqElHvBXi0/edit?tab=t.41d9lerlpbno#heading=h.vcousanf6wqi" target="_blank" rel="noopener">Elnath ↗</a></p><div class="ch-body"><h1 id="-鷹弓型-s4ガイド--ブラストショットビルドby-elnath">🦅 鷹弓型 S4ガイド — ブラストショットビルド（by Elnath）</h1>
 <p>※ 11/23更新版準拠。スキル説明や基本の立ち回りは扱わず、装備・アビリティ・因子・ローテーションだけをまとめたガイドです。</p>
@@ -16787,7 +17214,7 @@ S3では真実の因子で能力共鳴オーバーロードの維持率をかな
 </div></div></details>
 </section>
 </main><footer>各ガイドの著作権は原作者に帰属します。原文の作成日以降のアップデートで内容が変わっている可能性があります。</footer></section>
-<section class="lang" data-lang="zhTW" lang="zh-Hant" hidden><header><div class="hpic" aria-hidden="true"></div><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><circle cx="120" cy="80" r="46"/><circle cx="70" cy="110" r="34"/><circle cx="160" cy="118" r="30"/><rect x="60" y="110" width="110" height="38" rx="19"/></g></svg><div class="wrap"><h1>藍色協議：星痕共鳴<br>S4 職業攻略翻譯合集</h1><p class="lead">將海外社群攻略依繁體中文客戶端用語翻譯整理。點擊職業展開，點擊章節查看內容。</p><nav class="cnav"><div class="nrow" data-k="frost"><a class="nlab" href="#cls-frost-zhTW"><img src="img/cls_frost.webp" alt="" width="20" height="20">冰魔導師</a><span class="nchips"><a href="#frost-zhTW" class="">冰矛流<span class="ncnt">×2</span></a><a href="#frostbeam-zhTW" class="">射線流</a></span></div><div class="nrow" data-k="beat"><a class="nlab" href="#cls-beat-zhTW"><img src="img/cls_beat.webp" alt="" width="20" height="20">靈魂樂手</a><span class="nchips"><a href="#concerto-zhTW" class="">協奏流<span class="ncnt">×2</span></a><a href="#disso-zhTW" class="">狂音流</a></span></div><div class="nrow" data-k="twin"><a class="nlab" href="#cls-twin-zhTW"><img src="img/cls_twin.webp" alt="" width="20" height="20">赤炎狂戰士</a><span class="nchips"><a href="#formless-zhTW" class="">無相流</a><a href="#crimson-zhTW" class="">赤紅流</a></span></div><div class="nrow" data-k="storm"><a class="nlab" href="#cls-storm-zhTW"><img src="img/cls_storm.webp" alt="" width="20" height="20">雷影劍士</a><span class="nchips"><a href="#moon-zhTW" class="">月刃召喚流<span class="ncnt">×2</span></a><a href="#iaido-zhTW" class="">居合斬流</a></span></div><div class="nrow" data-k="verdant"><a class="nlab" href="#cls-verdant-zhTW"><img src="img/cls_verdant.webp" alt="" width="20" height="20">森語者</a><span class="nchips"><a href="#smite-zhTW" class="">懲擊流<span class="ncnt">×2</span></a><a href="#lifebind-zhTW" class="">癒合流<span class="ncnt">×2</span></a></span></div><div class="nrow" data-k="wind"><a class="nlab" href="#cls-wind-zhTW"><img src="img/cls_wind.webp" alt="" width="20" height="20">青嵐騎士</a><span class="nchips"><a href="#skyward-zhTW" class="">空戰流</a><a href="#vanguard-zhTW" class="">重裝流</a></span></div><div class="nrow" data-k="heavy"><a class="nlab" href="#cls-heavy-zhTW"><img src="img/cls_heavy.webp" alt="" width="20" height="20">巨刃守護者</a><span class="nchips"><a href="#earthforth-zhTW" class="">岩盾流</a></span></div><div class="nrow" data-k="marks"><a class="nlab" href="#cls-marks-zhTW"><img src="img/cls_marks.webp" alt="" width="20" height="20">神射手</a><span class="nchips"><a href="#falcon-zhTW" class="">馴鷹流<span class="ncnt">×2</span></a><a href="#wild-zhTW" class="">馭獸流</a></span></div></nav></div></header><main><section class="cls" id="cls-frost-zhTW"><h2 class="clsh"><span class="clsico"><img src="img/cls_frost.webp" alt="" width="28" height="28"></span>冰魔導師</h2>
+<section class="lang" data-lang="zhTW" lang="zh-Hant" hidden><header><div class="hpic" aria-hidden="true"></div><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><circle cx="120" cy="80" r="46"/><circle cx="70" cy="110" r="34"/><circle cx="160" cy="118" r="30"/><rect x="60" y="110" width="110" height="38" rx="19"/></g></svg><div class="wrap"><h1>藍色協議：星痕共鳴<br>S4 職業攻略翻譯合集</h1><p class="lead">將海外社群攻略依繁體中文客戶端用語翻譯整理。點擊職業展開，點擊章節查看內容。</p><nav class="cnav"><div class="nrow" data-k="frost"><a class="nlab" href="#cls-frost-zhTW"><img src="img/cls_frost.webp" alt="" width="20" height="20">冰魔導師</a><span class="nchips"><a href="#frost-zhTW" class="">冰矛流<span class="ncnt">×2</span></a><a href="#frostbeam-zhTW" class="">射線流</a></span></div><div class="nrow" data-k="beat"><a class="nlab" href="#cls-beat-zhTW"><img src="img/cls_beat.webp" alt="" width="20" height="20">靈魂樂手</a><span class="nchips"><a href="#concerto-zhTW" class="">協奏流<span class="ncnt">×2</span></a><a href="#disso-zhTW" class="">狂音流</a></span></div><div class="nrow" data-k="twin"><a class="nlab" href="#cls-twin-zhTW"><img src="img/cls_twin.webp" alt="" width="20" height="20">赤炎狂戰士</a><span class="nchips"><a href="#formless-zhTW" class="">無相流</a><a href="#crimson-zhTW" class="">赤紅流</a></span></div><div class="nrow" data-k="storm"><a class="nlab" href="#cls-storm-zhTW"><img src="img/cls_storm.webp" alt="" width="20" height="20">雷影劍士</a><span class="nchips"><a href="#moon-zhTW" class="">月刃召喚流<span class="ncnt">×2</span></a><a href="#iaido-zhTW" class="">居合斬流</a></span></div><div class="nrow" data-k="verdant"><a class="nlab" href="#cls-verdant-zhTW"><img src="img/cls_verdant.webp" alt="" width="20" height="20">森語者</a><span class="nchips"><a href="#smite-zhTW" class="">懲擊流<span class="ncnt">×2</span></a><a href="#lifebind-zhTW" class="">癒合流<span class="ncnt">×2</span></a></span></div><div class="nrow" data-k="wind"><a class="nlab" href="#cls-wind-zhTW"><img src="img/cls_wind.webp" alt="" width="20" height="20">青嵐騎士</a><span class="nchips"><a href="#skyward-zhTW" class="">空戰流</a><a href="#vanguard-zhTW" class="">重裝流</a></span></div><div class="nrow" data-k="heavy"><a class="nlab" href="#cls-heavy-zhTW"><img src="img/cls_heavy.webp" alt="" width="20" height="20">巨刃守護者</a><span class="nchips"><a href="#earthforth-zhTW" class="">岩盾流</a></span></div><div class="nrow" data-k="shield"><a class="nlab" href="#cls-shield-zhTW"><img src="img/cls_shield.webp" alt="" width="20" height="20">神盾騎士</a><span class="nchips"><a href="#radiant-zhTW" class="">光盾回復流</a></span></div><div class="nrow" data-k="marks"><a class="nlab" href="#cls-marks-zhTW"><img src="img/cls_marks.webp" alt="" width="20" height="20">神射手</a><span class="nchips"><a href="#falcon-zhTW" class="">馴鷹流<span class="ncnt">×2</span></a><a href="#wild-zhTW" class="">馭獸流</a></span></div></nav></div></header><main><section class="cls" id="cls-frost-zhTW"><h2 class="clsh"><span class="clsico"><img src="img/cls_frost.webp" alt="" width="28" height="28"></span>冰魔導師</h2>
 <details class="guide" id="frost-zhTW"><summary><span class="gname">冰矛流</span><span class="gcls">冰魔導師</span><span class="gcount">共8章</span><span class="gby">by ear123</span><span class="gsrv">Global</span><span class="gver">12/3版 <span>(12/07)</span></span></summary><div class="gbody"><p class="credit">原文: <a href="https://docs.google.com/document/d/1qU7JklDV8-gIsovIdkoDmABx4ciAXgyiyfj0dn6dIgU/edit?tab=t.4wvaxrbtqbe9#heading=h.ncmvveax3eg8" target="_blank" rel="noopener">ear123 ↗</a></p><details class="ch"><summary><span class="no">1</span>一頁總覽</summary><div class="ch-body"><h1 id="冰矛百科--冰矛流攻略">冰矛百科 — 冰矛流攻略</h1>
 <p class="sub">原作：ear123（The Iciclepedia）・繁體中文翻譯版・S4 版本</p>
 
@@ -24725,6 +25152,219 @@ S3 可以靠真實因子讓屬性共鳴超載的維持率非常高，但 S4 心�
 <li>給 5 秒免疫的小眾幻想。</li>
 <li>也給一點防禦力，可以用丹佛主動的 DoT 觸發。</li>
 <li>只在想跳過機制或 Boss 狂暴時拖時間才拿出來。</li>
+</ul>
+</div></details></div></details>
+</section>
+<section class="cls" id="cls-shield-zhTW"><h2 class="clsh"><span class="clsico"><img src="img/cls_shield.webp" alt="" width="28" height="28"></span>神盾騎士</h2>
+<details class="guide" id="radiant-zhTW"><summary><span class="gname">光盾回復流</span><span class="gcls">神盾騎士</span><span class="gcount">共7章</span><span class="gby">by 欧派</span><span class="gsrv cn">CN</span><span class="gver">S4 360</span></summary><div class="gbody"><p class="credit">原文: <a href="https://xhgm-mmm.cn/" target="_blank" rel="noopener">欧派 ↗</a> (發布者：缪缪缪)</p><details class="ch"><summary><span class="no">1</span>屬性值配比</summary><div class="ch-body"><h1 id="r-360-裝等光盾回復流攻略-by-欧派-zhTW">360 裝等光盾回復流攻略 by 欧派</h1>
+<p class="sub">國服攻略。屬性值配比表、中級節點效果、詞條收益計算表已轉為繁體中文，其他遊戲截圖保留原圖</p>
+<ul>
+<li>源作者 B 站空間：<a href="https://space.bilibili.com/407098223" target="_blank" rel="noopener">https://space.bilibili.com/407098223</a> · ID：セツナは未来をつかむ（剎那想要抓住未來）</li>
+<li>大家好，我派。本期給大家帶來 360 裝等光盾回復流的養成攻略和注意事項</li>
+</ul>
+<h2 id="r-屬性值配比-zhTW">屬性值配比</h2>
+<ul>
+<li>屬性值配比表：<a href="https://pan.quark.cn/s/ac092fd209dd?pwd=zqbn" target="_blank" rel="noopener">https://pan.quark.cn/s/ac092fd209dd?pwd=zqbn</a> 提取碼：zqbn</li>
+<div style="overflow-x:auto"><table><thead><tr><th>裝備部位</th><th>紫色詞條</th><th>裝備屬性</th><th>重鑄</th><th>印記</th><th>力量系不出</th></tr></thead><tbody><tr><td>武器</td><td>370 裝等紅武</td><td>急速 35000 · 精通 35000</td><td>–</td><td>–</td><td>–</td></tr><tr><td>頭盔</td><td>370 裝等套裝</td><td>急速 14875 · 精通 14875</td><td>精通 4050</td><td>精通 4040 · 全能 3520</td><td>–</td></tr><tr><td>護甲</td><td>370 裝等套裝</td><td>急速 14875 · 精通 14875</td><td>精通 4050</td><td>精通 4040 · 全能 3520</td><td>–</td></tr><tr><td>護手</td><td>370 裝等套裝</td><td>急速 14875 · 精通 14875</td><td>精通 4050</td><td>精通 4040 · 全能 3520</td><td>–</td></tr><tr><td>鞋子</td><td>370 裝等套裝</td><td>急速 14875 · 精通 14875</td><td>精通 4050</td><td>精通 4040 · 全能 3520</td><td>–</td></tr><tr><td>耳墜</td><td>–</td><td>急速 13500 · 全能 6750</td><td>精通 4050</td><td>–</td><td>精通</td></tr><tr><td>項鍊</td><td>–</td><td>精通 13500 · 全能 6750</td><td>精通 4050</td><td>–</td><td>急速</td></tr><tr><td>戒指</td><td>–</td><td>精通 13500 · 急速 6750</td><td>精通 4050</td><td>–</td><td>幸運</td></tr><tr><td>左手</td><td>370 裝等套裝</td><td>急速 14875 · 精通 14875</td><td>精通 4050</td><td>精通 3000 · 全能 2480</td><td>–</td></tr><tr><td>右手</td><td>370 裝等套裝</td><td>急速 14875 · 精通 14875</td><td>精通 4050</td><td>精通 3000 · 全能 2480</td><td>–</td></tr><tr><td>護符</td><td>–</td><td>精通 13500 · 急速 6750</td><td>精通 4050</td><td>精通 3000 · 全能 2480</td><td>全能</td></tr></tbody></table></div>
+</ul>
+<div style="overflow-x:auto"><table><thead><tr><th>屬性</th><th>裝備固定值</th><th>固定加成</th><th>百分比乘算</th><th>固定值最終百分比</th><th>百分比加算</th><th>初始屬性</th><th>面板屬性</th></tr></thead><tbody><tr><td>暴擊</td><td>0</td><td>0</td><td>0.00%</td><td>0.00%</td><td>0.00%</td><td>5.00%</td><td>5.00%</td></tr><tr><td>急速</td><td>151250</td><td>0</td><td>0.00%</td><td>43.04%</td><td>0.00%</td><td>0.00%</td><td>43.04%</td></tr><tr><td>幸運</td><td>0</td><td>0</td><td>0.00%</td><td>0.00%</td><td>0.00%</td><td>5.00%</td><td>5.00%</td></tr><tr><td>精通</td><td>230410</td><td>0</td><td>0.00%</td><td>53.51%</td><td>0.00%</td><td>6.00%</td><td>59.51%</td></tr><tr><td>全能</td><td>35020</td><td>0</td><td>0.00%</td><td>23.82%</td><td>0.00%</td><td>0.00%</td><td>23.82%</td></tr></tbody></table></div>
+<h2 id="r-屬性值思路-zhTW">屬性值思路</h2>
+<ul>
+<li><strong>精通（增加光鑄屏障生命值提升效果）：</strong>360 裝等光盾主要堆大精通。6 件套裝都是急速精通，4 件首飾儘量大精通小急速，沒有的話就大急速小全能，或者大精通小全能</li>
+<li><strong>急速（縮短聖令恢復時間、循環）：</strong>相比於 260 裝等，360 裝等急速屬性提升約 3%。未開啟冷酷征伐狀態下，聖令恢復時間為 5.37 秒；開啟冷酷征伐狀態下，算上 10 層悍勇無畏，聖令恢復時間為 3.26 秒；如果攜帶生命波動 +10% 急速，聖令恢復時間為 3.06 秒</li>
+<li>如果你真的不想堆急速，也沒有其他屬性能分配說實話。考慮到後期作為破韌工具人以及初始聖令恢復時間的容錯，還是老老實實堆大拇指屬性會好一些</li>
+<li><strong>全能：</strong>這是一項印記白給的屬性，對減傷提升很小，不用特意去堆</li>
+<li><strong>紫色詞條（進階詞條）：</strong>一般來說堆攻擊速度、物理攻擊力。有破韌需求才去調整破韌效率，主要影響帶冰魔情況下的 boss 戰</li>
+<li>不過我得提醒一下，破韌效率要根據隊伍的軸來調整，有時候並不是越高越好；要麼自己手動控制一下冷酷征伐、控制一下其他的技能、調整身位、主動收手。<strong>不要提前破韌</strong></li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">2</span>天賦</summary><div class="ch-body"><h2 id="r-天賦-zhTW">天賦</h2>
+<figure><img src="img/radiant_i22.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>ps：我個人還是建議保留一些左側的傷害天賦，例如冷酷征伐爆裂 & 裁決追擊。如果喜歡帶激勵聖詠心相儀，又不點傷害天賦是很容易 OT 的</li>
+<li>天賦思路：S4 賽季光盾選擇右線神聖印記路線，點法如上。神聖印記可以觸發 S4 賽季光盾 4 件套的效果，提供減傷</li>
+<li>光盾的天賦這方面由於沒有太大變動所以不再過多贅述，照著圖中點就行</li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">3</span>祈願心相儀</summary><div class="ch-body"><h2 id="r-1-首推肯定是幻滅崩界-zhTW">1. 首推肯定是幻滅崩界</h2>
+<figure><img src="img/radiant_i25.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>優勢：</strong>幻滅崩界啟動速度快，出傷快，直接有 10% 的祈願傷害減免而且不容易 OT。無論是道中還是 boss 戰都可以選擇，尤其是多動環境下的不二之選</li>
+<li><strong>劣勢：</strong>傷害上限比較差，站樁環境下不如戰意激盪；也沒有輔助能力，不如激勵聖詠；小節點的效果很一般</li>
+</ul>
+<h2 id="r-2-站樁環境選擇戰意激盪-zhTW">2. 站樁環境選擇戰意激盪</h2>
+<figure><img src="img/radiant_i26.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>優勢：</strong>滿層以後，可以提供最多 12% 祈願傷害減免，削減敵人 6% 攻擊力，18% 生命值上限。小節點的效果相當不錯，而且傷害上限比較高</li>
+<li><strong>劣勢：</strong>需要疊層，最快 5 秒到 6 秒才能疊一層，閃避和走動會掉層，疊滿層需要大量時間。多動環境下最好不要使用，一般打 boss 站樁不動的時候才需要攜帶戰意激盪</li>
+</ul>
+<h2 id="r-3-輔助隊友選擇激勵聖詠-zhTW">3. 輔助隊友選擇激勵聖詠</h2>
+<figure><img src="img/radiant_i29.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>優勢：</strong>能輔助隊友，初始效果（激勵）加強化（頌歌增幅）與小節點（破甲讚歌）相加，能給隊友提供 9.05% 祈願傷害加成，還可以點出免死（絕唱護魂），是輔助隊友的不二之選</li>
+<li><strong>劣勢：</strong>老實說不是很想推薦激勵聖詠，S4 賽季如果 T 沒有固定傷害，道中很容易 OT（大機甲重裝了解一下），尤其是不喜歡點固傷天賦的人</li>
+<li>推薦和奶媽溝通一下，如果奶媽不帶激勵聖詠你就帶上吧；奶媽帶激勵聖詠你也想帶的話，只能點出小節點（破甲讚歌），給隊友提供 5% 祈願傷害加成，但是其他節點的效果相當於沒有</li>
+<li>總之帶不帶激勵聖詠完全看你的隊友</li>
+</ul>
+<h2 id="r-閒言碎語-zhTW">閒言碎語</h2>
+<ul>
+<li>看得出來 S4 賽季策劃想讓 t 打一點固定傷害，但又不想讓 t 固定傷害太高，於是瘋狂技改 t 的固定傷害、承傷比例以及威脅值；賽季心相儀也被改得亂七八糟，不倫不類</li>
+<li>想打個固傷還要疊層；單純想帶激勵輔助，小節點更是糟糕，在我看來也是挺奇妙的。也許 t 的傷害真的太低導致道中瘋狂 OT 才讓策劃左右腦互駁吧</li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">4</span>因子分析</summary><div class="ch-body"><h2 id="r-因子中級節點效果一覽-zhTW">因子中級節點效果一覽</h2>
+<figure><img src="img/radiant_node_zhTW.webp" loading="lazy" alt=""></figure>
+<h2 id="r-1-神盾靈感因子-x6-g3-zhTW">1. 神盾靈感因子 X6·G3</h2>
+<figure><img src="img/radiant_i34.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>決心 +1 不知道陪伴了我們多久，無論是在道中拉怪還是光盾自循環方面，都是一個十分好用的因子</li>
+</ul>
+<h2 id="r-2-穩態因子-x4-g3-zhTW">2. 穩態因子 X4·G3</h2>
+<figure><img src="img/radiant_i35.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i36.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>受傷疊層，提供最多 12% 減傷；不想疊層可以帶穩態因子 X1·G3，距離越近減傷越高，提供最多 8% 減傷</li>
+</ul>
+<h2 id="r-3-神盾穩態因子-x1-g3-以及神盾穩態因子-x2-g3-zhTW">3. 神盾穩態因子 X1·G3 以及神盾穩態因子 X2·G3</h2>
+<figure><img src="img/radiant_i39.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i40.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>X1</strong> 適配所有環境，泛用性很高，例如：1、開局補滿聖盾。2、奶媽減傷給得多，有機會疊聖盾的時間點。3、躲蛋殼裡，或者職責技能減傷技能全開。4、猴盾的時候。等等。如果你不知道帶哪一個，就帶 X1 準沒錯</li>
+<li><strong>X2</strong> 減傷給得多，但是只有聖盾消失才給減傷而且持續時間很短，實戰中光盾的漏氣並不是一直在消失 & 恢復</li>
+<li>光盾的聖盾在某個爆發時間能疊上（例如減傷全交）。儘管增長速率比較慢，但還是存在。所以帶不帶 X2 說真看自己操作。（反正我更願意帶泛用性更高的 X1 適配所有環境，少 5.4% 減傷也不帶 X2）</li>
+</ul>
+<h2 id="r-4-神盾奇點因子-x3-g3-以及神盾奇點因子-x4-g3-zhTW">4. 神盾奇點因子 X3·G3 以及神盾奇點因子 X4·G3</h2>
+<figure><img src="img/radiant_i41.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i42.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>如果要攜帶決心 *1.5 因子，需要計算決心減免的比例，以及決心前受到的傷害。如果決心前受到的傷害過低（指未擊穿決心 & 未大幅度擊穿決心的兩種情況），決心 *1.5 因子反而是負面效果。但是高難本還是必帶的</li>
+<li><strong>帶卸甲因子真的很危險孩子們</strong>，受到的傷害 +50% 在一般減傷區間，它大幅度改變了你的承傷倍率</li>
+<li>根據我的粗略計算，帶上卸甲因子會使你受到的傷害增加 70.42%。（一般減傷區間由原來的 29% 變為了 -21%。假設怪物 100 攻擊，本來只會受到 71 傷害變為了 121 傷害，多受到 50/71=70.42% 的傷害，並非描述中的 50%）</li>
+<li>卸甲因子在你抗得住的情況下再帶吧，可以補一點傷害</li>
+<li>ps：t 都有一顆瘋魔輸出的心</li>
+</ul>
+<figure><img src="img/radiant_i30.webp" loading="lazy" alt=""></figure>
+<h2 id="r-5-神盾靈感因子-x7-g3-以及神盾靈感因子-x5-g3-以及神盾靈感因子-x8-g3-zhTW">5. 神盾靈感因子 X7·G3 以及神盾靈感因子 X5·G3 以及神盾靈感因子 X8·G3</h2>
+<figure><img src="img/radiant_i45.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i46.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i47.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>X7：</strong>帶聖光環形斬以後，先鋒追擊會附帶 2 道刀光，原本 2 段傷害變 4 段傷害，效果比較好看</li>
+<li><strong>X5：</strong>自動聖劍因子目前有 bug，不會附加任何效果，不過以後要修復了，可以帶上</li>
+<li><strong>X8：</strong>大聖環了解一下？（打出大聖環以後隊內語音：「你們看我的聖環大不大？」隊友：「啥比。」）</li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">5</span>因子詞條鑲嵌</summary><div class="ch-body"><h2 id="r-屬性映痕-zhTW">屬性映痕</h2>
+<figure><img src="img/radiant_dr_zhTW.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>10 個屬性映痕槽位，全部鑲嵌<strong>「祈願傷害減免 +1.67%」</strong></li>
+<li>不需要「+10% 精通 -6% 幸運」，也不需要「生命值 +2.5%」。無腦祈願傷害減免拉滿就行</li>
+<li>（如果你有興趣，可以到光盾詞條收益表上自己填一下數值）</li>
+<li>光盾詞條收益表：<a href="https://pan.quark.cn/s/06ab562453ee?pwd=juk5" target="_blank" rel="noopener">https://pan.quark.cn/s/06ab562453ee?pwd=juk5</a> 提取碼：juk5</li>
+</ul>
+<h3 id="r-光盾聖遺物詞條收益計算-賽季減傷與生命值詞條相關-zhTW">光盾聖遺物詞條收益計算（賽季減傷與生命值詞條相關）</h3>
+<div style="overflow-x:auto"><table><thead><tr><th>初始血量</th><th>紅武加成</th><th>天賦加成</th><th>模組加成</th><th>詞條加成</th><th>生命值總加成</th><th>站街血量</th><th>精通</th><th>光鑄屏障提升百分比（1% 精通提升 3%）</th><th>1 層光鑄屏障最終加成血量（初始為 2%）</th><th>光鑄屏障層數（最大為 12）</th><th>當前光鑄屏障提供最終生命值</th><th>最終血量</th><th>未加入詞條最終血量</th><th>詞條給與生命值</th><th>詞條折扣成 14% 決心減傷</th><th>詞條折扣成 21% 決心減傷</th></tr></thead><tbody><tr><td>650000</td><td>15.00%</td><td>12.00%</td><td>3.00%</td><td>0.00%</td><td>30.00%</td><td>845000</td><td>60.00%</td><td>180%</td><td>5.600%</td><td>12</td><td>67.20%</td><td>1412840</td><td>1412840</td><td>0</td><td>0</td><td>0</td></tr><tr><td>650000</td><td>15.00%</td><td>12.00%</td><td>3.00%</td><td><strong>25.00%</strong></td><td>55.00%</td><td>1007500</td><td>60.00%</td><td>180%</td><td>5.600%</td><td>12</td><td>67.20%</td><td>1684540</td><td>1412840</td><td><strong>271700</strong></td><td><strong>38038</strong></td><td><strong>57057</strong></td></tr></tbody></table></div>
+<ul>
+<li>模組加成：按理說是 4%，這裡方便取整，用 5 級模組</li>
+<li>因子詞條的生命值加成與紅武、天賦、模組加算。舉個例子：紅武 15% + 天賦 12% + 模組 3% + 詞條 25%</li>
+<li>37% 以上生命值詞條加成，決心的 EHP 才會高於 16.7% 的賽季減傷詞條。但是目前金色只有 25% 生命值</li>
+</ul>
+<h3 id="r-光明決心與奇點因子-200-萬血-zhTW">光明決心與奇點因子（200 萬血）</h3>
+<div style="overflow-x:auto"><table><thead><tr><th>生命值</th><th>光明決心減傷比例</th><th>光明決心減傷固定值</th><th>決心前受到傷害</th><th>最終受到傷害</th></tr></thead><tbody><tr><td>2000000</td><td>14%</td><td>280000</td><td>350000</td><td>70000</td></tr><tr><td>2000000</td><td>21%</td><td>420000</td><td>350000</td><td>70000</td></tr></tbody></table></div>
+<ul>
+<li>1. 當傷害 < 35 萬時：不攜帶因子更優（固定減免 28 萬 > 保底機制）</li>
+<li>2. 當傷害 > 35 萬時：攜帶因子更優（保底 20% 承傷 < 固定減免）</li>
+<li>3. 35 萬 = 28 萬 ÷ (1-20%)，即不攜帶因子承受傷害 = 攜帶因子保底傷害的臨界點</li>
+<li>4. 52.5 萬 = 42 萬 ÷ (1-20%)，即攜帶因子理論減免 = 保底傷害的臨界點</li>
+<li>假設你 370 裝能到 200w 血，那麼你帶 1.5X 決心因子以後：決心前最多受到單發 52.5w 傷害。超過這個數值，面對複數敵人就要考慮切職業，要麼喊個癒合，要麼帶職責（你已經被大穿決心）。雖然我覺得你根本到不了 200w 血</li>
+</ul>
+<h3 id="r-光明決心與奇點因子-150-萬血-zhTW">光明決心與奇點因子（150 萬血）</h3>
+<div style="overflow-x:auto"><table><thead><tr><th>生命值</th><th>光明決心減傷比例</th><th>光明決心減傷固定值</th><th>決心前受到傷害</th><th>最終受到傷害</th></tr></thead><tbody><tr><td>1500000</td><td>14%</td><td>210000</td><td>262500</td><td>52500</td></tr><tr><td>1500000</td><td>21%</td><td>315000</td><td>262500</td><td>52500</td></tr></tbody></table></div>
+<ul>
+<li>1. 當傷害 < 26.25 萬時：不攜帶因子更優（固定減免 21 萬 > 保底機制）</li>
+<li>2. 當傷害 > 26.25 萬時：攜帶因子更優（保底 20% 承傷 < 固定減免）</li>
+<li>3. 26.25 萬 = 21 萬 ÷ (1-20%)，即不攜帶因子承受傷害 = 攜帶因子保底傷害的臨界點</li>
+<li>4. 39.375 萬 = 31.5 萬 ÷ (1-20%)，即攜帶因子理論減免 = 保底傷害的臨界點</li>
+<li>攜帶因子後，無論如何至少受到決心前 20% 傷害</li>
+</ul>
+<h3 id="r-有效血量-ehp-比較-zhTW">有效血量（EHP）比較</h3>
+<p class="sub">默認賽季減傷初始為 31.6%（節點 10% + 因子 12% + 9.6%）</p>
+<div style="overflow-x:auto"><table><thead><tr><th>詞條</th><th>血量</th><th>有效血量不包含決心</th><th>14% 決心減免值</th><th>21% 決心減免值</th><th>實際有效血量（14% 決心）（EHP）</th><th>實際有效血量（21% 決心）（EHP）</th></tr></thead><tbody><tr><td>帶 16.7% 賽季減傷詞條</td><td>1412840</td><td>2732765.957</td><td>197797.6</td><td>296696.4</td><td><strong>2930563.557</strong></td><td><strong>3029462.357</strong></td></tr><tr><td>帶生命 25% 生命值詞條</td><td>1684540</td><td>2462777.778</td><td>235835.6</td><td>353753.4</td><td><strong>2698613.378</strong></td><td><strong>2816531.178</strong></td></tr></tbody></table></div>
+<ul>
+<li>EHP = 生命值 / (1 - 賽季減傷) + 決心減傷值。你可以理解為一擊線</li>
+</ul>
+<h3 id="r-結論-zhTW">結論</h3>
+<ul>
+<li><strong>無論何種（無論你打詞條前站街多少血）的情況下，賽季減傷詞條要大於生命值詞條</strong>，除非生命值詞條加成能在 37% 以上，就是單個金色生命值詞條 3.7% 把決心 EHP 提高</li>
+<li>能理解堆生命值詞條站街血量多好看，但是實際收益是遠不如賽季減傷詞條的。而且攜帶 1.5X 決心以後，至少會受到決心前 20% 的傷害，這種情況下<strong>更需要賽季減傷詞條</strong></li>
+<li>((X×1.3×1.672)/(1-0.483)) + (X×1.3×1.672)×0.14 = ((X×1.55×1.672)/(1-0.316)) + (X×1.55×1.672)×0.14。<strong>唯一解是 X=0</strong></li>
+<li>X 為初始血量，你可以理解為打詞條前站街血量，雖然不是</li>
+<li>這個方程代表「16.7% 賽季減傷詞條」和「25% 生命值詞條」收益完全相等的臨界狀態</li>
+<li>這意味著，無論你的基礎生命值是多少，<strong>「16.7% 減傷詞條」的收益始終大於「25% 生命值詞條」</strong></li>
+<li>ps：可自行修改初始血量查看表的變動</li>
+<li>ps：其實可以發現，光盾的<strong>一擊線在未開啟決心的情況下也比較高</strong>，因為有高額的決心前有效血量（賽季減傷 + 光鑄屏障給與生命值），決心只是為了抵擋高頻傷害。這也是為什麼你<strong>吃單發死刑（巨龍爪痕除外）</strong>開不開決心根本無所謂。血量硬扛，明白？</li>
+</ul>
+<h3 id="r-受到傷害比較-zhTW">受到傷害比較</h3>
+<div style="overflow-x:auto"><table><thead><tr><th>詞條</th><th>初始受到傷害</th><th>承傷倍率</th><th>決心減免（14%）</th><th>最終受到傷害</th><th>21% 決心減免值</th><th>最終受到傷害</th></tr></thead><tbody><tr><td>賽季減傷 48.3%（16.7% 賽季減傷詞條），1412840</td><td>517,183.33</td><td>0.517</td><td>197797.6</td><td>69586.18161</td><td>296696.4</td><td>−29312.61839</td></tr><tr><td>賽季減傷 31.6%（25% 血量詞條），1684540</td><td>517,183.33</td><td>0.684</td><td>235835.6</td><td>117917.7977</td><td>353753.4</td><td>−0.00228</td></tr></tbody></table></div>
+<ul>
+<li>我連決心前 20% 傷害都不算你的了，都比不過賽季減傷，上方受到傷害始終最低</li>
+</ul>
+<h3 id="r-為什麼最終會這種結論-zhTW">為什麼最終會這種結論？</h3>
+<ul>
+<li>其實很簡單：請仔細觀察<strong>承傷倍率</strong>。一個是 0.517；一個是 0.684</li>
+<li>賽季減傷<strong>改變承傷倍率（乘法）</strong>；生命值只<strong>改變決心減免（減法）</strong></li>
+<li>現在<strong>乘法變動數值比減法要大</strong>，所以改變承傷倍率區收益高，明白嗎？</li>
+<li>（那什麼情況下減法比乘法變動要大呢？有的兄弟有的，<strong>生命值 +100%</strong> 試試看。但是可惜金色生命值最多 <strong>+25% 生命值</strong>，所以沒法做到）</li>
+<li>還有，別問什麼帶賊護、火魔什麼的東西，我尋思詞條收益和這兩有啥關係，<strong>你要帶的話兩種情況不得同時帶嗎，基礎血量大伙不都一樣嗎？</strong>換算過來就是兩邊同時 *N，最後約掉，等於沒有</li>
+<li>現在唯一的變量就是承傷倍率和決心減免。說真的，這樣都無法理解的話，你可以直接去問 AI，我說實話我也沒招了</li>
+</ul>
+<h2 id="r-職業映痕-zhTW">職業映痕</h2>
+<figure><img src="img/radiant_i59.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i60.webp" loading="lazy" alt=""></figure>
+<figure><img src="img/radiant_i61.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>10 個職業映痕槽位，任意，目前不影響，挑選戰力高的帶就行</li>
+<li>如果你想卸甲就聖劍，不想卸甲就冷酷征伐或者冷酷征伐爆裂倍率，但是我不推薦你強行去追</li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">6</span>模組</summary><div class="ch-body"><h2 id="r-模組-zhTW">模組</h2>
+<figure><img src="img/radiant_i62.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>抵禦物理和抵禦魔法必帶</strong>，基礎款模組，比較好湊。抵禦魔法提供耐力、生命、魔法削減；抵禦物理提供物理削減，與天賦相加就是 15% 物理削減</li>
+<li>攻速專注可選：改善手感</li>
+<li>生命波動可選：假設波急速，能到 113% 急速，就是 3.06 秒的聖令恢復時間</li>
+<li>絕境守護可選：只看 3.5% 的傷害減免其實也可以</li>
+</ul>
+</div></details><details class="ch"><summary><span class="no">7</span>戰鬥幻想</summary><div class="ch-body"><h2 id="r-戰鬥幻想-zhTW">戰鬥幻想</h2>
+<ul>
+<li>幻想這方面成本比較大，自己考慮清楚再做！如果你覺得不划算或者怎麼樣怎樣的，就是有猶豫，<strong>猶豫 = 別做</strong></li>
+<li>目前必做的幻想就是<strong>丹佛和山賊頭目</strong>，其他幻想自行考慮，這裡舉例幾個我平時用得多的幻想組合</li>
+</ul>
+<h2 id="r-道中-zhTW">道中</h2>
+<figure><img src="img/radiant_i63.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>一般情況下，道中帶 <strong>0 階丹佛和 5 階山賊頭目</strong>就行（山賊主動給全隊加攻擊力，被動灼燒敵人穩仇）</li>
+</ul>
+<figure><img src="img/radiant_i64.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>如果道中壓力很大，就帶 <strong>0 階丹佛和 5 階寒霜食人魔</strong>（冰魔主動冰凍敵人和快速破韌，降低生存壓力）</li>
+<li>道中幻想配置非常靈活，請根據你的隊友配置自行調整，有的隊伍甚至可以不帶丹佛聚怪</li>
+</ul>
+<h2 id="r-boss-戰-zhTW">BOSS 戰</h2>
+<figure><img src="img/radiant_i68.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>10D 軸</strong>，就帶 5 階蒂娜和 5 階山賊頭目</li>
+<li>蒂娜：全隊技能冷卻速度提升 100%，持續 20 秒。60 秒內虛弱</li>
+<li>山賊頭目：大範圍內，隊友攻擊力提升 10%，自己提升 30%，持續 15 秒</li>
+</ul>
+<figure><img src="img/radiant_i69.webp" loading="lazy" alt=""></figure>
+<ul>
+<li><strong>5D 軸</strong>，就帶 5 階空洞監察者／5 階夢現宿主和 5 階山賊頭目</li>
+<li>空洞監察者範圍比較小，基本只有近戰隊友能吃到，把遠程隊友喊過來一起吃也可以。不過空洞監察者的被動 AOE 傷害範圍很大，道中也可以帶，效果還不錯，不容易 OT</li>
+<li>夢現宿主是 S4 賽季岩盾專屬新幻想，光盾其實也能用，但是這裡就不推薦一般玩家去做了。（boss 戰可以猴山賊和蝦姑）如果你不想帶監控和蝦姑的話其實也沒什麼好帶的。（帶 5 階塔塔、5 階法法菈保下隊友也行）</li>
+<li>空洞監察者主動效果：小範圍內，隊友攻速提升 6%，攻擊力提升 6%，施法速度提升 12%，自身生效 2.5 倍，持續 15 秒</li>
+</ul>
+<figure><img src="img/radiant_i70.webp" loading="lazy" alt=""></figure>
+<p class="sub">空洞監察者被動效果</p>
+<figure><img src="img/radiant_i71.webp" loading="lazy" alt=""></figure>
+<ul>
+<li>特殊情況需要破韌就 5 冰 5 賊</li>
+<li>到這裡 360 裝等光盾已經講完。還有什麼問題或者討論事項私聊我就行。我派，下期再見！</li>
 </ul>
 </div></details></div></details>
 </section>

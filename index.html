@@ -27531,14 +27531,14 @@ window.addEventListener('hashchange',open);open();
 }
 // View counter: +1 once per browser session, live site only; local preview uses a separate test key. Stays hidden if the service is down.
 {
-const BASE=4631; // rough estimate of visits before the counter was added
+const BASE=14006; // rough estimate of visits before the counter was added
 const live=location.hostname==='atriel1999.github.io';
 let seen=false;try{seen=!!sessionStorage.getItem('bpsr-hit')}catch(e){}
 fetch('https://abacus.jasoncameron.dev/'+(seen?'get':'hit')+'/va6ebf84fd5cac6ad/'+(live?'views':'test'),{referrerPolicy:'no-referrer'})
 .then(r=>r.ok?r.json():Promise.reject()).then(d=>{
   if(!Number.isFinite(d.value))return;
   try{sessionStorage.setItem('bpsr-hit','1')}catch(e){}
-  document.querySelectorAll('.hits').forEach(s=>{s.textContent=(BASE+d.value).toLocaleString('en-US');s.hidden=false});
+  document.querySelectorAll('.hits').forEach(s=>{s.textContent=s.title+' '+(BASE+d.value).toLocaleString('en-US');s.hidden=false});
 }).catch(()=>{});
 }
 </script>

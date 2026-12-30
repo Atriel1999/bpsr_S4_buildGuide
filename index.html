@@ -90,12 +90,237 @@ section[lang=zh-Hant]{font-family:"Noto Sans TC","Noto Sans KR",system-ui,sans-s
 .cls{max-width:820px;margin:0 auto 26px;padding:12px 12px 14px;border:1px solid var(--line);border-radius:20px;background:color-mix(in srgb,var(--sky2) 60%,transparent);scroll-margin-top:56px}.cls>.guide{margin-bottom:10px}.cls>.guide:last-child{margin-bottom:0}.clsh{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:900;margin:2px 4px 12px;line-height:1.3}.clsico{width:38px;height:38px;border-radius:11px;background:var(--sky);color:#fff;display:grid;place-items:center;flex:none}nav.cnav{display:grid;gap:8px}.nlab img{flex:none}.cls .gcls{display:none}nav.cnav{grid-template-columns:max-content 1fr;column-gap:10px}.nrow{display:contents}.nchips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.nrow a.nlab{background:transparent;color:#fff;box-shadow:none;padding:4px 0;min-height:44px;gap:6px;font-size:13px}.nrow a.nlab:hover,.nrow a.nlab:focus-visible{background:transparent;text-decoration:underline}@media(max-width:600px){nav.cnav{grid-template-columns:1fr}.nrow a.nlab{min-height:28px;margin-top:4px}.cls{padding:8px 8px 10px}}
 .guide{scroll-margin-top:56px}
 .hpic{position:absolute;inset:0 0 0 auto;width:min(70%,900px);background:var(--hp,none) center 30%/cover no-repeat;opacity:0;transition:opacity .3s;pointer-events:none;-webkit-mask-image:linear-gradient(to right,transparent,#000 40%);mask-image:linear-gradient(to right,transparent,#000 40%)}header>.wrap{z-index:1}@media(hover:hover){header:has(.nrow[data-k=frost]:hover) .hpic{--hp:url(img/bg_frost.webp);opacity:.75}header:has(.nrow[data-k=beat]:hover) .hpic{--hp:url(img/bg_beat.webp);opacity:.75}header:has(.nrow[data-k=twin]:hover) .hpic{--hp:url(img/bg_twin.webp);opacity:.75}header:has(.nrow[data-k=storm]:hover) .hpic{--hp:url(img/bg_storm.webp);opacity:.75}header:has(.nrow[data-k=verdant]:hover) .hpic{--hp:url(img/bg_verdant.webp);opacity:.75}header:has(.nrow[data-k=wind]:hover) .hpic{--hp:url(img/bg_wind.webp);opacity:.75}header:has(.nrow[data-k=heavy]:hover) .hpic{--hp:url(img/bg_heavy.webp);opacity:.75}
-header:has(.nrow[data-k=shield]:hover) .hpic{--hp:url(img/bg_shield.webp);opacity:.75}header:has(.nrow[data-k=marks]:hover) .hpic{--hp:url(img/bg_marks.webp);opacity:.75}}
+header:has(.nrow[data-k=rimuru]:hover) .hpic{--hp:url(img/bg_rimuru.webp);opacity:.75}header:has(.nrow[data-k=shield]:hover) .hpic{--hp:url(img/bg_shield.webp);opacity:.75}header:has(.nrow[data-k=marks]:hover) .hpic{--hp:url(img/bg_marks.webp);opacity:.75}}
+.nemo{width:20px;text-align:center;flex:none}.tw{overflow-x:auto;margin:10px 0}.tw th{background:var(--sky2);text-align:left}.ch-body strong.hot{color:light-dark(#d33,#ff8a80)}.tg{border:1px solid var(--line);border-radius:10px;margin:10px 0}.tg>summary{cursor:pointer;padding:10px 14px;font-weight:700}.tg>summary:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}.tg>div{padding:0 12px 10px}
 </style>
 </head>
 <body>
 <div class="langbar" role="group" aria-label="Language"><button type="button" data-set="ko">한국어</button><button type="button" data-set="ja">日本語</button><button type="button" data-set="zhTW">繁體中文</button><button type="button" data-set="en">English</button></div>
-<section class="lang" data-lang="ko" lang="ko" hidden><header><span class="hits" title="조회수" hidden></span><div class="hpic" aria-hidden="true"></div><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><circle cx="120" cy="80" r="46"/><circle cx="70" cy="110" r="34"/><circle cx="160" cy="118" r="30"/><rect x="60" y="110" width="110" height="38" rx="19"/></g></svg><div class="wrap"><h1>블루 프로토콜: 스타 레조넌스<br>S4 직업 공략 번역 모음</h1><p class="lead">해외 커뮤니티 공략을 한국 서버 용어로 번역·정리했어요. 직업을 누르면 펼쳐지고, 챕터를 누르면 내용이 보여요.</p><nav class="cnav"><div class="nrow" data-k="frost"><a class="nlab" href="#cls-frost-ko"><img src="img/cls_frost.webp" alt="" width="20" height="20">프로스트메이지</a><span class="nchips"><a href="#frost-ko" class="">얼창<span class="ncnt">×2</span></a><a href="#frostbeam-ko" class="">얼빔</a></span></div><div class="nrow" data-k="beat"><a class="nlab" href="#cls-beat-ko"><img src="img/cls_beat.webp" alt="" width="20" height="20">비트퍼포머</a><span class="nchips"><a href="#concerto-ko" class="">협주<span class="ncnt">×2</span></a><a href="#disso-ko" class="">음파</a></span></div><div class="nrow" data-k="twin"><a class="nlab" href="#cls-twin-ko"><img src="img/cls_twin.webp" alt="" width="20" height="20">트윈스트라이커</a><span class="nchips"><a href="#formless-ko" class="">무상</a><a href="#crimson-ko" class="">적홍</a></span></div><div class="nrow" data-k="storm"><a class="nlab" href="#cls-storm-ko"><img src="img/cls_storm.webp" alt="" width="20" height="20">스톰블레이드</a><span class="nchips"><a href="#moon-ko" class="">월광<span class="ncnt">×2</span></a><a href="#iaido-ko" class="">발도</a></span></div><div class="nrow" data-k="verdant"><a class="nlab" href="#cls-verdant-ko"><img src="img/cls_verdant.webp" alt="" width="20" height="20">실반오라클</a><span class="nchips"><a href="#smite-ko" class="">숲의 심판<span class="ncnt">×2</span></a><a href="#lifebind-ko" class="">숲의 치유<span class="ncnt">×2</span></a></span></div><div class="nrow" data-k="wind"><a class="nlab" href="#cls-wind-ko"><img src="img/cls_wind.webp" alt="" width="20" height="20">윈드나이트</a><span class="nchips"><a href="#skyward-ko" class="">난무</a><a href="#vanguard-ko" class="">질풍</a></span></div><div class="nrow" data-k="heavy"><a class="nlab" href="#cls-heavy-ko"><img src="img/cls_heavy.webp" alt="" width="20" height="20">헤비가디언</a><span class="nchips"><a href="#earthforth-ko" class="">암방</a></span></div><div class="nrow" data-k="shield"><a class="nlab" href="#cls-shield-ko"><img src="img/cls_shield.webp" alt="" width="20" height="20">실드나이트</a><span class="nchips"><a href="#radiant-ko" class="">광휘의 축복</a></span></div><div class="nrow" data-k="marks"><a class="nlab" href="#cls-marks-ko"><img src="img/cls_marks.webp" alt="" width="20" height="20">디바인아처</a><span class="nchips"><a href="#falcon-ko" class="">매활<span class="ncnt">×2</span></a><a href="#wild-ko" class="">늑활</a></span></div></nav></div></header><main><section class="cls" id="cls-frost-ko"><h2 class="clsh"><span class="clsico"><img src="img/cls_frost.webp" alt="" width="28" height="28"></span>프로스트메이지</h2>
+<section class="lang" data-lang="ko" lang="ko" hidden><header><span class="hits" title="조회수" hidden></span><div class="hpic" aria-hidden="true"></div><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><circle cx="120" cy="80" r="46"/><circle cx="70" cy="110" r="34"/><circle cx="160" cy="118" r="30"/><rect x="60" y="110" width="110" height="38" rx="19"/></g></svg><div class="wrap"><h1>블루 프로토콜: 스타 레조넌스<br>S4 직업 공략 번역 모음</h1><p class="lead">해외 커뮤니티 공략을 한국 서버 용어로 번역·정리했어요. 직업을 누르면 펼쳐지고, 챕터를 누르면 내용이 보여요.</p><nav class="cnav"><div class="nrow" data-k="rimuru"><a class="nlab" href="#cls-rimuru-ko"><span class="nemo" aria-hidden="true">💧</span>리무루</a><span class="nchips"><a href="#rimuru-ko">리무루 공략</a></span></div><div class="nrow" data-k="frost"><a class="nlab" href="#cls-frost-ko"><img src="img/cls_frost.webp" alt="" width="20" height="20">프로스트메이지</a><span class="nchips"><a href="#frost-ko" class="">얼창<span class="ncnt">×2</span></a><a href="#frostbeam-ko" class="">얼빔</a></span></div><div class="nrow" data-k="beat"><a class="nlab" href="#cls-beat-ko"><img src="img/cls_beat.webp" alt="" width="20" height="20">비트퍼포머</a><span class="nchips"><a href="#concerto-ko" class="">협주<span class="ncnt">×2</span></a><a href="#disso-ko" class="">음파</a></span></div><div class="nrow" data-k="twin"><a class="nlab" href="#cls-twin-ko"><img src="img/cls_twin.webp" alt="" width="20" height="20">트윈스트라이커</a><span class="nchips"><a href="#formless-ko" class="">무상</a><a href="#crimson-ko" class="">적홍</a></span></div><div class="nrow" data-k="storm"><a class="nlab" href="#cls-storm-ko"><img src="img/cls_storm.webp" alt="" width="20" height="20">스톰블레이드</a><span class="nchips"><a href="#moon-ko" class="">월광<span class="ncnt">×2</span></a><a href="#iaido-ko" class="">발도</a></span></div><div class="nrow" data-k="verdant"><a class="nlab" href="#cls-verdant-ko"><img src="img/cls_verdant.webp" alt="" width="20" height="20">실반오라클</a><span class="nchips"><a href="#smite-ko" class="">숲의 심판<span class="ncnt">×2</span></a><a href="#lifebind-ko" class="">숲의 치유<span class="ncnt">×2</span></a></span></div><div class="nrow" data-k="wind"><a class="nlab" href="#cls-wind-ko"><img src="img/cls_wind.webp" alt="" width="20" height="20">윈드나이트</a><span class="nchips"><a href="#skyward-ko" class="">난무</a><a href="#vanguard-ko" class="">질풍</a></span></div><div class="nrow" data-k="heavy"><a class="nlab" href="#cls-heavy-ko"><img src="img/cls_heavy.webp" alt="" width="20" height="20">헤비가디언</a><span class="nchips"><a href="#earthforth-ko" class="">암방</a></span></div><div class="nrow" data-k="shield"><a class="nlab" href="#cls-shield-ko"><img src="img/cls_shield.webp" alt="" width="20" height="20">실드나이트</a><span class="nchips"><a href="#radiant-ko" class="">광휘의 축복</a></span></div><div class="nrow" data-k="marks"><a class="nlab" href="#cls-marks-ko"><img src="img/cls_marks.webp" alt="" width="20" height="20">디바인아처</a><span class="nchips"><a href="#falcon-ko" class="">매활<span class="ncnt">×2</span></a><a href="#wild-ko" class="">늑활</a></span></div></nav></div></header><main><section class="cls" id="cls-rimuru-ko"><h2 class="clsh"><span class="clsico" aria-hidden="true">💧</span>리무루</h2>
+<details class="guide" id="rimuru-ko"><summary><span class="gname">리무루 공략</span><span class="gcount">8장</span><span class="gby">by Atriel</span><span class="gver">12/30판</span></summary><div class="gbody"><p class="credit">작성: Atriel</p><details class="ch"><summary><span class="no">1</span>리무루 알아보기</summary><div class="ch-body">
+<p><strong>흑염 돌진참(1번)과 염광 관류가 전체 딜의 약 80%</strong><br>이 둘을 얼마나 자주, 세게 쓰느냐가 전부</p>
+<h2>변신하면 바뀌는 능력치</h2>
+<div class="tw"><table><thead><tr><th>내 능력치</th><th>변신 후</th></tr></thead><tbody><tr><td>힘, 민첩, 지력 2</td><td>공격력 1</td></tr><tr><td>내구력 1</td><td>최대 체력 8</td></tr><tr><td>속공 1%</td><td>공격 속도 1% + 흑염 돌진참 쿨타임 회복 1.5%</td></tr><tr><td>숙련 1%</td><td>흑염 돌진참과 염광 관류의 원소 대미지 1.85%</td></tr><tr><td>만능</td><td>그대로</td></tr></tbody></table></div>
+<h2>스킬 배율 (5돌파)</h2>
+<div class="tw"><table><thead><tr><th>스킬</th><th>배율</th><th>쿨타임</th><th>분신이 따라 쓸 때</th></tr></thead><tbody><tr><td>평타 1타 / 2타 / 3타</td><td>1,120% / 1,344% / 2,016%</td><td>-</td><td>375% / 450% / 675%</td></tr><tr><td><strong>흑염 돌진참</strong> (1번)</td><td><strong>10,640%</strong></td><td>6초, 2번 충전</td><td>10,640%</td></tr><tr><td><strong>염광 관류</strong></td><td>1타당 <strong>3,640%</strong></td><td>없음 (코어로 발동)</td><td>1타당 3,640%</td></tr><tr><td>분신체</td><td>-</td><td>30초, 16초 유지</td><td>-</td></tr><tr><td>메기도 (궁극기)</td><td>1타당 2,519.9%</td><td>60초</td><td>안 씀</td></tr></tbody></table></div>
+<h2>마소 코어</h2>
+<p>코어는 6개<br><strong>청색은 충전된 코어, 흑색은 다 쓴 코어</strong>라고 보면 됨</p>
+<div class="tw"><table><thead><tr><th>행동</th><th>코어</th></tr></thead><tbody><tr><td>평타 3타까지 사용</td><td>2개 충전</td></tr><tr><td>흑염 돌진참</td><td>2개 사용</td></tr><tr><td>염광 관류</td><td>4개 사용</td></tr><tr><td>메기도</td><td>전부 충전</td></tr></tbody></table></div>
+<p>흑염 돌진참으로 코어를 8개 쓰면, 즉 <strong>돌진참 4번마다 염광 관류를 1번</strong> 쓸 수 있음</p>
+<h2>스킬 순서</h2>
+<ol><li><strong>분신체</strong>를 먼저 소환하고, 바로 <strong>흑염 돌진참을 2번</strong> 사용<br>분신이 돌진참을 같은 배율로 따라 쓰고, 분신 소환 뒤 첫 돌진참은 충전 1번을 돌려줌</li>
+<li>분신을 쓰기 전에 돌진참 충전 2번과 코어 4개를 준비해 두기</li>
+<li>평타 3타로 코어를 채우면서 돌진참을 쓰고, 염광 관류가 켜지면 코어 4개를 모아서 사용</li>
+<li><strong>메기도</strong>는 <strong>코어 6개를 다 쓴 뒤</strong>에 사용하기 (코어 0개일때)<br>코어가 전부 충전되고, 쿨타임 50%를 돌려받아 <strong>30초마다</strong> 쓸 수 있음</li></ol>
+</div></details>
+<details class="ch"><summary><span class="no">2</span>내 빌드 고르기</summary><div class="ch-body">
+<p>리무루와 같이 끼는 이매진에 따라 <strong>치명 빌드</strong>와 <strong>숙련 빌드</strong>로 나뉨<br>변신하면 직업 스킬은 쓰지 않으니, 직업은 <strong>레이드 장비에 붙는 스탯</strong>을 보고 고르기</p>
+<div class="tw"><table><thead><tr><th></th><th>치명 빌드</th><th>숙련 빌드</th></tr></thead><tbody><tr><td><strong>이매진</strong></td><td><strong>이그레우스</strong></td><td><strong>베루도라</strong> (없으면 환영 거미게 또는 나츠)</td></tr><tr><td><strong>370+360 최종 장비</strong></td><td><strong>제일 강력한 빌드</strong></td><td>치명 빌드보다 낮음</td></tr><tr><td><strong>350+340 장비</strong></td><td>숙련 빌드와 거의 같음</td><td>치명 빌드와 거의 같음</td></tr><tr><td><strong>챙기는 스탯</strong></td><td><strong>치명타를 숙련보다 살짝 높게</strong>, 그다음 속공</td><td><strong>숙련을 제일 높게</strong>, 그다음 속공, 치명타</td></tr><tr><td><strong>추천 직업</strong></td><td><strong>질풍, 발도, 매활</strong></td><td>베루도라는 <strong>질풍, 매활</strong><br>나츠는 <strong>질풍</strong></td></tr><tr><td><strong>무기 대미지 옵션</strong></td><td><strong>치명타 대미지 15%</strong></td><td><strong>물리 대미지 8%</strong></td></tr><tr><td><strong>무기 스탯 옵션</strong></td><td><strong>치명타 6% + 숙련 6%</strong></td><td><strong>숙련 6% + 속공 6%</strong></td></tr><tr><td><strong>쓰는 방식</strong></td><td>변신을 풀고 이그레우스를 쓴 뒤 다시 변신</td><td>변신한 채로 계속 싸움<br>환영 거미게는 변신을 풀고 사용</td></tr></tbody></table></div>
+<ul><li><strong>이그레우스</strong>가 있으면 3장 참고</li>
+<li><strong>그 외에 숙련빌드는</strong> 4장 참고</li>
+<li>5장부터는 두 빌드 공용</li></ul>
+<h2>빌드별 딜 차이</h2>
+<p>베루도라를 기준으로 비교한 딜</p>
+<div class="tw"><table><thead><tr><th>이매진</th><th>370+360 장비</th><th>350+340 장비</th></tr></thead><tbody><tr><td><strong>이그레우스</strong> (치명 빌드)</td><td><strong>약 +4~9%</strong></td><td>약 -1~+4%</td></tr><tr><td><strong>베루도라</strong> (숙련 빌드)</td><td>기준</td><td>기준</td></tr><tr><td><strong>환영 거미게</strong> (숙련 빌드)</td><td>거의 같음</td><td>약 0~+4%</td></tr><tr><td><strong>나츠</strong> (숙련 빌드)</td><td>약 -4~-5%</td><td>약 -7~-8%</td></tr></tbody></table></div>
+<ul><li>전부 5돌파, 질풍, 먼바다(해무) 무기, 티나와 파티 버프를 받는 2~3분 전투를 계산한 값<br>이그레우스의 높은 쪽은 생명 파동 모듈을 꼈을 때, 오차는 약 2%</li>
+<li>350+340 장비로 1분 안에 끝나는 전투는 베루도라가 이그레우스보다 약 0.5~3% 높음</li>
+<li>베루도라는 <strong>변신 직전에 쓰고 변신</strong>하는 기준</li></ul>
+<h2>두 빌드 다 똑같은 것</h2>
+<ul><li>행운은 당연히 버리기</li>
+<li>생명 파동(+10%)과 이매진 구현의 환상 증폭(1.2배)은 <strong>제일 높은 스탯 하나</strong>에만 붙음</li>
+<li>숙련은 딜의 약 80%를 차지하는 흑염 돌진참과 염광 관류를 직접 올려 줌</li>
+<li>속공을 올리면 쿨타임뿐 아니라 <strong>평타, 돌진참, 염광 관류(시전시간)의 동작이 모두 빨라짐</strong></li></ul>
+<h2>코어가 부족해지지 않을까?</h2>
+<p>속공이 오르면 돌진참이 자주 돌아와 코어를 더 많이 씀<br>하지만 평타로 코어를 채우는 속도도 같이 빨라져서, <strong>속공 60% 정도까지는 걱정하지 않아도 됨</strong><br>추천 스탯의 속공은 전부 45% 이하</p>
+</div></details>
+<details class="ch"><summary><span class="no">3</span>치명 빌드 (이그레우스)</summary><div class="ch-body">
+<p>이그레우스는 변신 중에 쓸 수 없어서, <strong>변신을 풀고 → 이그레우스 → 바로 다시 변신</strong>하는 방식으로 사용<br>치명타 증가는 변신 후에도 유지됨</p>
+<ul><li><strong>370+360 최종 장비에서는 이그레우스가 제일 강력한 빌드</strong></li>
+<li>350+340 장비에서는 베루도라와 거의 같음<br>1분 전투는 베루도라, 3분 전투는 이그레우스가 조금 더 강함<br>장비 스탯이 낮을수록 베루도라의 +89,600이 크기 때문</li></ul>
+<h2>쓰는 순서</h2>
+<ol><li><strong>이그레우스 → 변신</strong></li>
+<li><strong>분신체 → 흑염 돌진참 3번 → 메기도 → 흑염 돌진참 → 염광 관류</strong></li>
+<li>평타로 코어를 채우면서 돌진참을 쓰고, 염광 관류가 켜지면 사용</li>
+<li>아래 3가지가 다 맞으면 변신을 풀고 1번부터 반복</li></ol>
+<ul><li>켜져 있는 염광 관류가 없음</li>
+<li>염광 관류를 방금 써서 <strong>진행도가 0</strong></li>
+<li><strong>분신이 없음</strong></li></ul>
+<p>이그레우스 쿨타임이 돌아왔어도 이 타이밍까지 기다리기<br><strong>분신이 있을 때 풀면</strong> 베루도라보다 딜이 낮아짐</p>
+<h2>스탯</h2>
+<p><strong>치명타를 숙련보다 살짝 높게</strong> 맞추고, 그다음 속공</p>
+<ul><li>이그레우스를 쓰고 바로 변신하면 치명타가 제일 높아져서 환상 증폭이 <strong>치명타</strong>에 붙음</li>
+<li><strong>생명 파동이 있든 없든 목표 스탯은 같음</strong><br>생명 파동은 실시간으로 제일 높은 스탯에 붙어서, 이그레우스를 쓰면 치명타에 붙음</li>
+<li>350+340 장비는 숙련이 치명타보다 높아도 됨, 아래 표대로 맞추기</li>
+<li>속공이나 만능을 깎아서 치명타와 숙련을 더 올리면 딜이 낮아짐</li></ul>
+<h3>치명타가 계속 제일 높은 이유</h3>
+<p>350+340 질풍, 생명 파동을 꼈을 때 기준</p>
+<div class="tw"><table><thead><tr><th>순간</th><th>치명타</th><th>숙련</th></tr></thead><tbody><tr><td>이그레우스 쓰기 전 (스탯창)</td><td>37%</td><td><strong>43%</strong></td></tr><tr><td>이그레우스 → 변신, 20초 동안</td><td><strong>86%</strong></td><td>43%</td></tr><tr><td>이그레우스 버프가 끝난 뒤</td><td><strong>62%</strong></td><td>43%</td></tr></tbody></table></div>
+<ul><li>이그레우스를 쓰고 변신하면 환상 증폭이 그때 가장 높은 스탯인 <strong>치명타</strong>에 붙고(치명타 +14%), 이후 이그레우스가 끝나도 숙련으로 옮겨가지 않고 <strong>변신을 풀 때까지 치명타로 유지됨</strong></li>
+<li>그래서 생명 파동(+10%)도 계속 치명타에 붙음</li>
+<li>치명타는 이미 충분해서, 350+340 장비는 스탯창에서 숙련을 더 높게 맞춰도 됨</li>
+<li>이그레우스 없이 변신하면 둘 다 숙련에 붙으니, <strong>이그레우스 → 바로 변신</strong> 순서 지키기</li></ul>
+<h2>직업</h2>
+<p><strong>질풍, 발도, 매활</strong><br>딜 차이가 1% 안쪽이라 편한 직업을 고르면 됨</p>
+<h2>무기</h2>
+<div class="tw"><table><thead><tr><th>무기</th><th>대미지 옵션</th><th>스탯 옵션</th></tr></thead><tbody><tr><td><strong>380 먼바다</strong></td><td><strong>치명타 대미지 15% + 물리 증폭 4%</strong></td><td><strong>치명타 6% + 숙련 6%</strong></td></tr><tr><td><strong>370 / 350 레이드</strong></td><td><strong>치명타 대미지 15%</strong></td><td>-</td></tr></tbody></table></div>
+<p>대미지 옵션은 <strong>치명타 대미지 15% &gt; 물리 대미지 8% &gt; 물리 공격 8%</strong> 순서<br>치명타 대미지와 물리 대미지는 약 1% 차이라, 이미 물리 대미지 무기가 있으면 그대로 써도 됨</p>
+<h2>목표 스탯과 장비표</h2>
+<ul><li><strong>이그레우스를 쓰기 전</strong>, 변신하기 전 스탯창에 보이는 값</li>
+<li>레이드 장비 6부위, 일반 장신구 4개, 인장은 전부 "정(30%)"일 때 기준</li>
+<li>1~2% 정도 달라도 딜 차이는 거의 없음</li>
+<li>재련은 개수만 맞으면 어느 부위에 넣어도 됨<br>인장은 수치가 같은 부위끼리만 바꿀 수 있음</li></ul>
+<details class="tg"><summary>치명 빌드 · 370+360 장비 · 380 먼바다 무기</summary><div>
+<div class="tw"><table><thead><tr><th>계열</th><th>치명타</th><th>속공</th><th>숙련</th><th>만능</th></tr></thead><tbody><tr><td>질풍</td><td><strong>48.8%</strong></td><td>34.8%</td><td>48.2%</td><td>28.0%</td></tr><tr><td>발도</td><td><strong>49.2%</strong></td><td>33.7%</td><td>47.5%</td><td>31.0%</td></tr><tr><td>매활</td><td><strong>48.5%</strong></td><td>34.8%</td><td>47.1%</td><td>31.0%</td></tr></tbody></table></div>
+<figure><a href="img/ri_igo_jilpung_sea_ko.webp" target="_blank" rel="noopener"><img src="img/ri_igo_jilpung_sea_ko.webp" alt="치명 빌드 · 370+360 장비 · 380 먼바다 무기" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_igo_baldo_sea_ko.webp" target="_blank" rel="noopener"><img src="img/ri_igo_baldo_sea_ko.webp" alt="치명 빌드 · 370+360 장비 · 380 먼바다 무기" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_igo_maehwal_sea_ko.webp" target="_blank" rel="noopener"><img src="img/ri_igo_maehwal_sea_ko.webp" alt="치명 빌드 · 370+360 장비 · 380 먼바다 무기" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>치명 빌드 · 350+340 장비 · 360 해무 무기</summary><div>
+<p>무기 스탯 옵션이 치명타 6% + 숙련 6%일 때 기준</p>
+<div class="tw"><table><thead><tr><th>계열</th><th>치명타</th><th>속공</th><th>숙련</th><th>만능</th></tr></thead><tbody><tr><td>질풍</td><td>37.2%</td><td>30.4%</td><td>43.3%</td><td>17.2%</td></tr><tr><td>발도</td><td>39.4%</td><td>27.3%</td><td>43.3%</td><td>19.6%</td></tr><tr><td>매활</td><td>39.4%</td><td>30.4%</td><td>39.3%</td><td>21.9%</td></tr></tbody></table></div>
+</div></details>
+</div></details>
+<details class="ch"><summary><span class="no">4</span>숙련 빌드 (베루도라, 거미게, 나츠)</summary><div class="ch-body">
+<h2>이매진</h2>
+<p><strong>베루도라</strong> 추천, 없으면 <strong>환영 거미게</strong> 또는 <strong>나츠</strong><br>350+340 장비에서는 거미게도 베루도라와 거의 같거나 조금 높음 (최대 4%)<br>스킬 순서는 1장의 순서 그대로, 거미게만 아래에 따로 있음</p>
+<h3>폭풍룡 베루도라</h3>
+<p>리무루로 변신한 상태에서도 쓸 수 있음</p>
+<div class="tw"><table><thead><tr><th>폭풍룡 베루도라 (5돌파)</th><th>효과</th></tr></thead><tbody><tr><td>끼고만 있어도</td><td>고른 스탯 +89,600</td></tr><tr><td>사용하면</td><td>고른 스탯 +20%, 20초 (쿨타임 80초)</td></tr></tbody></table></div>
+<p>스탯은 <strong>숙련</strong> 선택<br>전투가 아닐 때 베루도라를 쓸 때마다 치명타 → 속공 → 행운 → 숙련 → 만능 순서로 바뀜</p>
+<p><strong>첫 변신 직전에 쓰고 바로 변신</strong>하기<br>환상 증폭이 +20%까지 오른 숙련에 붙어서, 변신한 뒤에 쓰는 것보다 딜이 약 3% 높음</p>
+<h3>나츠</h3>
+<p>지난 콜라보의 <strong>나츠</strong>를 베루도라 대신 낄 수 있음<br>끼고만 있어도 물리・마법 공격력 +18%, 변신 중에도 유지됨</p>
+<p><strong>둘 다 5돌파면 베루도라</strong>, 나츠는 베루도라가 없을 때 쓰는 대체용<br>나츠를 낄 거면 손해가 제일 적은 <strong>질풍</strong> 추천</p>
+<ul><li><strong>2분이 넘으면 전투 시간은 거의 상관없음</strong><br>길어진다고 나츠가 역전하지 않음</li>
+<li><strong>못 때리는 기믹이 있는 보스는 베루도라가 더 유리</strong><br>나뽀(약 15~20초), 덴벨(1분 이상) 등<br>버프 때 몰아치고, 못 때리는 동안에도 베루도라의 쿨타임이 돌아감</li>
+<li><strong>버프가 끝난 직후</strong>에 기믹이 오면 베루도라가 제일 유리</li>
+<li>반대로 베루도라를 켠 동안 보스를 못 때리면 베루도라가 손해<br>기믹이 끝난 뒤에 맞춰서 쓰기</li>
+<li>장비 스탯이 낮을수록 베루도라의 +89,600이 커서 차이가 벌어짐</li>
+<li>협주가 올려 주는 힘・민첩에는 <strong>공격력 %는 곱해지고, 내 힘・민첩・지력 %는 곱해지지 않음</strong><br>협주가 강할수록 나츠가 힘・민첩・지력 +15% 이매진보다 유리함</li></ul>
+<h3>환영 거미게</h3>
+<p>숙련 +89,600, 사용하면 숙련 +20%로 베루도라와 거의 같음 (쿨타임 80초)<br>변신을 풀고 써야 해서 베루도라가 없을 때 추천</p>
+<p><strong>빌드는 베루도라, 쓰는 순서는 이그레우스</strong>처럼 하면 됨</p>
+<ul><li><strong>빌드</strong>: 스탯, 무기, 목표 스탯, 장비표 모두 베루도라 그대로</li>
+<li><strong>쓰는 순서</strong>: <strong>거미게 → 변신 → 분신체</strong>부터 시작하고, 나머지는 3장의 순서 그대로</li>
+<li><strong>푸는 타이밍</strong>: 켜져 있는 염광 관류가 없고, 진행도가 0이고, 분신이 없을 때<br>쿨타임이 돌아왔다고 바로 풀면 2분 전투에서 약 3%, 3분 전투에서 약 6% 낮아짐</li></ul>
+<h2>스탯</h2>
+<p><strong>숙련을 제일 높게</strong>, 그다음 속공, 치명타</p>
+<ul><li>스탯 효율은 <strong>숙련 &gt; 속공 &gt; 치명타 &gt; 만능</strong> 순서</li>
+<li>생명 파동과 환상 증폭을 둘 다 <strong>숙련</strong>에 받는 것이 제일 좋음</li></ul>
+<h2>직업</h2>
+<div class="tw"><table><thead><tr><th>이매진</th><th>추천 직업</th></tr></thead><tbody><tr><td>베루도라</td><td><strong>질풍, 매활</strong></td></tr><tr><td>나츠</td><td><strong>질풍</strong></td></tr></tbody></table></div>
+<p>베루도라의 질풍과 매활은 딜 차이가 1% 안쪽이라 편한 쪽을 고르면 됨</p>
+<h2>무기</h2>
+<div class="tw"><table><thead><tr><th>무기</th><th>대미지 옵션</th><th>스탯 옵션</th></tr></thead><tbody><tr><td><strong>380 먼바다 / 360 해무</strong></td><td><strong>물리 대미지 8% + 물리 증폭 4%</strong></td><td><strong>숙련 6% + 속공 6%</strong></td></tr><tr><td><strong>370 / 350 레이드</strong></td><td><strong>물리 대미지 8%</strong></td><td>-</td></tr></tbody></table></div>
+<p>대미지 옵션은 <strong>물리 대미지 8% &gt; 물리 공격 8% &gt; 치명타 대미지 15% &gt; 주 능력치 6%</strong> 순서<br>극・대미지 중첩, 엘리트 타격, 민첩 강화를 전부 끼고 있다면 물리 대미지와 물리 공격은 거의 같음</p>
+<h2>목표 스탯과 장비표</h2>
+<p>표는 목표 스탯, 그림은 그 스탯을 맞추는 부위별 장비</p>
+<ul><li>레이드 장비(370 / 350) 6부위, 일반 장신구(360 / 340) 4개, 인장은 전부 "정(30%)"일 때, 변신하기 전 스탯창 기준</li>
+<li>1~2% 정도 달라도 딜 차이는 거의 없음</li>
+<li>재련은 개수만 맞으면 어느 부위에 넣어도 됨<br>인장은 수치가 같은 부위끼리만 바꿀 수 있음</li>
+<li>질풍은 레이드 장비에 속공과 숙련이 이미 많아서 치명타와 만능을 채우고, 매활은 숙련이 없어서 숙련과 만능을 채움</li></ul>
+<h3>베루도라</h3>
+<ul><li><strong>폭풍룡 베루도라(5돌파)를 끼고 숙련을 골랐을 때</strong> 스탯창에 보이는 값<br>베루도라를 사용했을 때 20초 동안 오르는 20%와 생명 파동의 10%는 뺀 값</li>
+<li><strong>숙련이 제일 높은지</strong>만 꼭 확인하기</li></ul>
+<details class="tg"><summary>370+360 장비 · 380 먼바다 무기</summary><div>
+<div class="tw"><table><thead><tr><th>계열</th><th>치명타</th><th>속공</th><th>숙련</th><th>만능</th></tr></thead><tbody><tr><td>질풍</td><td>35.5%</td><td>43.5%</td><td><strong>61.5%</strong></td><td>38.7%</td></tr><tr><td>매활</td><td>39.8%</td><td>45.0%</td><td><strong>56.9%</strong></td><td>40.8%</td></tr></tbody></table></div>
+<figure><a href="img/ri_jilpung_sea_ko.webp" target="_blank" rel="noopener"><img src="img/ri_jilpung_sea_ko.webp" alt="370+360 장비 · 380 먼바다 무기" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_maehwal_sea_ko.webp" target="_blank" rel="noopener"><img src="img/ri_maehwal_sea_ko.webp" alt="370+360 장비 · 380 먼바다 무기" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>370+360 장비 · 370 레이드 무기</summary><div>
+<div class="tw"><table><thead><tr><th>계열</th><th>치명타</th><th>속공</th><th>숙련</th><th>만능</th></tr></thead><tbody><tr><td>질풍</td><td>36.5%</td><td>39.6%</td><td><strong>57.7%</strong></td><td>39.6%</td></tr><tr><td>매활</td><td>43.3%</td><td>40.8%</td><td><strong>52.0%</strong></td><td>40.8%</td></tr></tbody></table></div>
+<figure><a href="img/ri_jilpung_raid_ko.webp" target="_blank" rel="noopener"><img src="img/ri_jilpung_raid_ko.webp" alt="370+360 장비 · 370 레이드 무기" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_maehwal_raid_ko.webp" target="_blank" rel="noopener"><img src="img/ri_maehwal_raid_ko.webp" alt="370+360 장비 · 370 레이드 무기" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>350+340 장비 · 360 해무 무기</summary><div>
+<div class="tw"><table><thead><tr><th>계열</th><th>치명타</th><th>속공</th><th>숙련</th><th>만능</th></tr></thead><tbody><tr><td>질풍</td><td>27.9%</td><td>36.3%</td><td><strong>57.2%</strong></td><td>31.4%</td></tr><tr><td>매활</td><td>32.3%</td><td>38.8%</td><td><strong>51.5%</strong></td><td>34.6%</td></tr></tbody></table></div>
+<figure><a href="img/ri_jilpung_sea350_ko.webp" target="_blank" rel="noopener"><img src="img/ri_jilpung_sea350_ko.webp" alt="350+340 장비 · 360 해무 무기" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_maehwal_sea350_ko.webp" target="_blank" rel="noopener"><img src="img/ri_maehwal_sea350_ko.webp" alt="350+340 장비 · 360 해무 무기" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>350+340 장비 · 350 레이드 무기</summary><div>
+<div class="tw"><table><thead><tr><th>계열</th><th>치명타</th><th>속공</th><th>숙련</th><th>만능</th></tr></thead><tbody><tr><td>질풍</td><td>28.7%</td><td>31.8%</td><td><strong>52.8%</strong></td><td>32.1%</td></tr><tr><td>매활</td><td>35.1%</td><td>33.9%</td><td><strong>46.5%</strong></td><td>34.6%</td></tr></tbody></table></div>
+<figure><a href="img/ri_jilpung_raid350_ko.webp" target="_blank" rel="noopener"><img src="img/ri_jilpung_raid350_ko.webp" alt="350+340 장비 · 350 레이드 무기" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_maehwal_raid350_ko.webp" target="_blank" rel="noopener"><img src="img/ri_maehwal_raid350_ko.webp" alt="350+340 장비 · 350 레이드 무기" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<h3>나츠</h3>
+<ul><li>베루도라가 올려 주던 숙련이 빠져서 목표 스탯이 달라짐<br>스킬 순서, 무기 옵션, 심상의, 영흔, 모듈, 음식은 그대로 쓰면 됨</li>
+<li>베루도라 장비표를 그대로 쓰면 질풍은 약 1%, 매활은 2~6% 딜이 낮아짐</li>
+<li><strong>매활 + 레이드 무기</strong>만 숙련 대신 <strong>속공을 제일 높게</strong> 맞추기<br>치명타와 차이가 작으니 속공이 치명타보다 높은지 꼭 확인하기</li>
+<li>레이드 무기를 쓰면 질풍이 매활보다 딜이 <strong>약 6%</strong> 높음</li></ul>
+<details class="tg"><summary>나츠 · 370+360 장비 · 380 먼바다 무기</summary><div>
+<div class="tw"><table><thead><tr><th>계열</th><th>치명타</th><th>속공</th><th>숙련</th><th>만능</th></tr></thead><tbody><tr><td>질풍</td><td>32.1%</td><td>40.8%</td><td><strong>53.4%</strong></td><td>35.8%</td></tr><tr><td>매활</td><td>39.8%</td><td>43.5%</td><td><strong>47.1%</strong></td><td>31.0%</td></tr></tbody></table></div>
+<figure><a href="img/ri_natsu_jilpung_sea_ko.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_jilpung_sea_ko.webp" alt="나츠 · 370+360 장비 · 380 먼바다 무기" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_natsu_maehwal_sea_ko.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_maehwal_sea_ko.webp" alt="나츠 · 370+360 장비 · 380 먼바다 무기" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>나츠 · 370+360 장비 · 370 레이드 무기</summary><div>
+<div class="tw"><table><thead><tr><th>계열</th><th>치명타</th><th>속공</th><th>숙련</th><th>만능</th></tr></thead><tbody><tr><td>질풍</td><td>33.1%</td><td>38.3%</td><td><strong>49.3%</strong></td><td>36.8%</td></tr><tr><td>매활</td><td>43.3%</td><td><strong>43.8%</strong></td><td>38.6%</td><td>28.0%</td></tr></tbody></table></div>
+<figure><a href="img/ri_natsu_jilpung_raid_ko.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_jilpung_raid_ko.webp" alt="나츠 · 370+360 장비 · 370 레이드 무기" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_natsu_maehwal_raid_ko.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_maehwal_raid_ko.webp" alt="나츠 · 370+360 장비 · 370 레이드 무기" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>나츠 · 350+340 장비 · 360 해무 무기</summary><div>
+<div class="tw"><table><thead><tr><th>계열</th><th>치명타</th><th>속공</th><th>숙련</th><th>만능</th></tr></thead><tbody><tr><td>질풍</td><td>23.8%</td><td>33.3%</td><td><strong>47.0%</strong></td><td>27.9%</td></tr><tr><td>매활</td><td>32.3%</td><td>35.4%</td><td><strong>39.3%</strong></td><td>26.0%</td></tr></tbody></table></div>
+<figure><a href="img/ri_natsu_jilpung_sea350_ko.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_jilpung_sea350_ko.webp" alt="나츠 · 350+340 장비 · 360 해무 무기" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_natsu_maehwal_sea350_ko.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_maehwal_sea350_ko.webp" alt="나츠 · 350+340 장비 · 360 해무 무기" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>나츠 · 350+340 장비 · 350 레이드 무기</summary><div>
+<div class="tw"><table><thead><tr><th>계열</th><th>치명타</th><th>속공</th><th>숙련</th><th>만능</th></tr></thead><tbody><tr><td>질풍</td><td>24.5%</td><td>30.1%</td><td><strong>42.5%</strong></td><td>28.6%</td></tr><tr><td>매활</td><td>35.1%</td><td><strong>35.8%</strong></td><td>30.6%</td><td>21.9%</td></tr></tbody></table></div>
+<figure><a href="img/ri_natsu_jilpung_raid350_ko.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_jilpung_raid350_ko.webp" alt="나츠 · 350+340 장비 · 350 레이드 무기" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_natsu_maehwal_raid350_ko.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_maehwal_raid350_ko.webp" alt="나츠 · 350+340 장비 · 350 레이드 무기" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+</div></details>
+<details class="ch"><summary><span class="no">5</span>공통 세팅</summary><div class="ch-body">
+<h2>모듈</h2>
+<p>모듈은 사람마다 가진 것이 다르니, 아래 점수를 더해서 비교하기<br><strong>점수 = 그 효과 하나만 꼈을 때 오르는 딜 %</strong></p>
+<div class="tw"><table><thead><tr><th>모듈</th><th>숙련 빌드 6레벨</th><th>숙련 빌드 5레벨</th><th>치명 빌드 6레벨</th><th>치명 빌드 5레벨</th></tr></thead><tbody><tr><td><strong class="hot">극・대미지 중첩</strong> (4중첩을 유지할 때)</td><td><strong>11.2</strong></td><td>7.1</td><td><strong>10.6</strong></td><td>6.6</td></tr><tr><td><strong class="hot">극・생명 파동</strong></td><td><strong>7.3</strong></td><td>4.5</td><td><strong>9.2</strong></td><td>5.5</td></tr><tr><td><strong class="hot">엘리트 타격</strong> (엘리트, 보스)</td><td><strong>6.5</strong></td><td>4.0</td><td><strong>6.2</strong></td><td>3.8</td></tr><tr><td><strong class="hot">민첩 강화</strong></td><td><strong>6.0</strong></td><td>3.8</td><td><strong>5.7</strong></td><td>3.5</td></tr><tr><td><strong class="hot">힘 강화</strong></td><td><strong>5.4</strong></td><td>3.4</td><td><strong>5.2</strong></td><td>3.2</td></tr><tr><td><strong class="hot">공격 속도 집중력</strong></td><td><strong>4.5</strong></td><td>2.9</td><td><strong>약 2</strong></td><td>약 1.5</td></tr><tr><td><strong class="hot">치명타 집중력</strong></td><td><strong>약 4</strong></td><td>약 2.4</td><td><strong>5.1</strong></td><td>3.0</td></tr><tr><td>극・유연한 신법 (맞지 않을 때)</td><td>8.4</td><td>5.4</td><td>7.8</td><td>4.9</td></tr><tr><td>특수 공격 대미지 강화</td><td>0.9</td><td>0.7</td><td>-</td><td>-</td></tr></tbody></table></div>
+<ul><li>점수를 더한 값은 대략적인 비교용, 1점 안쪽 차이는 거의 같다고 보면 됨</li>
+<li><strong>특수 공격 대미지 강화와 마스터리 스킬 대미지 증가는 리무루에 적용되지 않음</strong><br>둘 다 직접 재서 확인함<br>특수 공격 대미지 강화의 점수는 모듈에 같이 붙은 공격력과 주 능력치만 계산한 값</li>
+<li>극・유연한 신법은 맞으면 사라지고, 5초 동안 맞지 않으면 돌아옴<br>실전에선 비추천</li>
+<li>극・대미지 중첩, 엘리트 타격, 민첩 강화는 요리의 엘리트 대미지, 장신구의 보스 대미지와 <strong>서로 더해지는</strong> 대미지 증가<br>같이 낄수록 하나하나의 효율은 조금씩 내려감</li>
+<li>질풍과 매활, 먼바다 무기와 레이드 무기 모두 순서는 같음</li>
+<li>치명 빌드도 순서는 같고, 치명타 집중력만 공격 속도 집중력보다 좋음</li></ul>
+<h2>레이드 장비는 몇 부위?</h2>
+<p><strong>6부위</strong>가 제일 좋음<br>변신하면 레이드 세트 효과를 쓰지 못해서, 4~5부위여도 차이가 작으니 급하게 맞추지 않아도 됨</p>
+<h2>무기 고르기</h2>
+<ul><li>380 먼바다 무기가 370 레이드 무기보다 딜이 <strong>약 10%</strong> 높고, 스탯과 모듈의 효율 순서는 같음</li>
+<li>바람 / 빛 원소 보너스와 직업 전용 옵션은 <strong>효과 없음</strong></li></ul>
+<p>옵션은 빌드마다 달라서 3장과 4장에 있음</p>
+<h2>장신구 보라 옵션</h2>
+<p>보스를 잡을 때는 <strong>보스 대미지 4개</strong>가 제일 좋고, 그다음 물리 공격, 공격 속도 순서<br>대미지 증가는 서로 더해지기 때문에, 극・대미지 중첩, 엘리트 타격, 민첩 강화를 전부 끼고 있다면 물리 공격 4개와 비슷해짐</p>
+<h2>파티 이매진</h2>
+<div class="tw"><table><thead><tr><th>역할</th><th>추천</th></tr></thead><tbody><tr><td>협주</td><td><strong>카트그리프 + 티나</strong></td></tr><tr><td>탱커</td><td><strong>몽현의 숙주 + 산적 두목 또는 공허 감시자</strong></td></tr></tbody></table></div>
+<ul><li>산적 두목은 범위가 아주 넓고 조금 더 오래 감<br>공허 감시자는 범위가 좁지만 리무루는 근접이라 받기 편함<br>지속 시간까지 따지면 둘은 거의 같음</li>
+<li>바실리스크는 리무루의 원소 대미지가 숙련과 이매진 구현으로 이미 높아서 효율이 낮음</li></ul>
+</div></details>
+<details class="ch"><summary><span class="no">6</span>심상의</summary><div class="ch-body">
+<p><strong>4번노드 이매진 구현</strong> 사용</p>
+<figure><a href="img/ri_simsang.webp" target="_blank" rel="noopener"><img src="img/ri_simsang.webp" alt="심상의" width="655" height="677" loading="lazy"></a></figure>
+<h2>노드 선택</h2>
+<div class="tw"><table><thead><tr><th>고르는 노드</th><th>효과</th><th>안 고르는 노드</th></tr></thead><tbody><tr><td><strong>변신 응결</strong></td><td>변신 중 기원 대미지 +5%</td><td>상시 환화 (변신하지 않았을 때만 적용)</td></tr><tr><td><strong>연쇄</strong></td><td>대미지를 줄 때마다 기원 대미지 +0.5%, 최대 +5% (2초 유지)</td><td>주기 (30초마다 15초만 적용)</td></tr><tr><td><strong>정제</strong></td><td>정제 공격 +15%</td><td>-</td></tr><tr><td><strong>환상 증폭</strong></td><td>변신 중 제일 높은 스탯 1.2배, 물리 방어 +30%</td><td>축념 폭발 (클래스 스킬을 써야 쌓임)</td></tr><tr><td><strong>공명 정제</strong></td><td>정제 공격 +10%</td><td>공명 조화 (원소 대미지 +3%)</td></tr><tr><td><strong>과잉 구현</strong></td><td>기원 강도 3,000부터 10마다 원소 대미지 +0.1%</td><td>-</td></tr></tbody></table></div>
+<ul><li><strong>환상 증폭</strong>은 변신하는 순간 제일 높은 스탯에 붙음<br>베루도라와 나츠는 숙련, 이그레우스는 치명타에 받음</li>
+<li>공명 정제와 공명 조화는 딜 차이가 1% 안쪽</li>
+<li><strong>과잉 구현</strong> 때문에 기원 강도가 3,000을 넘으면 높을수록 딜이 계속 오름</li></ul>
+<h2>이매진 구현을 쓰는 이유</h2>
+<ul><li>리무루 스킬의 원소 대미지와 제일 높은 스탯을 직접 올려 줌</li>
+<li>환멸 붕괴는 몇 초마다 기원 강도만큼 고정 대미지만 들어가서 더 낮음</li>
+<li>누적되는 각인은 공격력이 쌓이는 데 오래 걸려서 초반이 약함</li></ul>
+</div></details>
+<details class="ch"><summary><span class="no">7</span>인자와 영흔</summary><div class="ch-body">
+<p><strong>능력치 영흔 10개를 전부 기원 대미지</strong>로 채우는 것이 제일 좋음</p>
+<h2>인자</h2>
+<div class="tw"><table><thead><tr><th>인자</th><th>추천</th></tr></thead><tbody><tr><td>영감, 특이점, 클래스 안정</td><td>아무거나 (전부 직업 스킬 효과라 변신 중에는 쓸 일이 없음)</td></tr><tr><td><strong>안정</strong></td><td><strong>X1</strong> (5m 안의 적에게 받는 대미지 감소)</td></tr></tbody></table></div>
+<p>효과보다 <strong>능력치 영흔 칸</strong>이 중요하니 5개 모두 G3로 맞추기</p>
+<h2>능력치 영흔</h2>
+<ul><li>같은 영흔은 전부 더해짐<br>기원 대미지는 10개째까지도 제일 좋음</li>
+<li>기원 대미지가 안 나오면 <strong>물리 공격</strong>이나 <strong>정제 물리 공격</strong> 사용</li>
+<li>클래스 영흔은 직업 스킬에만 붙으니 재료를 쓰지 않기</li></ul>
+</div></details>
+<details class="ch"><summary><span class="no">8</span>음식과 시럽</summary><div class="ch-body">
+<h2>요리</h2>
+<p><strong>가짜 새우구이 Lv.3</strong> (물리 공격 +355, 엘리트 이상 대미지 +10%)<br>물리 공격만 오르는 요리보다 훨씬 좋음</p>
+<h2>시럽</h2>
+<p><strong>물리 공격 연고 Lv.3</strong><br>원소 시럽과 양초는 <strong>효과 없음</strong></p>
+</div></details></div></details></section>
+<section class="cls" id="cls-frost-ko"><h2 class="clsh"><span class="clsico"><img src="img/cls_frost.webp" alt="" width="28" height="28"></span>프로스트메이지</h2>
 <details class="guide" id="frost-ko"><summary><span class="gname">얼창</span><span class="gcls">프로스트메이지</span><span class="gcount">8장</span><span class="gby">by ear123</span><span class="gsrv">Global</span><span class="gver">12/17판 <span>(12/25)</span></span></summary><div class="gbody"><p class="credit">원문: <a href="https://docs.google.com/document/d/1qU7JklDV8-gIsovIdkoDmABx4ciAXgyiyfj0dn6dIgU/edit?tab=t.4wvaxrbtqbe9#heading=h.ncmvveax3eg8" target="_blank" rel="noopener">ear123 ↗</a></p><details class="ch"><summary><span class="no">1</span>원페이지요약</summary><div class="ch-body"><h1 id="아이시클피디아--얼창스피어-계열-공략">아이시클피디아 — 얼창(스피어 계열) 공략</h1>
 <p class="sub">원작: ear123 (The Iciclepedia) · 한국어 번역판 · S4 기준</p>
 
@@ -9233,7 +9458,231 @@ S3에서는 진실 인자로 능력치 공명 과부하 유지율을 아주 높�
 </div></div></details>
 </section>
 </main><footer>각 공략의 저작권은 원작자에게 있어요. 원문 기준일 이후 패치로 내용이 달라질 수 있어요.</footer></section>
-<section class="lang" data-lang="ja" lang="ja" hidden><header><span class="hits" title="閲覧数" hidden></span><div class="hpic" aria-hidden="true"></div><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><circle cx="120" cy="80" r="46"/><circle cx="70" cy="110" r="34"/><circle cx="160" cy="118" r="30"/><rect x="60" y="110" width="110" height="38" rx="19"/></g></svg><div class="wrap"><h1>ブループロトコル：スターレゾナンス<br>S4 職業ガイド翻訳集</h1><p class="lead">海外コミュニティのガイドを日本語クライアントの用語で翻訳・整理しました。職業を押すと開き、章を押すと内容が表示されます。</p><nav class="cnav"><div class="nrow" data-k="frost"><a class="nlab" href="#cls-frost-ja"><img src="img/cls_frost.webp" alt="" width="20" height="20">フロストメイジ</a><span class="nchips"><a href="#frost-ja" class="">氷牙型<span class="ncnt">×2</span></a><a href="#frostbeam-ja" class="">霜天型</a></span></div><div class="nrow" data-k="beat"><a class="nlab" href="#cls-beat-ja"><img src="img/cls_beat.webp" alt="" width="20" height="20">ビートパフォーマー</a><span class="nchips"><a href="#concerto-ja" class="">響奏型<span class="ncnt">×2</span></a><a href="#disso-ja" class="">狂音型</a></span></div><div class="nrow" data-k="twin"><a class="nlab" href="#cls-twin-ja"><img src="img/cls_twin.webp" alt="" width="20" height="20">ツインストライカー</a><span class="nchips"><a href="#formless-ja" class="">双炎型</a><a href="#crimson-ja" class="">炎舞型</a></span></div><div class="nrow" data-k="storm"><a class="nlab" href="#cls-storm-ja"><img src="img/cls_storm.webp" alt="" width="20" height="20">ストームブレイド</a><span class="nchips"><a href="#moon-ja" class="">月影型<span class="ncnt">×2</span></a><a href="#iaido-ja" class="">雷刃型</a></span></div><div class="nrow" data-k="verdant"><a class="nlab" href="#cls-verdant-ja"><img src="img/cls_verdant.webp" alt="" width="20" height="20">ヴァーダントオラクル</a><span class="nchips"><a href="#smite-ja" class="">威咲型<span class="ncnt">×2</span></a><a href="#lifebind-ja" class="">森癒型<span class="ncnt">×2</span></a></span></div><div class="nrow" data-k="wind"><a class="nlab" href="#cls-wind-ja"><img src="img/cls_wind.webp" alt="" width="20" height="20">ゲイルランサー</a><span class="nchips"><a href="#skyward-ja" class="">乱風型</a><a href="#vanguard-ja" class="">烈風型</a></span></div><div class="nrow" data-k="heavy"><a class="nlab" href="#cls-heavy-ja"><img src="img/cls_heavy.webp" alt="" width="20" height="20">ヘヴィガーディアン</a><span class="nchips"><a href="#earthforth-ja" class="">剛身型</a></span></div><div class="nrow" data-k="shield"><a class="nlab" href="#cls-shield-ja"><img src="img/cls_shield.webp" alt="" width="20" height="20">シールドファイター</a><span class="nchips"><a href="#radiant-ja" class="">光盾型</a></span></div><div class="nrow" data-k="marks"><a class="nlab" href="#cls-marks-ja"><img src="img/cls_marks.webp" alt="" width="20" height="20">ディバインアーチャー</a><span class="nchips"><a href="#falcon-ja" class="">鷹弓型<span class="ncnt">×2</span></a><a href="#wild-ja" class="">狼弓型</a></span></div></nav></div></header><main><section class="cls" id="cls-frost-ja"><h2 class="clsh"><span class="clsico"><img src="img/cls_frost.webp" alt="" width="28" height="28"></span>フロストメイジ</h2>
+<section class="lang" data-lang="ja" lang="ja" hidden><header><span class="hits" title="閲覧数" hidden></span><div class="hpic" aria-hidden="true"></div><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><circle cx="120" cy="80" r="46"/><circle cx="70" cy="110" r="34"/><circle cx="160" cy="118" r="30"/><rect x="60" y="110" width="110" height="38" rx="19"/></g></svg><div class="wrap"><h1>ブループロトコル：スターレゾナンス<br>S4 職業ガイド翻訳集</h1><p class="lead">海外コミュニティのガイドを日本語クライアントの用語で翻訳・整理しました。職業を押すと開き、章を押すと内容が表示されます。</p><nav class="cnav"><div class="nrow" data-k="rimuru"><a class="nlab" href="#cls-rimuru-ja"><span class="nemo" aria-hidden="true">💧</span>リムル</a><span class="nchips"><a href="#rimuru-ja">リムル攻略</a></span></div><div class="nrow" data-k="frost"><a class="nlab" href="#cls-frost-ja"><img src="img/cls_frost.webp" alt="" width="20" height="20">フロストメイジ</a><span class="nchips"><a href="#frost-ja" class="">氷牙型<span class="ncnt">×2</span></a><a href="#frostbeam-ja" class="">霜天型</a></span></div><div class="nrow" data-k="beat"><a class="nlab" href="#cls-beat-ja"><img src="img/cls_beat.webp" alt="" width="20" height="20">ビートパフォーマー</a><span class="nchips"><a href="#concerto-ja" class="">響奏型<span class="ncnt">×2</span></a><a href="#disso-ja" class="">狂音型</a></span></div><div class="nrow" data-k="twin"><a class="nlab" href="#cls-twin-ja"><img src="img/cls_twin.webp" alt="" width="20" height="20">ツインストライカー</a><span class="nchips"><a href="#formless-ja" class="">双炎型</a><a href="#crimson-ja" class="">炎舞型</a></span></div><div class="nrow" data-k="storm"><a class="nlab" href="#cls-storm-ja"><img src="img/cls_storm.webp" alt="" width="20" height="20">ストームブレイド</a><span class="nchips"><a href="#moon-ja" class="">月影型<span class="ncnt">×2</span></a><a href="#iaido-ja" class="">雷刃型</a></span></div><div class="nrow" data-k="verdant"><a class="nlab" href="#cls-verdant-ja"><img src="img/cls_verdant.webp" alt="" width="20" height="20">ヴァーダントオラクル</a><span class="nchips"><a href="#smite-ja" class="">威咲型<span class="ncnt">×2</span></a><a href="#lifebind-ja" class="">森癒型<span class="ncnt">×2</span></a></span></div><div class="nrow" data-k="wind"><a class="nlab" href="#cls-wind-ja"><img src="img/cls_wind.webp" alt="" width="20" height="20">ゲイルランサー</a><span class="nchips"><a href="#skyward-ja" class="">乱風型</a><a href="#vanguard-ja" class="">烈風型</a></span></div><div class="nrow" data-k="heavy"><a class="nlab" href="#cls-heavy-ja"><img src="img/cls_heavy.webp" alt="" width="20" height="20">ヘヴィガーディアン</a><span class="nchips"><a href="#earthforth-ja" class="">剛身型</a></span></div><div class="nrow" data-k="shield"><a class="nlab" href="#cls-shield-ja"><img src="img/cls_shield.webp" alt="" width="20" height="20">シールドファイター</a><span class="nchips"><a href="#radiant-ja" class="">光盾型</a></span></div><div class="nrow" data-k="marks"><a class="nlab" href="#cls-marks-ja"><img src="img/cls_marks.webp" alt="" width="20" height="20">ディバインアーチャー</a><span class="nchips"><a href="#falcon-ja" class="">鷹弓型<span class="ncnt">×2</span></a><a href="#wild-ja" class="">狼弓型</a></span></div></nav></div></header><main><section class="cls" id="cls-rimuru-ja"><h2 class="clsh"><span class="clsico" aria-hidden="true">💧</span>リムル</h2>
+<details class="guide" id="rimuru-ja"><summary><span class="gname">リムル攻略</span><span class="gcount">8章</span><span class="gby">by Atriel</span><span class="gver">12/30版</span></summary><div class="gbody"><p class="credit">作成：Atriel</p><details class="ch"><summary><span class="no">1</span>リムルを知る</summary><div class="ch-body">
+<p><strong>黒炎突進斬(1番)と炎光貫流が全ダメージの約80%</strong><br>この2つをどれだけ多く、強く使えるかがすべて</p>
+<h2>変身で変わるステータス</h2>
+<div class="tw"><table><thead><tr><th>自分のステータス</th><th>変身後</th></tr></thead><tbody><tr><td>筋力、敏捷、知力 2</td><td>攻撃力 1</td></tr><tr><td>耐久力 1</td><td>最大HP 8</td></tr><tr><td>ファスト 1%</td><td>攻撃速度 1% + 黒炎突進斬のリキャスト回復 1.5%</td></tr><tr><td>器用さ 1%</td><td>黒炎突進斬と炎光貫流の属性ダメージ 1.85%</td></tr><tr><td>万能</td><td>そのまま</td></tr></tbody></table></div>
+<h2>スキル倍率 (T5)</h2>
+<div class="tw"><table><thead><tr><th>スキル</th><th>倍率</th><th>リキャスト</th><th>分身が同時に使うとき</th></tr></thead><tbody><tr><td>通常攻撃 1段 / 2段 / 3段</td><td>1,120% / 1,344% / 2,016%</td><td>-</td><td>375% / 450% / 675%</td></tr><tr><td><strong>黒炎突進斬</strong> (1番)</td><td><strong>10,640%</strong></td><td>6秒、2回チャージ</td><td>10,640%</td></tr><tr><td><strong>炎光貫流</strong></td><td>1ヒット <strong>3,640%</strong></td><td>なし (核で発動)</td><td>1ヒット 3,640%</td></tr><tr><td>分身体</td><td>-</td><td>30秒、16秒持続</td><td>-</td></tr><tr><td>神之怒 (アルティメット)</td><td>1ヒット 2,519.9%</td><td>60秒</td><td>使わない</td></tr></tbody></table></div>
+<h2>魔素核</h2>
+<p>核は6個<br><strong>青はチャージ済みの核、黒は使い終わった核</strong>と考えればOK</p>
+<div class="tw"><table><thead><tr><th>行動</th><th>核</th></tr></thead><tbody><tr><td>通常攻撃を3段目まで使用</td><td>2個チャージ</td></tr><tr><td>黒炎突進斬</td><td>2個消費</td></tr><tr><td>炎光貫流</td><td>4個消費</td></tr><tr><td>神之怒</td><td>全部チャージ</td></tr></tbody></table></div>
+<p>黒炎突進斬で核を8個使うと、つまり<strong>突進斬4回ごとに炎光貫流を1回</strong>使える</p>
+<h2>スキル順</h2>
+<ol><li>まず<strong>分身体</strong>を召喚し、すぐに<strong>黒炎突進斬を2回</strong>使用<br>分身が突進斬を同じ倍率で同時に使い、分身召喚後の最初の突進斬はチャージが1回分戻る</li>
+<li>分身を使う前に、突進斬のチャージ2回と核4個を用意しておく</li>
+<li>通常攻撃3段で核をチャージしながら突進斬を使い、炎光貫流が点灯したら核を4個ためて使用</li>
+<li><strong>神之怒</strong>は<strong>核6個を使い切ったあと</strong>に使用 (核が0個のとき)<br>核が全部チャージされ、リキャストが50%戻るので<strong>30秒ごと</strong>に使える</li></ol>
+</div></details>
+<details class="ch"><summary><span class="no">2</span>自分のビルドを選ぶ</summary><div class="ch-body">
+<p>リムルと一緒に付けるイマジンによって<strong>会心ビルド</strong>と<strong>器用さビルド</strong>に分かれる<br>変身するとクラスのスキルは使わないので、クラスは<strong>レイド装備に付くステータス</strong>を見て選ぶ</p>
+<div class="tw"><table><thead><tr><th></th><th>会心ビルド</th><th>器用さビルド</th></tr></thead><tbody><tr><td><strong>イマジン</strong></td><td><strong>イゴレウス</strong></td><td><strong>ヴェルドラ</strong> (なければゴーストカニクモまたはナツ)</td></tr><tr><td><strong>370+360 最終装備</strong></td><td><strong>最も強いビルド</strong></td><td>会心ビルドより低い</td></tr><tr><td><strong>350+340 装備</strong></td><td>器用さビルドとほぼ同じ</td><td>会心ビルドとほぼ同じ</td></tr><tr><td><strong>優先するステータス</strong></td><td><strong>会心を器用さより少し高く</strong>、次にファスト</td><td><strong>器用さを一番高く</strong>、次にファスト、会心</td></tr><tr><td><strong>おすすめクラス</strong></td><td><strong>烈風型、雷刃型、鷹弓型</strong></td><td>ヴェルドラは<strong>烈風型、鷹弓型</strong><br>ナツは<strong>烈風型</strong></td></tr><tr><td><strong>武器ダメージオプション</strong></td><td><strong>会心ダメージ15%</strong></td><td><strong>物理ダメージ8%</strong></td></tr><tr><td><strong>武器ステータスオプション</strong></td><td><strong>会心6% + 器用さ6%</strong></td><td><strong>器用さ6% + ファスト6%</strong></td></tr><tr><td><strong>使い方</strong></td><td>変身を解いてイゴレウスを使い、再び変身</td><td>変身したまま戦い続ける<br>ゴーストカニクモは変身を解いて使用</td></tr></tbody></table></div>
+<ul><li><strong>イゴレウス</strong>があれば3章を参照</li>
+<li><strong>それ以外の器用さビルドは</strong>4章を参照</li>
+<li>5章からは両ビルド共通</li></ul>
+<h2>ビルド別のダメージ差</h2>
+<p>ヴェルドラを基準に比べたダメージ</p>
+<div class="tw"><table><thead><tr><th>イマジン</th><th>370+360 装備</th><th>350+340 装備</th></tr></thead><tbody><tr><td><strong>イゴレウス</strong> (会心ビルド)</td><td><strong>約 +4~9%</strong></td><td>約 -1~+4%</td></tr><tr><td><strong>ヴェルドラ</strong> (器用さビルド)</td><td>基準</td><td>基準</td></tr><tr><td><strong>ゴーストカニクモ</strong> (器用さビルド)</td><td>ほぼ同じ</td><td>約 0~+4%</td></tr><tr><td><strong>ナツ</strong> (器用さビルド)</td><td>約 -4~-5%</td><td>約 -7~-8%</td></tr></tbody></table></div>
+<ul><li>すべてT5、烈風型、遠海(海武器)武器、ティナとパーティーバフを受ける2~3分の戦闘で計算した値<br>イゴレウスの高い方はHP変動モジュールを付けたとき、誤差は約2%</li>
+<li>350+340 装備で1分以内に終わる戦闘は、ヴェルドラがイゴレウスより約0.5~3%高い</li>
+<li>ヴェルドラは<strong>変身直前に使ってから変身</strong>する前提</li></ul>
+<h2>両ビルド共通のこと</h2>
+<ul><li>幸運は当然捨てる</li>
+<li>HP変動(+10%)とイマジン具現の幻身強化(1.2倍)は<strong>一番高いステータス1つ</strong>にだけ付く</li>
+<li>器用さはダメージの約80%を占める黒炎突進斬と炎光貫流を直接強化する</li>
+<li>ファストを上げるとリキャストだけでなく<strong>通常攻撃、突進斬、炎光貫流(発動時間)の動作がすべて速くなる</strong></li></ul>
+<h2>核が足りなくならない?</h2>
+<p>ファストが上がると突進斬が早く戻り、核をより多く使う<br>ただし通常攻撃で核をチャージする速度も上がるので、<strong>ファスト60%くらいまでは心配しなくてよい</strong><br>おすすめステータスのファストはすべて45%以下</p>
+</div></details>
+<details class="ch"><summary><span class="no">3</span>会心ビルド (イゴレウス)</summary><div class="ch-body">
+<p>イゴレウスは変身中に使えないので、<strong>変身を解く → イゴレウス → すぐ再変身</strong>という形で使う<br>会心の上昇は変身後も維持される</p>
+<ul><li><strong>370+360 最終装備ではイゴレウスが最も強いビルド</strong></li>
+<li>350+340 装備ではヴェルドラとほぼ同じ<br>1分の戦闘はヴェルドラ、3分の戦闘はイゴレウスが少し強い<br>装備のステータスが低いほどヴェルドラの+89,600が大きく効くため</li></ul>
+<h2>使う順番</h2>
+<ol><li><strong>イゴレウス → 変身</strong></li>
+<li><strong>分身体 → 黒炎突進斬3回 → 神之怒 → 黒炎突進斬 → 炎光貫流</strong></li>
+<li>通常攻撃で核をチャージしながら突進斬を使い、炎光貫流が点灯したら使用</li>
+<li>下の3つがすべてそろったら変身を解き、1番から繰り返す</li></ol>
+<ul><li>点灯中の炎光貫流がない</li>
+<li>炎光貫流を使った直後で<strong>進捗が0</strong></li>
+<li><strong>分身がいない</strong></li></ul>
+<p>イゴレウスのリキャストが戻っていても、このタイミングまで待つ<br><strong>分身がいるときに解くと</strong>ヴェルドラよりダメージが低くなる</p>
+<h2>ステータス</h2>
+<p><strong>会心を器用さより少し高く</strong>合わせ、次にファスト</p>
+<ul><li>イゴレウスを使ってすぐ変身すると会心が一番高くなり、幻身強化が<strong>会心</strong>に付く</li>
+<li><strong>HP変動があってもなくても目標ステータスは同じ</strong><br>HP変動はリアルタイムで一番高いステータスに付くので、イゴレウスを使うと会心に付く</li>
+<li>350+340 装備は器用さが会心より高くてもよい、下の表どおりに合わせる</li>
+<li>ファストや万能を削って会心と器用さをさらに上げるとダメージが下がる</li></ul>
+<h3>会心がずっと一番高い理由</h3>
+<p>350+340 烈風型、HP変動を付けたとき基準</p>
+<div class="tw"><table><thead><tr><th>タイミング</th><th>会心</th><th>器用さ</th></tr></thead><tbody><tr><td>イゴレウス使用前 (ステータス画面)</td><td>37%</td><td><strong>43%</strong></td></tr><tr><td>イゴレウス → 変身、20秒間</td><td><strong>86%</strong></td><td>43%</td></tr><tr><td>イゴレウスのバフが切れたあと</td><td><strong>62%</strong></td><td>43%</td></tr></tbody></table></div>
+<ul><li>イゴレウスを使って変身すると、幻身強化がその時点で一番高いステータスの<strong>会心</strong>に付き(会心+14%)、その後イゴレウスが切れても器用さに移らず<strong>変身を解くまで会心のまま維持される</strong></li>
+<li>そのためHP変動(+10%)もずっと会心に付く</li>
+<li>会心はすでに十分なので、350+340 装備はステータス画面で器用さを高めに合わせてもよい</li>
+<li>イゴレウスなしで変身すると両方とも器用さに付くので、<strong>イゴレウス → すぐ変身</strong>の順番を守る</li></ul>
+<h2>クラス</h2>
+<p><strong>烈風型、雷刃型、鷹弓型</strong><br>ダメージ差は1%以内なので、好きなクラスでOK</p>
+<h2>武器</h2>
+<div class="tw"><table><thead><tr><th>武器</th><th>ダメージオプション</th><th>ステータスオプション</th></tr></thead><tbody><tr><td><strong>380 遠海武器</strong></td><td><strong>会心ダメージ15% + 物理増強4%</strong></td><td><strong>会心6% + 器用さ6%</strong></td></tr><tr><td><strong>370 / 350 レイド</strong></td><td><strong>会心ダメージ15%</strong></td><td>-</td></tr></tbody></table></div>
+<p>ダメージオプションは<strong>会心ダメージ15% &gt; 物理ダメージ8% &gt; 物理攻撃力8%</strong>の順<br>会心ダメージと物理ダメージの差は約1%なので、すでに物理ダメージの武器があればそのまま使ってよい</p>
+<h2>目標ステータスと装備表</h2>
+<ul><li><strong>イゴレウスを使う前</strong>、変身前のステータス画面に表示される値</li>
+<li>レイド装備6部位、通常アクセサリー4個、刻印はすべて「精(30%)」のとき基準</li>
+<li>1~2%くらいずれてもダメージ差はほとんどない</li>
+<li>改鋳は個数さえ合えばどの部位に入れてもよい<br>刻印は数値が同じ部位どうしでのみ入れ替え可能</li></ul>
+<details class="tg"><summary>会心ビルド · 370+360 装備 · 380 遠海武器</summary><div>
+<div class="tw"><table><thead><tr><th>型</th><th>会心</th><th>ファスト</th><th>器用さ</th><th>万能</th></tr></thead><tbody><tr><td>烈風型</td><td><strong>48.8%</strong></td><td>34.8%</td><td>48.2%</td><td>28.0%</td></tr><tr><td>雷刃型</td><td><strong>49.2%</strong></td><td>33.7%</td><td>47.5%</td><td>31.0%</td></tr><tr><td>鷹弓型</td><td><strong>48.5%</strong></td><td>34.8%</td><td>47.1%</td><td>31.0%</td></tr></tbody></table></div>
+<figure><a href="img/ri_igo_jilpung_sea_ja.webp" target="_blank" rel="noopener"><img src="img/ri_igo_jilpung_sea_ja.webp" alt="会心ビルド · 370+360 装備 · 380 遠海武器" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_igo_baldo_sea_ja.webp" target="_blank" rel="noopener"><img src="img/ri_igo_baldo_sea_ja.webp" alt="会心ビルド · 370+360 装備 · 380 遠海武器" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_igo_maehwal_sea_ja.webp" target="_blank" rel="noopener"><img src="img/ri_igo_maehwal_sea_ja.webp" alt="会心ビルド · 370+360 装備 · 380 遠海武器" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>会心ビルド · 350+340 装備 · 360 海武器</summary><div>
+<p>武器のステータスオプションが会心6% + 器用さ6%のとき基準</p>
+<div class="tw"><table><thead><tr><th>型</th><th>会心</th><th>ファスト</th><th>器用さ</th><th>万能</th></tr></thead><tbody><tr><td>烈風型</td><td>37.2%</td><td>30.4%</td><td>43.3%</td><td>17.2%</td></tr><tr><td>雷刃型</td><td>39.4%</td><td>27.3%</td><td>43.3%</td><td>19.6%</td></tr><tr><td>鷹弓型</td><td>39.4%</td><td>30.4%</td><td>39.3%</td><td>21.9%</td></tr></tbody></table></div>
+</div></details>
+</div></details>
+<details class="ch"><summary><span class="no">4</span>器用さビルド (ヴェルドラ、カニクモ、ナツ)</summary><div class="ch-body">
+<h2>イマジン</h2>
+<p><strong>ヴェルドラ</strong>がおすすめ、なければ<strong>ゴーストカニクモ</strong>または<strong>ナツ</strong><br>350+340 装備ではカニクモもヴェルドラとほぼ同じか少し高い (最大4%)<br>スキル順は1章の順番のまま、カニクモだけ下に別途記載</p>
+<h3>暴風竜ヴェルドラ</h3>
+<p>リムルに変身した状態でも使える</p>
+<div class="tw"><table><thead><tr><th>暴風竜ヴェルドラ (T5)</th><th>効果</th></tr></thead><tbody><tr><td>装着するだけで</td><td>選んだステータス +89,600</td></tr><tr><td>使用すると</td><td>選んだステータス +20%、20秒 (リキャスト80秒)</td></tr></tbody></table></div>
+<p>ステータスは<strong>器用さ</strong>を選択<br>戦闘中でないときにヴェルドラを使うたびに、会心 → ファスト → 幸運 → 器用さ → 万能の順に変わる</p>
+<p><strong>最初の変身の直前に使い、すぐ変身</strong>する<br>幻身強化が+20%まで上がった器用さに付くので、変身後に使うよりダメージが約3%高い</p>
+<h3>ナツ</h3>
+<p>前回のコラボの<strong>ナツ</strong>をヴェルドラの代わりに付けられる<br>装着するだけで物理・魔法攻撃力+18%、変身中も維持される</p>
+<p><strong>両方T5ならヴェルドラ</strong>、ナツはヴェルドラがないときの代用<br>ナツを付けるなら損が一番少ない<strong>烈風型</strong>がおすすめ</p>
+<ul><li><strong>2分を超えれば戦闘時間はほぼ関係ない</strong><br>長引いてもナツが逆転することはない</li>
+<li><strong>攻撃できないギミックがあるボスはヴェルドラがさらに有利</strong><br>ナッポ(約15~20秒)、デンヴェル(1分以上)など<br>バフ中に一気に攻め、攻撃できない間もヴェルドラのリキャストが進む</li>
+<li><strong>バフが切れた直後</strong>にギミックが来るとヴェルドラが最も有利</li>
+<li>逆にヴェルドラ使用中にボスを攻撃できないとヴェルドラが損<br>ギミックが終わったあとに合わせて使う</li>
+<li>装備のステータスが低いほどヴェルドラの+89,600が大きく、差が広がる</li>
+<li>響奏型が上げてくれる筋力・敏捷には<strong>攻撃力%は乗算され、自分の筋力・敏捷・知力%は乗算されない</strong><br>響奏型が強いほど、ナツが筋力・敏捷・知力+15%のイマジンより有利</li></ul>
+<h3>ゴーストカニクモ</h3>
+<p>器用さ+89,600、使用すると器用さ+20%でヴェルドラとほぼ同じ (リキャスト80秒)<br>変身を解いて使う必要があるので、ヴェルドラがないときにおすすめ</p>
+<p><strong>ビルドはヴェルドラ、使う順番はイゴレウス</strong>と同じでOK</p>
+<ul><li><strong>ビルド</strong>: ステータス、武器、目標ステータス、装備表はすべてヴェルドラのまま</li>
+<li><strong>使う順番</strong>: <strong>カニクモ → 変身 → 分身体</strong>から始め、残りは3章の順番のまま</li>
+<li><strong>解くタイミング</strong>: 点灯中の炎光貫流がなく、進捗が0で、分身がいないとき<br>リキャストが戻ってすぐ解くと、2分の戦闘で約3%、3分の戦闘で約6%低くなる</li></ul>
+<h2>ステータス</h2>
+<p><strong>器用さを一番高く</strong>、次にファスト、会心</p>
+<ul><li>ステータス効率は<strong>器用さ &gt; ファスト &gt; 会心 &gt; 万能</strong>の順</li>
+<li>HP変動と幻身強化を両方とも<strong>器用さ</strong>で受けるのが一番よい</li></ul>
+<h2>クラス</h2>
+<div class="tw"><table><thead><tr><th>イマジン</th><th>おすすめクラス</th></tr></thead><tbody><tr><td>ヴェルドラ</td><td><strong>烈風型、鷹弓型</strong></td></tr><tr><td>ナツ</td><td><strong>烈風型</strong></td></tr></tbody></table></div>
+<p>ヴェルドラの烈風型と鷹弓型はダメージ差が1%以内なので、好きな方でOK</p>
+<h2>武器</h2>
+<div class="tw"><table><thead><tr><th>武器</th><th>ダメージオプション</th><th>ステータスオプション</th></tr></thead><tbody><tr><td><strong>380 遠海武器 / 360 海武器</strong></td><td><strong>物理ダメージ8% + 物理増強4%</strong></td><td><strong>器用さ6% + ファスト6%</strong></td></tr><tr><td><strong>370 / 350 レイド</strong></td><td><strong>物理ダメージ8%</strong></td><td>-</td></tr></tbody></table></div>
+<p>ダメージオプションは<strong>物理ダメージ8% &gt; 物理攻撃力8% &gt; 会心ダメージ15% &gt; メインステータス6%</strong>の順<br>極・ダメージ増強、精鋭打撃、敏捷強化をすべて付けているなら、物理ダメージと物理攻撃力はほぼ同じ</p>
+<h2>目標ステータスと装備表</h2>
+<p>表は目標ステータス、画像はそのステータスに合わせる部位別装備</p>
+<ul><li>レイド装備(370 / 350)6部位、通常アクセサリー(360 / 340)4個、刻印はすべて「精(30%)」のとき、変身前のステータス画面基準</li>
+<li>1~2%くらいずれてもダメージ差はほとんどない</li>
+<li>改鋳は個数さえ合えばどの部位に入れてもよい<br>刻印は数値が同じ部位どうしでのみ入れ替え可能</li>
+<li>烈風型はレイド装備にファストと器用さがすでに多いので会心と万能を足し、鷹弓型は器用さがないので器用さと万能を足す</li></ul>
+<h3>ヴェルドラ</h3>
+<ul><li><strong>暴風竜ヴェルドラ(T5)を付けて器用さを選んだとき</strong>にステータス画面に表示される値<br>ヴェルドラ使用時に20秒間上がる20%と、HP変動の10%は除いた値</li>
+<li><strong>器用さが一番高いか</strong>だけは必ず確認する</li></ul>
+<details class="tg"><summary>370+360 装備 · 380 遠海武器</summary><div>
+<div class="tw"><table><thead><tr><th>型</th><th>会心</th><th>ファスト</th><th>器用さ</th><th>万能</th></tr></thead><tbody><tr><td>烈風型</td><td>35.5%</td><td>43.5%</td><td><strong>61.5%</strong></td><td>38.7%</td></tr><tr><td>鷹弓型</td><td>39.8%</td><td>45.0%</td><td><strong>56.9%</strong></td><td>40.8%</td></tr></tbody></table></div>
+<figure><a href="img/ri_jilpung_sea_ja.webp" target="_blank" rel="noopener"><img src="img/ri_jilpung_sea_ja.webp" alt="370+360 装備 · 380 遠海武器" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_maehwal_sea_ja.webp" target="_blank" rel="noopener"><img src="img/ri_maehwal_sea_ja.webp" alt="370+360 装備 · 380 遠海武器" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>370+360 装備 · 370 レイド武器</summary><div>
+<div class="tw"><table><thead><tr><th>型</th><th>会心</th><th>ファスト</th><th>器用さ</th><th>万能</th></tr></thead><tbody><tr><td>烈風型</td><td>36.5%</td><td>39.6%</td><td><strong>57.7%</strong></td><td>39.6%</td></tr><tr><td>鷹弓型</td><td>43.3%</td><td>40.8%</td><td><strong>52.0%</strong></td><td>40.8%</td></tr></tbody></table></div>
+<figure><a href="img/ri_jilpung_raid_ja.webp" target="_blank" rel="noopener"><img src="img/ri_jilpung_raid_ja.webp" alt="370+360 装備 · 370 レイド武器" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_maehwal_raid_ja.webp" target="_blank" rel="noopener"><img src="img/ri_maehwal_raid_ja.webp" alt="370+360 装備 · 370 レイド武器" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>350+340 装備 · 360 海武器</summary><div>
+<div class="tw"><table><thead><tr><th>型</th><th>会心</th><th>ファスト</th><th>器用さ</th><th>万能</th></tr></thead><tbody><tr><td>烈風型</td><td>27.9%</td><td>36.3%</td><td><strong>57.2%</strong></td><td>31.4%</td></tr><tr><td>鷹弓型</td><td>32.3%</td><td>38.8%</td><td><strong>51.5%</strong></td><td>34.6%</td></tr></tbody></table></div>
+<figure><a href="img/ri_jilpung_sea350_ja.webp" target="_blank" rel="noopener"><img src="img/ri_jilpung_sea350_ja.webp" alt="350+340 装備 · 360 海武器" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_maehwal_sea350_ja.webp" target="_blank" rel="noopener"><img src="img/ri_maehwal_sea350_ja.webp" alt="350+340 装備 · 360 海武器" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>350+340 装備 · 350 レイド武器</summary><div>
+<div class="tw"><table><thead><tr><th>型</th><th>会心</th><th>ファスト</th><th>器用さ</th><th>万能</th></tr></thead><tbody><tr><td>烈風型</td><td>28.7%</td><td>31.8%</td><td><strong>52.8%</strong></td><td>32.1%</td></tr><tr><td>鷹弓型</td><td>35.1%</td><td>33.9%</td><td><strong>46.5%</strong></td><td>34.6%</td></tr></tbody></table></div>
+<figure><a href="img/ri_jilpung_raid350_ja.webp" target="_blank" rel="noopener"><img src="img/ri_jilpung_raid350_ja.webp" alt="350+340 装備 · 350 レイド武器" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_maehwal_raid350_ja.webp" target="_blank" rel="noopener"><img src="img/ri_maehwal_raid350_ja.webp" alt="350+340 装備 · 350 レイド武器" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<h3>ナツ</h3>
+<ul><li>ヴェルドラが上げていた器用さがなくなるので目標ステータスが変わる<br>スキル順、武器オプション、心象、刻痕、モジュール、料理はそのままでOK</li>
+<li>ヴェルドラの装備表をそのまま使うと、烈風型は約1%、鷹弓型は2~6%ダメージが下がる</li>
+<li><strong>鷹弓型 + レイド武器</strong>だけは器用さの代わりに<strong>ファストを一番高く</strong>合わせる<br>会心との差が小さいので、ファストが会心より高いか必ず確認する</li>
+<li>レイド武器を使うなら、烈風型が鷹弓型よりダメージが<strong>約6%</strong>高い</li></ul>
+<details class="tg"><summary>ナツ · 370+360 装備 · 380 遠海武器</summary><div>
+<div class="tw"><table><thead><tr><th>型</th><th>会心</th><th>ファスト</th><th>器用さ</th><th>万能</th></tr></thead><tbody><tr><td>烈風型</td><td>32.1%</td><td>40.8%</td><td><strong>53.4%</strong></td><td>35.8%</td></tr><tr><td>鷹弓型</td><td>39.8%</td><td>43.5%</td><td><strong>47.1%</strong></td><td>31.0%</td></tr></tbody></table></div>
+<figure><a href="img/ri_natsu_jilpung_sea_ja.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_jilpung_sea_ja.webp" alt="ナツ · 370+360 装備 · 380 遠海武器" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_natsu_maehwal_sea_ja.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_maehwal_sea_ja.webp" alt="ナツ · 370+360 装備 · 380 遠海武器" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>ナツ · 370+360 装備 · 370 レイド武器</summary><div>
+<div class="tw"><table><thead><tr><th>型</th><th>会心</th><th>ファスト</th><th>器用さ</th><th>万能</th></tr></thead><tbody><tr><td>烈風型</td><td>33.1%</td><td>38.3%</td><td><strong>49.3%</strong></td><td>36.8%</td></tr><tr><td>鷹弓型</td><td>43.3%</td><td><strong>43.8%</strong></td><td>38.6%</td><td>28.0%</td></tr></tbody></table></div>
+<figure><a href="img/ri_natsu_jilpung_raid_ja.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_jilpung_raid_ja.webp" alt="ナツ · 370+360 装備 · 370 レイド武器" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_natsu_maehwal_raid_ja.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_maehwal_raid_ja.webp" alt="ナツ · 370+360 装備 · 370 レイド武器" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>ナツ · 350+340 装備 · 360 海武器</summary><div>
+<div class="tw"><table><thead><tr><th>型</th><th>会心</th><th>ファスト</th><th>器用さ</th><th>万能</th></tr></thead><tbody><tr><td>烈風型</td><td>23.8%</td><td>33.3%</td><td><strong>47.0%</strong></td><td>27.9%</td></tr><tr><td>鷹弓型</td><td>32.3%</td><td>35.4%</td><td><strong>39.3%</strong></td><td>26.0%</td></tr></tbody></table></div>
+<figure><a href="img/ri_natsu_jilpung_sea350_ja.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_jilpung_sea350_ja.webp" alt="ナツ · 350+340 装備 · 360 海武器" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_natsu_maehwal_sea350_ja.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_maehwal_sea350_ja.webp" alt="ナツ · 350+340 装備 · 360 海武器" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>ナツ · 350+340 装備 · 350 レイド武器</summary><div>
+<div class="tw"><table><thead><tr><th>型</th><th>会心</th><th>ファスト</th><th>器用さ</th><th>万能</th></tr></thead><tbody><tr><td>烈風型</td><td>24.5%</td><td>30.1%</td><td><strong>42.5%</strong></td><td>28.6%</td></tr><tr><td>鷹弓型</td><td>35.1%</td><td><strong>35.8%</strong></td><td>30.6%</td><td>21.9%</td></tr></tbody></table></div>
+<figure><a href="img/ri_natsu_jilpung_raid350_ja.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_jilpung_raid350_ja.webp" alt="ナツ · 350+340 装備 · 350 レイド武器" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_natsu_maehwal_raid350_ja.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_maehwal_raid350_ja.webp" alt="ナツ · 350+340 装備 · 350 レイド武器" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+</div></details>
+<details class="ch"><summary><span class="no">5</span>共通セッティング</summary><div class="ch-body">
+<h2>モジュール</h2>
+<p>モジュールは人によって持っているものが違うので、下の点数を足して比べる<br><strong>点数 = その効果1つだけを付けたときに上がるダメージ%</strong></p>
+<div class="tw"><table><thead><tr><th>モジュール</th><th>器用さビルド Lv6</th><th>器用さビルド Lv5</th><th>会心ビルド Lv6</th><th>会心ビルド Lv5</th></tr></thead><tbody><tr><td><strong class="hot">極・ダメージ増強</strong> (4スタック維持時)</td><td><strong>11.2</strong></td><td>7.1</td><td><strong>10.6</strong></td><td>6.6</td></tr><tr><td><strong class="hot">極・HP変動</strong></td><td><strong>7.3</strong></td><td>4.5</td><td><strong>9.2</strong></td><td>5.5</td></tr><tr><td><strong class="hot">精鋭打撃</strong> (精鋭、ボス)</td><td><strong>6.5</strong></td><td>4.0</td><td><strong>6.2</strong></td><td>3.8</td></tr><tr><td><strong class="hot">敏捷強化</strong></td><td><strong>6.0</strong></td><td>3.8</td><td><strong>5.7</strong></td><td>3.5</td></tr><tr><td><strong class="hot">筋力強化</strong></td><td><strong>5.4</strong></td><td>3.4</td><td><strong>5.2</strong></td><td>3.2</td></tr><tr><td><strong class="hot">集中・攻撃速度</strong></td><td><strong>4.5</strong></td><td>2.9</td><td><strong>約2</strong></td><td>約1.5</td></tr><tr><td><strong class="hot">集中・会心</strong></td><td><strong>約4</strong></td><td>約2.4</td><td><strong>5.1</strong></td><td>3.0</td></tr><tr><td>極・適応力 (被弾しないとき)</td><td>8.4</td><td>5.4</td><td>7.8</td><td>4.9</td></tr><tr><td>特攻ダメージ強化</td><td>0.9</td><td>0.7</td><td>-</td><td>-</td></tr></tbody></table></div>
+<ul><li>点数の合計はおおまかな比較用、1点以内の差はほぼ同じと考えてよい</li>
+<li><strong>特攻ダメージ強化とマスタリースキルダメージアップはリムルに適用されない</strong><br>どちらも自分で計測して確認済み<br>特攻ダメージ強化の点数は、モジュールに一緒に付いた攻撃力とメインステータスだけを計算した値</li>
+<li>極・適応力は被弾すると消え、5秒間被弾しなければ戻る<br>実戦では非推奨</li>
+<li>極・ダメージ増強、精鋭打撃、敏捷強化は、料理の精鋭ダメージ、アクセサリーのボスダメージと<strong>互いに加算される</strong>ダメージアップ<br>一緒に付けるほど1つ1つの効率は少しずつ下がる</li>
+<li>烈風型と鷹弓型、遠海武器とレイド武器のどれでも順番は同じ</li>
+<li>会心ビルドも順番は同じで、集中・会心だけ集中・攻撃速度よりよい</li></ul>
+<h2>レイド装備は何部位?</h2>
+<p><strong>6部位</strong>が一番よい<br>変身するとレイドのセット効果が使えないので、4~5部位でも差は小さく、急いでそろえなくてよい</p>
+<h2>武器の選び方</h2>
+<ul><li>380 遠海武器は370 レイド武器よりダメージが<strong>約10%</strong>高く、ステータスとモジュールの効率順は同じ</li>
+<li>風 / 光属性ボーナスとクラス専用オプションは<strong>効果なし</strong></li></ul>
+<p>オプションはビルドごとに違うので3章と4章に記載</p>
+<h2>アクセサリーの紫オプション</h2>
+<p>ボス戦では<strong>ボスダメージ4個</strong>が一番よく、次に物理攻撃力、攻撃速度の順<br>ダメージアップは互いに加算されるので、極・ダメージ増強、精鋭打撃、敏捷強化をすべて付けているなら物理攻撃力4個とほぼ同じになる</p>
+<h2>パーティーのイマジン</h2>
+<div class="tw"><table><thead><tr><th>役割</th><th>おすすめ</th></tr></thead><tbody><tr><td>響奏型</td><td><strong>ガトグリフ + ティナ</strong></td></tr><tr><td>タンク</td><td><strong>夢現の宿主 + 異国の山賊長ヒグマまたはクロックゲイザー</strong></td></tr></tbody></table></div>
+<ul><li>ヒグマは範囲がとても広く、少し長く続く<br>クロックゲイザーは範囲が狭いが、リムルは近接なので受けやすい<br>持続時間まで考えると2つはほぼ同じ</li>
+<li>バジリスクは、リムルの属性ダメージが器用さとイマジン具現ですでに高いため効率が低い</li></ul>
+</div></details>
+<details class="ch"><summary><span class="no">6</span>心象</summary><div class="ch-body">
+<p><strong>4番ノードのイマジン具現</strong>を使用</p>
+<figure><a href="img/ri_simsang.webp" target="_blank" rel="noopener"><img src="img/ri_simsang.webp" alt="心象" width="655" height="677" loading="lazy"></a></figure>
+<h2>ノード選択</h2>
+<div class="tw"><table><thead><tr><th>選ぶノード</th><th>効果</th><th>選ばないノード</th></tr></thead><tbody><tr><td><strong>変身実体化</strong></td><td>変身中、祈りダメージ+5%</td><td>通常幻化 (変身していないときだけ適用)</td></tr><tr><td><strong>連鎖</strong></td><td>ダメージを与えるたびに祈りダメージ+0.5%、最大+5% (2秒持続)</td><td>周期 (30秒ごとに15秒だけ適用)</td></tr><tr><td><strong>精錬</strong></td><td>精錬攻撃+15%</td><td>-</td></tr><tr><td><strong>幻身強化</strong></td><td>変身中、一番高いステータス1.2倍、物理防御力+30%</td><td>思念爆発 (クラススキルを使わないとたまらない)</td></tr><tr><td><strong>共鳴精錬</strong></td><td>精錬攻撃+10%</td><td>共鳴調和 (属性ダメージ+3%)</td></tr><tr><td><strong>具現超過</strong></td><td>祈り強度3,000から10ごとに属性ダメージ+0.1%</td><td>-</td></tr></tbody></table></div>
+<ul><li><strong>幻身強化</strong>は変身した瞬間に一番高いステータスに付く<br>ヴェルドラとナツは器用さ、イゴレウスは会心で受ける</li>
+<li>共鳴精錬と共鳴調和のダメージ差は1%以内</li>
+<li><strong>具現超過</strong>があるので、祈り強度が3,000を超えると高いほどダメージが上がり続ける</li></ul>
+<h2>イマジン具現を使う理由</h2>
+<ul><li>リムルのスキルの属性ダメージと一番高いステータスを直接上げてくれる</li>
+<li>幻滅の崩界は数秒ごとに祈り強度分の固定ダメージが入るだけなので低い</li>
+<li>累功の刻傷は攻撃力がたまるのに時間がかかり、序盤が弱い</li></ul>
+</div></details>
+<details class="ch"><summary><span class="no">7</span>因子と刻痕</summary><div class="ch-body">
+<p><strong>能力値刻痕10個をすべて祈りダメージ</strong>で埋めるのが一番よい</p>
+<h2>因子</h2>
+<div class="tw"><table><thead><tr><th>因子</th><th>おすすめ</th></tr></thead><tbody><tr><td>第六感、特異点、クラス恒常性</td><td>何でもよい (すべてクラススキルの効果なので変身中は使わない)</td></tr><tr><td><strong>恒常性</strong></td><td><strong>X1</strong> (5m以内の敵から受けるダメージ減少)</td></tr></tbody></table></div>
+<p>効果より<strong>能力値刻痕の枠</strong>が重要なので、5個ともG3でそろえる</p>
+<h2>能力値刻痕</h2>
+<ul><li>同じ刻痕はすべて加算される<br>祈りダメージは10個目でも一番よい</li>
+<li>祈りダメージが出なければ<strong>物理攻撃力</strong>か<strong>精錬物攻</strong>を使用</li>
+<li>クラス刻痕はクラススキルにしか付かないので素材を使わない</li></ul>
+</div></details>
+<details class="ch"><summary><span class="no">8</span>料理とシロップ</summary><div class="ch-body">
+<h2>料理</h2>
+<p><strong>焼きエビもどきG3</strong> (物理攻撃力+355、精鋭以上へのダメージ+10%)<br>物理攻撃力だけが上がる料理よりずっとよい</p>
+<h2>シロップ</h2>
+<p><strong>物攻泥灸G3</strong><br>属性シロップとキャンドルは<strong>効果なし</strong></p>
+</div></details></div></details></section>
+<section class="cls" id="cls-frost-ja"><h2 class="clsh"><span class="clsico"><img src="img/cls_frost.webp" alt="" width="28" height="28"></span>フロストメイジ</h2>
 <details class="guide" id="frost-ja"><summary><span class="gname">氷牙型</span><span class="gcls">フロストメイジ</span><span class="gcount">全8章</span><span class="gby">by ear123</span><span class="gsrv">Global</span><span class="gver">12/17版 <span>(12/25)</span></span></summary><div class="gbody"><p class="credit">原文: <a href="https://docs.google.com/document/d/1qU7JklDV8-gIsovIdkoDmABx4ciAXgyiyfj0dn6dIgU/edit?tab=t.4wvaxrbtqbe9#heading=h.ncmvveax3eg8" target="_blank" rel="noopener">ear123 ↗</a></p><details class="ch"><summary><span class="no">1</span>1ページ要約</summary><div class="ch-body"><h1 id="アイシクルペディア--氷牙型ガイド">アイシクルペディア — 氷牙型ガイド</h1>
 <p class="sub">原作：ear123（The Iciclepedia）・日本語翻訳版・S4準拠</p>
 
@@ -18371,7 +18820,231 @@ S3では真実の因子で能力共鳴オーバーロードの維持率をかな
 </div></div></details>
 </section>
 </main><footer>各ガイドの著作権は原作者に帰属します。原文の作成日以降のアップデートで内容が変わっている可能性があります。</footer></section>
-<section class="lang" data-lang="zhTW" lang="zh-Hant" hidden><header><span class="hits" title="瀏覽次數" hidden></span><div class="hpic" aria-hidden="true"></div><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><circle cx="120" cy="80" r="46"/><circle cx="70" cy="110" r="34"/><circle cx="160" cy="118" r="30"/><rect x="60" y="110" width="110" height="38" rx="19"/></g></svg><div class="wrap"><h1>藍色協議：星痕共鳴<br>S4 職業攻略翻譯合集</h1><p class="lead">將海外社群攻略依繁體中文客戶端用語翻譯整理。點擊職業展開，點擊章節查看內容。</p><nav class="cnav"><div class="nrow" data-k="frost"><a class="nlab" href="#cls-frost-zhTW"><img src="img/cls_frost.webp" alt="" width="20" height="20">冰魔導師</a><span class="nchips"><a href="#frost-zhTW" class="">冰矛流<span class="ncnt">×2</span></a><a href="#frostbeam-zhTW" class="">射線流</a></span></div><div class="nrow" data-k="beat"><a class="nlab" href="#cls-beat-zhTW"><img src="img/cls_beat.webp" alt="" width="20" height="20">靈魂樂手</a><span class="nchips"><a href="#concerto-zhTW" class="">協奏流<span class="ncnt">×2</span></a><a href="#disso-zhTW" class="">狂音流</a></span></div><div class="nrow" data-k="twin"><a class="nlab" href="#cls-twin-zhTW"><img src="img/cls_twin.webp" alt="" width="20" height="20">赤炎狂戰士</a><span class="nchips"><a href="#formless-zhTW" class="">無相流</a><a href="#crimson-zhTW" class="">赤紅流</a></span></div><div class="nrow" data-k="storm"><a class="nlab" href="#cls-storm-zhTW"><img src="img/cls_storm.webp" alt="" width="20" height="20">雷影劍士</a><span class="nchips"><a href="#moon-zhTW" class="">月刃召喚流<span class="ncnt">×2</span></a><a href="#iaido-zhTW" class="">居合斬流</a></span></div><div class="nrow" data-k="verdant"><a class="nlab" href="#cls-verdant-zhTW"><img src="img/cls_verdant.webp" alt="" width="20" height="20">森語者</a><span class="nchips"><a href="#smite-zhTW" class="">懲擊流<span class="ncnt">×2</span></a><a href="#lifebind-zhTW" class="">癒合流<span class="ncnt">×2</span></a></span></div><div class="nrow" data-k="wind"><a class="nlab" href="#cls-wind-zhTW"><img src="img/cls_wind.webp" alt="" width="20" height="20">青嵐騎士</a><span class="nchips"><a href="#skyward-zhTW" class="">空戰流</a><a href="#vanguard-zhTW" class="">重裝流</a></span></div><div class="nrow" data-k="heavy"><a class="nlab" href="#cls-heavy-zhTW"><img src="img/cls_heavy.webp" alt="" width="20" height="20">巨刃守護者</a><span class="nchips"><a href="#earthforth-zhTW" class="">岩盾流</a></span></div><div class="nrow" data-k="shield"><a class="nlab" href="#cls-shield-zhTW"><img src="img/cls_shield.webp" alt="" width="20" height="20">神盾騎士</a><span class="nchips"><a href="#radiant-zhTW" class="">光盾回復流</a></span></div><div class="nrow" data-k="marks"><a class="nlab" href="#cls-marks-zhTW"><img src="img/cls_marks.webp" alt="" width="20" height="20">神射手</a><span class="nchips"><a href="#falcon-zhTW" class="">馴鷹流<span class="ncnt">×2</span></a><a href="#wild-zhTW" class="">馭獸流</a></span></div></nav></div></header><main><section class="cls" id="cls-frost-zhTW"><h2 class="clsh"><span class="clsico"><img src="img/cls_frost.webp" alt="" width="28" height="28"></span>冰魔導師</h2>
+<section class="lang" data-lang="zhTW" lang="zh-Hant" hidden><header><span class="hits" title="瀏覽次數" hidden></span><div class="hpic" aria-hidden="true"></div><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><circle cx="120" cy="80" r="46"/><circle cx="70" cy="110" r="34"/><circle cx="160" cy="118" r="30"/><rect x="60" y="110" width="110" height="38" rx="19"/></g></svg><div class="wrap"><h1>藍色協議：星痕共鳴<br>S4 職業攻略翻譯合集</h1><p class="lead">將海外社群攻略依繁體中文客戶端用語翻譯整理。點擊職業展開，點擊章節查看內容。</p><nav class="cnav"><div class="nrow" data-k="rimuru"><a class="nlab" href="#cls-rimuru-zhTW"><span class="nemo" aria-hidden="true">💧</span>利姆路</a><span class="nchips"><a href="#rimuru-zhTW">利姆路攻略</a></span></div><div class="nrow" data-k="frost"><a class="nlab" href="#cls-frost-zhTW"><img src="img/cls_frost.webp" alt="" width="20" height="20">冰魔導師</a><span class="nchips"><a href="#frost-zhTW" class="">冰矛流<span class="ncnt">×2</span></a><a href="#frostbeam-zhTW" class="">射線流</a></span></div><div class="nrow" data-k="beat"><a class="nlab" href="#cls-beat-zhTW"><img src="img/cls_beat.webp" alt="" width="20" height="20">靈魂樂手</a><span class="nchips"><a href="#concerto-zhTW" class="">協奏流<span class="ncnt">×2</span></a><a href="#disso-zhTW" class="">狂音流</a></span></div><div class="nrow" data-k="twin"><a class="nlab" href="#cls-twin-zhTW"><img src="img/cls_twin.webp" alt="" width="20" height="20">赤炎狂戰士</a><span class="nchips"><a href="#formless-zhTW" class="">無相流</a><a href="#crimson-zhTW" class="">赤紅流</a></span></div><div class="nrow" data-k="storm"><a class="nlab" href="#cls-storm-zhTW"><img src="img/cls_storm.webp" alt="" width="20" height="20">雷影劍士</a><span class="nchips"><a href="#moon-zhTW" class="">月刃召喚流<span class="ncnt">×2</span></a><a href="#iaido-zhTW" class="">居合斬流</a></span></div><div class="nrow" data-k="verdant"><a class="nlab" href="#cls-verdant-zhTW"><img src="img/cls_verdant.webp" alt="" width="20" height="20">森語者</a><span class="nchips"><a href="#smite-zhTW" class="">懲擊流<span class="ncnt">×2</span></a><a href="#lifebind-zhTW" class="">癒合流<span class="ncnt">×2</span></a></span></div><div class="nrow" data-k="wind"><a class="nlab" href="#cls-wind-zhTW"><img src="img/cls_wind.webp" alt="" width="20" height="20">青嵐騎士</a><span class="nchips"><a href="#skyward-zhTW" class="">空戰流</a><a href="#vanguard-zhTW" class="">重裝流</a></span></div><div class="nrow" data-k="heavy"><a class="nlab" href="#cls-heavy-zhTW"><img src="img/cls_heavy.webp" alt="" width="20" height="20">巨刃守護者</a><span class="nchips"><a href="#earthforth-zhTW" class="">岩盾流</a></span></div><div class="nrow" data-k="shield"><a class="nlab" href="#cls-shield-zhTW"><img src="img/cls_shield.webp" alt="" width="20" height="20">神盾騎士</a><span class="nchips"><a href="#radiant-zhTW" class="">光盾回復流</a></span></div><div class="nrow" data-k="marks"><a class="nlab" href="#cls-marks-zhTW"><img src="img/cls_marks.webp" alt="" width="20" height="20">神射手</a><span class="nchips"><a href="#falcon-zhTW" class="">馴鷹流<span class="ncnt">×2</span></a><a href="#wild-zhTW" class="">馭獸流</a></span></div></nav></div></header><main><section class="cls" id="cls-rimuru-zhTW"><h2 class="clsh"><span class="clsico" aria-hidden="true">💧</span>利姆路</h2>
+<details class="guide" id="rimuru-zhTW"><summary><span class="gname">利姆路攻略</span><span class="gcount">全8章</span><span class="gby">by Atriel</span><span class="gver">12/30版</span></summary><div class="gbody"><p class="credit">作者：Atriel</p><details class="ch"><summary><span class="no">1</span>認識利姆路</summary><div class="ch-body">
+<p><strong>黑炎突進斬(1號)和炎光貫流約占總傷害的80%</strong><br>關鍵就在於這兩招能打多少次、打多痛</p>
+<h2>變身後改變的屬性</h2>
+<div class="tw"><table><thead><tr><th>自身屬性</th><th>變身後</th></tr></thead><tbody><tr><td>力量、敏捷、智力 2</td><td>攻擊力 1</td></tr><tr><td>耐力 1</td><td>生命上限 8</td></tr><tr><td>急速 1%</td><td>攻擊速度 1% + 黑炎突進斬冷卻恢復 1.5%</td></tr><tr><td>精通 1%</td><td>黑炎突進斬和炎光貫流的元素傷害 1.85%</td></tr><tr><td>全能</td><td>不變</td></tr></tbody></table></div>
+<h2>技能倍率 (T5)</h2>
+<div class="tw"><table><thead><tr><th>技能</th><th>倍率</th><th>冷卻</th><th>分身跟著使用時</th></tr></thead><tbody><tr><td>普攻 1段 / 2段 / 3段</td><td>1,120% / 1,344% / 2,016%</td><td>-</td><td>375% / 450% / 675%</td></tr><tr><td><strong>黑炎突進斬</strong> (1號)</td><td><strong>10,640%</strong></td><td>6秒，可充能2次</td><td>10,640%</td></tr><tr><td><strong>炎光貫流</strong></td><td>每段 <strong>3,640%</strong></td><td>無 (靠魔素核觸發)</td><td>每段 3,640%</td></tr><tr><td>分身體 (2號)</td><td>-</td><td>30秒，持續16秒</td><td>-</td></tr><tr><td>神之怒 (3號，大招)</td><td>每段 2,519.9%</td><td>60秒</td><td>不使用</td></tr></tbody></table></div>
+<h2>魔素核</h2>
+<p>共有6個魔素核<br>可以理解成<strong>藍色是已充能的核，黑色是用掉的核</strong></p>
+<div class="tw"><table><thead><tr><th>行動</th><th>魔素核</th></tr></thead><tbody><tr><td>普攻打到第3段</td><td>充能2個</td></tr><tr><td>黑炎突進斬</td><td>消耗2個</td></tr><tr><td>炎光貫流</td><td>消耗4個</td></tr><tr><td>神之怒</td><td>全部充能</td></tr></tbody></table></div>
+<p>用黑炎突進斬消耗8個核，也就是<strong>每4次突進斬可以用1次炎光貫流</strong></p>
+<h2>技能順序</h2>
+<ol><li>先召喚<strong>分身體</strong>，馬上接<strong>2次黑炎突進斬</strong><br>分身會以相同倍率跟著使用突進斬，召喚分身後的第一次突進斬會返還1次充能</li>
+<li>使用分身前，先準備好2次突進斬充能和4個核</li>
+<li>用3段普攻補充核，同時使用突進斬，炎光貫流亮起後存滿4個核再使用</li>
+<li><strong>神之怒</strong>要在<strong>6個核全部用完後</strong>使用 (核為0個時)<br>核會全部充能，並返還50%冷卻，所以<strong>每30秒</strong>就能使用</li></ol>
+</div></details>
+<details class="ch"><summary><span class="no">2</span>選擇適合自己的配裝</summary><div class="ch-body">
+<p>依照和利姆路搭配的幻想，分成<strong>暴擊配裝</strong>和<strong>精通配裝</strong><br>變身後不會用到職業技能，所以職業看<strong>團本裝備附帶的屬性</strong>來選</p>
+<div class="tw"><table><thead><tr><th></th><th>暴擊配裝</th><th>精通配裝</th></tr></thead><tbody><tr><td><strong>幻想</strong></td><td><strong>伊戈雷烏斯</strong></td><td><strong>維爾德拉</strong> (沒有的話用幻妖蟹蛛或納茲)</td></tr><tr><td><strong>370+360 最終裝備</strong></td><td><strong>最強配裝</strong></td><td>低於暴擊配裝</td></tr><tr><td><strong>350+340 裝備</strong></td><td>和精通配裝幾乎相同</td><td>和暴擊配裝幾乎相同</td></tr><tr><td><strong>優先屬性</strong></td><td><strong>暴擊略高於精通</strong>，其次急速</td><td><strong>精通堆最高</strong>，其次急速、暴擊</td></tr><tr><td><strong>推薦職業</strong></td><td><strong>重裝流、居合斬流、馴鷹流</strong></td><td>維爾德拉用<strong>重裝流、馴鷹流</strong><br>納茲用<strong>重裝流</strong></td></tr><tr><td><strong>武器傷害詞條</strong></td><td><strong>暴擊傷害 15%</strong></td><td><strong>物理傷害 8%</strong></td></tr><tr><td><strong>武器屬性詞條</strong></td><td><strong>暴擊 6% + 精通 6%</strong></td><td><strong>精通 6% + 急速 6%</strong></td></tr><tr><td><strong>使用方式</strong></td><td>解除變身，使用伊戈雷烏斯後再次變身</td><td>維持變身持續戰鬥<br>幻妖蟹蛛要解除變身後使用</td></tr></tbody></table></div>
+<ul><li>有<strong>伊戈雷烏斯</strong>請看第3章</li>
+<li><strong>其他精通配裝</strong>請看第4章</li>
+<li>第5章起兩種配裝通用</li></ul>
+<h2>各配裝傷害差距</h2>
+<p>以維爾德拉為基準比較的傷害</p>
+<div class="tw"><table><thead><tr><th>幻想</th><th>370+360 裝備</th><th>350+340 裝備</th></tr></thead><tbody><tr><td><strong>伊戈雷烏斯</strong> (暴擊配裝)</td><td><strong>約 +4~9%</strong></td><td>約 -1~+4%</td></tr><tr><td><strong>維爾德拉</strong> (精通配裝)</td><td>基準</td><td>基準</td></tr><tr><td><strong>幻妖蟹蛛</strong> (精通配裝)</td><td>幾乎相同</td><td>約 0~+4%</td></tr><tr><td><strong>納茲</strong> (精通配裝)</td><td>約 -4~-5%</td><td>約 -7~-8%</td></tr></tbody></table></div>
+<ul><li>全部以T5、重裝流、海武、有蒂娜和隊伍增益的2~3分鐘戰鬥計算<br>伊戈雷烏斯較高的數值是裝上生命波動模組時，誤差約2%</li>
+<li>350+340 裝備在1分鐘內結束的戰鬥，維爾德拉比伊戈雷烏斯高約0.5~3%</li>
+<li>維爾德拉以<strong>變身前一刻使用，然後變身</strong>為準</li></ul>
+<h2>兩種配裝的共通點</h2>
+<ul><li>幸運當然捨棄</li>
+<li>生命波動(+10%)和幻想具現的幻身增幅(1.2倍)只會加在<strong>最高的一項屬性</strong>上</li>
+<li>精通會直接提升約占傷害80%的黑炎突進斬和炎光貫流</li>
+<li>提升急速不只縮短冷卻，<strong>普攻、突進斬、炎光貫流(施放時間)的動作也全部變快</strong></li></ul>
+<h2>魔素核會不會不夠用?</h2>
+<p>急速越高，突進斬轉得越快，核也消耗得越多<br>但普攻補充核的速度也會一起變快，所以<strong>急速到60%左右都不用擔心</strong><br>推薦屬性的急速全部在45%以下</p>
+</div></details>
+<details class="ch"><summary><span class="no">3</span>暴擊配裝 (伊戈雷烏斯)</summary><div class="ch-body">
+<p>伊戈雷烏斯在變身中無法使用，所以要<strong>解除變身 → 伊戈雷烏斯 → 馬上再變身</strong><br>暴擊提升在變身後仍會保留</p>
+<ul><li><strong>370+360 最終裝備時，伊戈雷烏斯是最強配裝</strong></li>
+<li>350+340 裝備時和維爾德拉幾乎相同<br>1分鐘的戰鬥維爾德拉略強，3分鐘的戰鬥伊戈雷烏斯略強<br>因為裝備屬性越低，維爾德拉的+89,600影響越大</li></ul>
+<h2>使用順序</h2>
+<ol><li><strong>伊戈雷烏斯 → 變身</strong></li>
+<li><strong>分身體 → 黑炎突進斬3次 → 神之怒 → 黑炎突進斬 → 炎光貫流</strong></li>
+<li>用普攻補充核，同時使用突進斬，炎光貫流亮起就使用</li>
+<li>以下3點都符合時解除變身，從第1步重複</li></ol>
+<ul><li>沒有亮著的炎光貫流</li>
+<li>剛用完炎光貫流，<strong>進度為0</strong></li>
+<li><strong>沒有分身</strong></li></ul>
+<p>就算伊戈雷烏斯冷卻好了，也要等到這個時機<br><strong>有分身時就解除</strong>，傷害會比維爾德拉還低</p>
+<h2>屬性</h2>
+<p><strong>暴擊略高於精通</strong>，其次急速</p>
+<ul><li>使用伊戈雷烏斯後馬上變身，暴擊會變成最高，幻身增幅就會加在<strong>暴擊</strong>上</li>
+<li><strong>不管有沒有生命波動，目標屬性都一樣</strong><br>生命波動會即時加在最高的屬性上，所以使用伊戈雷烏斯時會加在暴擊</li>
+<li>350+340 裝備時精通高於暴擊也沒關係，照下面的表配就好</li>
+<li>犧牲急速或全能去堆更多暴擊和精通，傷害會下降</li></ul>
+<h3>暴擊一直最高的原因</h3>
+<p>以350+340 重裝流、裝上生命波動為準</p>
+<div class="tw"><table><thead><tr><th>時機</th><th>暴擊</th><th>精通</th></tr></thead><tbody><tr><td>使用伊戈雷烏斯前 (屬性面板)</td><td>37%</td><td><strong>43%</strong></td></tr><tr><td>伊戈雷烏斯 → 變身，20秒內</td><td><strong>86%</strong></td><td>43%</td></tr><tr><td>伊戈雷烏斯增益結束後</td><td><strong>62%</strong></td><td>43%</td></tr></tbody></table></div>
+<ul><li>使用伊戈雷烏斯後變身，幻身增幅會加在當下最高的<strong>暴擊</strong>上(暴擊+14%)，之後伊戈雷烏斯結束也不會轉到精通，<strong>直到解除變身前都維持在暴擊</strong></li>
+<li>所以生命波動(+10%)也會一直加在暴擊上</li>
+<li>暴擊已經足夠，所以350+340 裝備在屬性面板上精通高一點也可以</li>
+<li>沒用伊戈雷烏斯就變身，兩者都會加在精通上，所以要遵守<strong>伊戈雷烏斯 → 馬上變身</strong>的順序</li></ul>
+<h2>職業</h2>
+<p><strong>重裝流、居合斬流、馴鷹流</strong><br>傷害差距在1%以內，選順手的職業就好</p>
+<h2>武器</h2>
+<div class="tw"><table><thead><tr><th>武器</th><th>傷害詞條</th><th>屬性詞條</th></tr></thead><tbody><tr><td><strong>380 海武</strong></td><td><strong>暴擊傷害 15% + 物理增效 4%</strong></td><td><strong>暴擊 6% + 精通 6%</strong></td></tr><tr><td><strong>370 / 350 團本</strong></td><td><strong>暴擊傷害 15%</strong></td><td>-</td></tr></tbody></table></div>
+<p>傷害詞條順序是<strong>暴擊傷害 15% &gt; 物理傷害 8% &gt; 物理攻擊 8%</strong><br>暴擊傷害和物理傷害差約1%，如果已經有物理傷害的武器，直接用就好</p>
+<h2>目標屬性和裝備表</h2>
+<ul><li><strong>使用伊戈雷烏斯之前</strong>、變身前屬性面板顯示的數值</li>
+<li>以團本裝備6件、一般飾品4件、印記全部為「精(30%)」為準</li>
+<li>差個1~2%，傷害幾乎沒有差別</li>
+<li>重鑄只要數量對，放在哪個部位都可以<br>印記只能在數值相同的部位之間互換</li></ul>
+<details class="tg"><summary>暴擊配裝 · 370+360 裝備 · 380 海武</summary><div>
+<div class="tw"><table><thead><tr><th>流派</th><th>暴擊</th><th>急速</th><th>精通</th><th>全能</th></tr></thead><tbody><tr><td>重裝流</td><td><strong>48.8%</strong></td><td>34.8%</td><td>48.2%</td><td>28.0%</td></tr><tr><td>居合斬流</td><td><strong>49.2%</strong></td><td>33.7%</td><td>47.5%</td><td>31.0%</td></tr><tr><td>馴鷹流</td><td><strong>48.5%</strong></td><td>34.8%</td><td>47.1%</td><td>31.0%</td></tr></tbody></table></div>
+<figure><a href="img/ri_igo_jilpung_sea_tw.webp" target="_blank" rel="noopener"><img src="img/ri_igo_jilpung_sea_tw.webp" alt="暴擊配裝 · 370+360 裝備 · 380 海武" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_igo_baldo_sea_tw.webp" target="_blank" rel="noopener"><img src="img/ri_igo_baldo_sea_tw.webp" alt="暴擊配裝 · 370+360 裝備 · 380 海武" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_igo_maehwal_sea_tw.webp" target="_blank" rel="noopener"><img src="img/ri_igo_maehwal_sea_tw.webp" alt="暴擊配裝 · 370+360 裝備 · 380 海武" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>暴擊配裝 · 350+340 裝備 · 360 海武</summary><div>
+<p>以武器屬性詞條為暴擊 6% + 精通 6%為準</p>
+<div class="tw"><table><thead><tr><th>流派</th><th>暴擊</th><th>急速</th><th>精通</th><th>全能</th></tr></thead><tbody><tr><td>重裝流</td><td>37.2%</td><td>30.4%</td><td>43.3%</td><td>17.2%</td></tr><tr><td>居合斬流</td><td>39.4%</td><td>27.3%</td><td>43.3%</td><td>19.6%</td></tr><tr><td>馴鷹流</td><td>39.4%</td><td>30.4%</td><td>39.3%</td><td>21.9%</td></tr></tbody></table></div>
+</div></details>
+</div></details>
+<details class="ch"><summary><span class="no">4</span>精通配裝 (維爾德拉、蟹蛛、納茲)</summary><div class="ch-body">
+<h2>幻想</h2>
+<p>推薦<strong>維爾德拉</strong>，沒有的話用<strong>幻妖蟹蛛</strong>或<strong>納茲</strong><br>350+340 裝備時，蟹蛛和維爾德拉幾乎相同或略高 (最多4%)<br>技能順序照第1章，只有蟹蛛另外寫在下面</p>
+<h3>暴風龍維爾德拉</h3>
+<p>變身成利姆路時也能使用</p>
+<div class="tw"><table><thead><tr><th>暴風龍維爾德拉 (T5)</th><th>效果</th></tr></thead><tbody><tr><td>只要裝備</td><td>所選屬性 +89,600</td></tr><tr><td>使用後</td><td>所選屬性 +20%，20秒 (冷卻80秒)</td></tr></tbody></table></div>
+<p>屬性選<strong>精通</strong><br>非戰鬥時每次使用維爾德拉，會依暴擊 → 急速 → 幸運 → 精通 → 全能的順序切換</p>
+<p><strong>在第一次變身前一刻使用，馬上變身</strong><br>幻身增幅會加在已經+20%的精通上，比變身後再用傷害高約3%</p>
+<h3>納茲</h3>
+<p>可以用上次聯動的<strong>納茲</strong>代替維爾德拉<br>只要裝備就有物理·魔法攻擊力+18%，變身中也會保留</p>
+<p><strong>兩個都T5就選維爾德拉</strong>，納茲是沒有維爾德拉時的替代品<br>要用納茲的話，推薦損失最少的<strong>重裝流</strong></p>
+<ul><li><strong>超過2分鐘後，戰鬥時間幾乎沒有影響</strong><br>就算打更久，納茲也不會反超</li>
+<li><strong>有無法攻擊機制的首領，維爾德拉更有利</strong><br>例如娜寶(約15~20秒)、丹佛(1分鐘以上)<br>增益期間集中輸出，無法攻擊時維爾德拉的冷卻也會繼續轉</li>
+<li>機制剛好在<strong>增益結束後</strong>出現時，維爾德拉最有利</li>
+<li>相反地，維爾德拉開著時打不到首領就虧了<br>等機制結束後再用</li>
+<li>裝備屬性越低，維爾德拉的+89,600影響越大，差距也越大</li>
+<li>協奏流提供的力量·敏捷<strong>會乘上攻擊力%，不會乘上自己的力量·敏捷·智力%</strong><br>協奏流越強，納茲就比力量·敏捷·智力+15%的幻想更有利</li></ul>
+<h3>幻妖蟹蛛</h3>
+<p>精通+89,600，使用後精通+20%，和維爾德拉幾乎相同 (冷卻80秒)<br>必須解除變身才能用，所以推薦在沒有維爾德拉時使用</p>
+<p><strong>配裝照維爾德拉，使用順序照伊戈雷烏斯</strong>就好</p>
+<ul><li><strong>配裝</strong>: 屬性、武器、目標屬性、裝備表全部和維爾德拉相同</li>
+<li><strong>使用順序</strong>: 從<strong>蟹蛛 → 變身 → 分身體</strong>開始，其餘照第3章的順序</li>
+<li><strong>解除時機</strong>: 沒有亮著的炎光貫流、進度為0、沒有分身時<br>冷卻一好就馬上解除的話，2分鐘戰鬥約低3%，3分鐘戰鬥約低6%</li></ul>
+<h2>屬性</h2>
+<p><strong>精通堆最高</strong>，其次急速、暴擊</p>
+<ul><li>屬性效益順序是<strong>精通 &gt; 急速 &gt; 暴擊 &gt; 全能</strong></li>
+<li>生命波動和幻身增幅都加在<strong>精通</strong>上最好</li></ul>
+<h2>職業</h2>
+<div class="tw"><table><thead><tr><th>幻想</th><th>推薦職業</th></tr></thead><tbody><tr><td>維爾德拉</td><td><strong>重裝流、馴鷹流</strong></td></tr><tr><td>納茲</td><td><strong>重裝流</strong></td></tr></tbody></table></div>
+<p>維爾德拉的重裝流和馴鷹流傷害差距在1%以內，選順手的就好</p>
+<h2>武器</h2>
+<div class="tw"><table><thead><tr><th>武器</th><th>傷害詞條</th><th>屬性詞條</th></tr></thead><tbody><tr><td><strong>380 / 360 海武</strong></td><td><strong>物理傷害 8% + 物理增效 4%</strong></td><td><strong>精通 6% + 急速 6%</strong></td></tr><tr><td><strong>370 / 350 團本</strong></td><td><strong>物理傷害 8%</strong></td><td>-</td></tr></tbody></table></div>
+<p>傷害詞條順序是<strong>物理傷害 8% &gt; 物理攻擊 8% &gt; 暴擊傷害 15% &gt; 主屬性 6%</strong><br>如果極·傷害疊加、精英打擊、敏捷加持全部裝上，物理傷害和物理攻擊幾乎相同</p>
+<h2>目標屬性和裝備表</h2>
+<p>表格是目標屬性，圖片是達成該屬性的各部位裝備</p>
+<ul><li>以團本裝備(370 / 350)6件、一般飾品(360 / 340)4件、印記全部為「精(30%)」、變身前的屬性面板為準</li>
+<li>差個1~2%，傷害幾乎沒有差別</li>
+<li>重鑄只要數量對，放在哪個部位都可以<br>印記只能在數值相同的部位之間互換</li>
+<li>重裝流的團本裝備已有很多急速和精通，所以補暴擊和全能；馴鷹流沒有精通，所以補精通和全能</li></ul>
+<h3>維爾德拉</h3>
+<ul><li><strong>裝上暴風龍維爾德拉(T5)並選擇精通時</strong>，屬性面板顯示的數值<br>不包含使用維爾德拉後20秒內提升的20%和生命波動的10%</li>
+<li>一定要確認<strong>精通是不是最高</strong></li></ul>
+<details class="tg"><summary>370+360 裝備 · 380 海武</summary><div>
+<div class="tw"><table><thead><tr><th>流派</th><th>暴擊</th><th>急速</th><th>精通</th><th>全能</th></tr></thead><tbody><tr><td>重裝流</td><td>35.5%</td><td>43.5%</td><td><strong>61.5%</strong></td><td>38.7%</td></tr><tr><td>馴鷹流</td><td>39.8%</td><td>45.0%</td><td><strong>56.9%</strong></td><td>40.8%</td></tr></tbody></table></div>
+<figure><a href="img/ri_jilpung_sea_tw.webp" target="_blank" rel="noopener"><img src="img/ri_jilpung_sea_tw.webp" alt="370+360 裝備 · 380 海武" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_maehwal_sea_tw.webp" target="_blank" rel="noopener"><img src="img/ri_maehwal_sea_tw.webp" alt="370+360 裝備 · 380 海武" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>370+360 裝備 · 370 團本武器</summary><div>
+<div class="tw"><table><thead><tr><th>流派</th><th>暴擊</th><th>急速</th><th>精通</th><th>全能</th></tr></thead><tbody><tr><td>重裝流</td><td>36.5%</td><td>39.6%</td><td><strong>57.7%</strong></td><td>39.6%</td></tr><tr><td>馴鷹流</td><td>43.3%</td><td>40.8%</td><td><strong>52.0%</strong></td><td>40.8%</td></tr></tbody></table></div>
+<figure><a href="img/ri_jilpung_raid_tw.webp" target="_blank" rel="noopener"><img src="img/ri_jilpung_raid_tw.webp" alt="370+360 裝備 · 370 團本武器" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_maehwal_raid_tw.webp" target="_blank" rel="noopener"><img src="img/ri_maehwal_raid_tw.webp" alt="370+360 裝備 · 370 團本武器" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>350+340 裝備 · 360 海武</summary><div>
+<div class="tw"><table><thead><tr><th>流派</th><th>暴擊</th><th>急速</th><th>精通</th><th>全能</th></tr></thead><tbody><tr><td>重裝流</td><td>27.9%</td><td>36.3%</td><td><strong>57.2%</strong></td><td>31.4%</td></tr><tr><td>馴鷹流</td><td>32.3%</td><td>38.8%</td><td><strong>51.5%</strong></td><td>34.6%</td></tr></tbody></table></div>
+<figure><a href="img/ri_jilpung_sea350_tw.webp" target="_blank" rel="noopener"><img src="img/ri_jilpung_sea350_tw.webp" alt="350+340 裝備 · 360 海武" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_maehwal_sea350_tw.webp" target="_blank" rel="noopener"><img src="img/ri_maehwal_sea350_tw.webp" alt="350+340 裝備 · 360 海武" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>350+340 裝備 · 350 團本武器</summary><div>
+<div class="tw"><table><thead><tr><th>流派</th><th>暴擊</th><th>急速</th><th>精通</th><th>全能</th></tr></thead><tbody><tr><td>重裝流</td><td>28.7%</td><td>31.8%</td><td><strong>52.8%</strong></td><td>32.1%</td></tr><tr><td>馴鷹流</td><td>35.1%</td><td>33.9%</td><td><strong>46.5%</strong></td><td>34.6%</td></tr></tbody></table></div>
+<figure><a href="img/ri_jilpung_raid350_tw.webp" target="_blank" rel="noopener"><img src="img/ri_jilpung_raid350_tw.webp" alt="350+340 裝備 · 350 團本武器" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_maehwal_raid350_tw.webp" target="_blank" rel="noopener"><img src="img/ri_maehwal_raid350_tw.webp" alt="350+340 裝備 · 350 團本武器" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<h3>納茲</h3>
+<ul><li>少了維爾德拉提供的精通，所以目標屬性不同<br>技能順序、武器詞條、心相儀、刻痕、模組、料理照用就好</li>
+<li>直接照用維爾德拉的裝備表，重裝流傷害約低1%，馴鷹流低2~6%</li>
+<li>只有<strong>馴鷹流 + 團本武器</strong>不是精通，而是<strong>急速堆最高</strong><br>和暴擊差距很小，一定要確認急速高於暴擊</li>
+<li>使用團本武器時，重裝流傷害比馴鷹流高<strong>約6%</strong></li></ul>
+<details class="tg"><summary>納茲 · 370+360 裝備 · 380 海武</summary><div>
+<div class="tw"><table><thead><tr><th>流派</th><th>暴擊</th><th>急速</th><th>精通</th><th>全能</th></tr></thead><tbody><tr><td>重裝流</td><td>32.1%</td><td>40.8%</td><td><strong>53.4%</strong></td><td>35.8%</td></tr><tr><td>馴鷹流</td><td>39.8%</td><td>43.5%</td><td><strong>47.1%</strong></td><td>31.0%</td></tr></tbody></table></div>
+<figure><a href="img/ri_natsu_jilpung_sea_tw.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_jilpung_sea_tw.webp" alt="納茲 · 370+360 裝備 · 380 海武" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_natsu_maehwal_sea_tw.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_maehwal_sea_tw.webp" alt="納茲 · 370+360 裝備 · 380 海武" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>納茲 · 370+360 裝備 · 370 團本武器</summary><div>
+<div class="tw"><table><thead><tr><th>流派</th><th>暴擊</th><th>急速</th><th>精通</th><th>全能</th></tr></thead><tbody><tr><td>重裝流</td><td>33.1%</td><td>38.3%</td><td><strong>49.3%</strong></td><td>36.8%</td></tr><tr><td>馴鷹流</td><td>43.3%</td><td><strong>43.8%</strong></td><td>38.6%</td><td>28.0%</td></tr></tbody></table></div>
+<figure><a href="img/ri_natsu_jilpung_raid_tw.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_jilpung_raid_tw.webp" alt="納茲 · 370+360 裝備 · 370 團本武器" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_natsu_maehwal_raid_tw.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_maehwal_raid_tw.webp" alt="納茲 · 370+360 裝備 · 370 團本武器" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>納茲 · 350+340 裝備 · 360 海武</summary><div>
+<div class="tw"><table><thead><tr><th>流派</th><th>暴擊</th><th>急速</th><th>精通</th><th>全能</th></tr></thead><tbody><tr><td>重裝流</td><td>23.8%</td><td>33.3%</td><td><strong>47.0%</strong></td><td>27.9%</td></tr><tr><td>馴鷹流</td><td>32.3%</td><td>35.4%</td><td><strong>39.3%</strong></td><td>26.0%</td></tr></tbody></table></div>
+<figure><a href="img/ri_natsu_jilpung_sea350_tw.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_jilpung_sea350_tw.webp" alt="納茲 · 350+340 裝備 · 360 海武" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_natsu_maehwal_sea350_tw.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_maehwal_sea350_tw.webp" alt="納茲 · 350+340 裝備 · 360 海武" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>納茲 · 350+340 裝備 · 350 團本武器</summary><div>
+<div class="tw"><table><thead><tr><th>流派</th><th>暴擊</th><th>急速</th><th>精通</th><th>全能</th></tr></thead><tbody><tr><td>重裝流</td><td>24.5%</td><td>30.1%</td><td><strong>42.5%</strong></td><td>28.6%</td></tr><tr><td>馴鷹流</td><td>35.1%</td><td><strong>35.8%</strong></td><td>30.6%</td><td>21.9%</td></tr></tbody></table></div>
+<figure><a href="img/ri_natsu_jilpung_raid350_tw.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_jilpung_raid350_tw.webp" alt="納茲 · 350+340 裝備 · 350 團本武器" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_natsu_maehwal_raid350_tw.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_maehwal_raid350_tw.webp" alt="納茲 · 350+340 裝備 · 350 團本武器" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+</div></details>
+<details class="ch"><summary><span class="no">5</span>共通配置</summary><div class="ch-body">
+<h2>模組</h2>
+<p>每個人擁有的模組不同，所以把下面的分數加起來比較<br><strong>分數 = 只裝那一個效果時提升的傷害 %</strong></p>
+<div class="tw"><table><thead><tr><th>模組</th><th>精通配裝 6級</th><th>精通配裝 5級</th><th>暴擊配裝 6級</th><th>暴擊配裝 5級</th></tr></thead><tbody><tr><td><strong class="hot">極·傷害疊加</strong> (維持4層時)</td><td><strong>11.2</strong></td><td>7.1</td><td><strong>10.6</strong></td><td>6.6</td></tr><tr><td><strong class="hot">極·生命波動</strong></td><td><strong>7.3</strong></td><td>4.5</td><td><strong>9.2</strong></td><td>5.5</td></tr><tr><td><strong class="hot">精英打擊</strong> (精英、首領)</td><td><strong>6.5</strong></td><td>4.0</td><td><strong>6.2</strong></td><td>3.8</td></tr><tr><td><strong class="hot">敏捷加持</strong></td><td><strong>6.0</strong></td><td>3.8</td><td><strong>5.7</strong></td><td>3.5</td></tr><tr><td><strong class="hot">力量加持</strong></td><td><strong>5.4</strong></td><td>3.4</td><td><strong>5.2</strong></td><td>3.2</td></tr><tr><td><strong class="hot">攻速專注</strong></td><td><strong>4.5</strong></td><td>2.9</td><td><strong>約2</strong></td><td>約1.5</td></tr><tr><td><strong class="hot">暴擊專注</strong></td><td><strong>約4</strong></td><td>約2.4</td><td><strong>5.1</strong></td><td>3.0</td></tr><tr><td>極·靈活身法 (沒被打到時)</td><td>8.4</td><td>5.4</td><td>7.8</td><td>4.9</td></tr><tr><td>特攻傷害加持</td><td>0.9</td><td>0.7</td><td>-</td><td>-</td></tr></tbody></table></div>
+<ul><li>分數加總只是大略比較用，差距在1分以內可視為幾乎相同</li>
+<li><strong>特攻傷害加持和專精技能傷害提高對利姆路無效</strong><br>兩個都親自測試確認過<br>特攻傷害加持的分數，只計算模組附帶的攻擊力和主屬性</li>
+<li>極·靈活身法被打到就會消失，5秒內沒被打到會恢復<br>實戰不推薦</li>
+<li>極·傷害疊加、精英打擊、敏捷加持和料理的精英傷害、飾品的首領傷害，是<strong>彼此相加</strong>的增傷<br>一起裝得越多，每一項的效益就會稍微下降</li>
+<li>重裝流和馴鷹流、海武和團本武器，順序都一樣</li>
+<li>暴擊配裝順序也一樣，只有暴擊專注優於攻速專注</li></ul>
+<h2>團本裝備要幾件?</h2>
+<p><strong>6件</strong>最好<br>變身後用不到團本套裝效果，所以4~5件差距也很小，不用急著湊齊</p>
+<h2>武器選擇</h2>
+<ul><li>380 海武傷害比370 團本武器高<strong>約10%</strong>，屬性和模組的效益順序相同</li>
+<li>風 / 光元素加成和職業專屬詞條<strong>沒有效果</strong></li></ul>
+<p>詞條依配裝不同，寫在第3章和第4章</p>
+<h2>飾品紫詞條</h2>
+<p>打首領時<strong>4個首領傷害</strong>最好，其次是物理攻擊、攻擊速度<br>因為增傷彼此相加，如果極·傷害疊加、精英打擊、敏捷加持全部裝上，會和4個物理攻擊差不多</p>
+<h2>隊伍幻想</h2>
+<div class="tw"><table><thead><tr><th>職責</th><th>推薦</th></tr></thead><tbody><tr><td>協奏流</td><td><strong>卡特格里夫 + 蒂娜</strong></td></tr><tr><td>坦克</td><td><strong>夢現宿主 + 山賊頭目或空洞監察者</strong></td></tr></tbody></table></div>
+<ul><li>山賊頭目範圍非常大，持續也稍微久一點<br>空洞監察者範圍小，但利姆路是近戰，所以容易吃到<br>連持續時間一起算，兩者幾乎相同</li>
+<li>利姆路的元素傷害已經因為精通和幻想具現而很高，所以巴西利斯克效益低</li></ul>
+</div></details>
+<details class="ch"><summary><span class="no">6</span>心相儀</summary><div class="ch-body">
+<p>使用<strong>4號節點幻想具現</strong></p>
+<figure><a href="img/ri_simsang.webp" target="_blank" rel="noopener"><img src="img/ri_simsang.webp" alt="心相儀" width="655" height="677" loading="lazy"></a></figure>
+<h2>節點選擇</h2>
+<div class="tw"><table><thead><tr><th>要選的節點</th><th>效果</th><th>不選的節點</th></tr></thead><tbody><tr><td><strong>變身凝實</strong></td><td>變身中祈願傷害 +5%</td><td>常態幻化 (只在未變身時生效)</td></tr><tr><td><strong>連鎖</strong></td><td>每次造成傷害祈願傷害 +0.5%，最多 +5% (持續2秒)</td><td>週期 (每30秒只生效15秒)</td></tr><tr><td><strong>精煉</strong></td><td>精煉攻擊 +15%</td><td>-</td></tr><tr><td><strong>幻身增幅</strong></td><td>變身中最高屬性1.2倍，物理防禦 +30%</td><td>蓄念迸發 (要使用職業技能才會累積)</td></tr><tr><td><strong>共鳴精煉</strong></td><td>精煉攻擊 +10%</td><td>共鳴調和 (元素傷害 +3%)</td></tr><tr><td><strong>具現溢出</strong></td><td>祈願強度從3,000起，每10點元素傷害 +0.1%</td><td>-</td></tr></tbody></table></div>
+<ul><li><strong>幻身增幅</strong>會加在變身瞬間最高的屬性上<br>維爾德拉和納茲加在精通，伊戈雷烏斯加在暴擊</li>
+<li>共鳴精煉和共鳴調和傷害差距在1%以內</li>
+<li>因為<strong>具現溢出</strong>，祈願強度超過3,000後，越高傷害就持續提升</li></ul>
+<h2>使用幻想具現的理由</h2>
+<ul><li>直接提升利姆路技能的元素傷害和最高的屬性</li>
+<li>幻滅崩界只是每隔幾秒造成等同祈願強度的固定傷害，所以較低</li>
+<li>累功刻痕的攻擊力要很久才疊滿，前期較弱</li></ul>
+</div></details>
+<details class="ch"><summary><span class="no">7</span>因子和刻痕</summary><div class="ch-body">
+<p><strong>10個屬性刻痕全部選祈願傷害</strong>最好</p>
+<h2>因子</h2>
+<div class="tw"><table><thead><tr><th>因子</th><th>推薦</th></tr></thead><tbody><tr><td>靈感、奇點、職業穩態</td><td>都可以 (全是職業技能效果，變身中用不到)</td></tr><tr><td><strong>穩態</strong></td><td><strong>X1</strong> (減少受到5m內敵人的傷害)</td></tr></tbody></table></div>
+<p>比起效果，<strong>屬性刻痕欄位</strong>更重要，所以5個都用G3</p>
+<h2>屬性刻痕</h2>
+<ul><li>相同的刻痕全部相加<br>祈願傷害到第10個也還是最好</li>
+<li>洗不到祈願傷害就用<strong>物理攻擊</strong>或<strong>精煉物攻</strong></li>
+<li>職業刻痕只對職業技能有效，不要花材料</li></ul>
+</div></details>
+<details class="ch"><summary><span class="no">8</span>料理和糖漿</summary><div class="ch-body">
+<h2>料理</h2>
+<p><strong>擬態烤蝦·等級3</strong> (物理攻擊 +355，對精英以上傷害 +10%)<br>比只加物理攻擊的料理好很多</p>
+<h2>糖漿</h2>
+<p><strong>物攻敷貼藥泥·等級3</strong><br>元素糖漿和蠟燭<strong>沒有效果</strong></p>
+</div></details></div></details></section>
+<section class="cls" id="cls-frost-zhTW"><h2 class="clsh"><span class="clsico"><img src="img/cls_frost.webp" alt="" width="28" height="28"></span>冰魔導師</h2>
 <details class="guide" id="frost-zhTW"><summary><span class="gname">冰矛流</span><span class="gcls">冰魔導師</span><span class="gcount">共8章</span><span class="gby">by ear123</span><span class="gsrv">Global</span><span class="gver">12/17版 <span>(12/25)</span></span></summary><div class="gbody"><p class="credit">原文: <a href="https://docs.google.com/document/d/1qU7JklDV8-gIsovIdkoDmABx4ciAXgyiyfj0dn6dIgU/edit?tab=t.4wvaxrbtqbe9#heading=h.ncmvveax3eg8" target="_blank" rel="noopener">ear123 ↗</a></p><details class="ch"><summary><span class="no">1</span>一頁總覽</summary><div class="ch-body"><h1 id="冰矛百科--冰矛流攻略">冰矛百科 — 冰矛流攻略</h1>
 <p class="sub">原作：ear123（The Iciclepedia）・繁體中文翻譯版・S4 版本</p>
 
@@ -27504,7 +28177,231 @@ S3 可以靠真實因子讓屬性共鳴超載的維持率非常高，但 S4 心�
 </div></div></details>
 </section>
 </main><footer>各攻略版權歸原作者所有。原文發布後的版本更新可能導致內容變化。</footer></section>
-<section class="lang" data-lang="en" lang="en" hidden><header><span class="hits" title="Views" hidden></span><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><circle cx="120" cy="80" r="46"/><circle cx="70" cy="110" r="34"/><circle cx="160" cy="118" r="30"/><rect x="60" y="110" width="110" height="38" rx="19"/></g></svg><div class="wrap"><h1>Blue Protocol: Star Resonance<br>S4 Class Guides</h1><p class="lead">These guides were written in English (one in Chinese). Open the originals below.</p></div></header><main><div class="enlist"><a class="enrow" href="https://docs.google.com/document/d/1qU7JklDV8-gIsovIdkoDmABx4ciAXgyiyfj0dn6dIgU/edit?tab=t.4wvaxrbtqbe9#heading=h.ncmvveax3eg8" target="_blank" rel="noopener"><span class="gname">Icicle Spec</span><span class="gcls">Frost Mage</span><span class="gby">by ear123</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1gF6-wFAV2uGRIIs-SptUnnKYwir5rxkLLzGEdvqjkWI/edit?tab=t.0#heading=h.ly37epn6mcg9" target="_blank" rel="noopener"><span class="gname">Concerto Spec</span><span class="gcls">Beat Performer</span><span class="gby">by AceEverio &amp; June</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1RCjVxAzGEy2lMKt7MMKl4SN4xTeGGKZ9Z4Uy3Mjlqdc/edit?tab=t.ypu1dlgilmfo#heading=h.pcxyyy9z32op" target="_blank" rel="noopener"><span class="gname">Dissonance Spec</span><span class="gcls">Beat Performer</span><span class="gby">by Arti</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1b1bYs3oFUsiuzQBEBQ2DTiGeUypWWbdhx5F5upfC7DY/edit?tab=t.to8itj4q748i" target="_blank" rel="noopener"><span class="gname">Formless Spec</span><span class="gcls">Twin Striker</span><span class="gby">by NirycoMcNugget</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1-WfwfvWFddhF9IYEle4jacFdK-2ka4K9JU91_IjhgtM/" target="_blank" rel="noopener"><span class="gname">Moonstrike Spec</span><span class="gcls">Stormblade</span><span class="gby">by Elletear</span><span class="go">Open ↗</span></a><a class="enrow" href="https://www.kdocs.cn/l/clBeTqu0gc0L" target="_blank" rel="noopener"><span class="gname">Moonstrike Spec</span><span class="gcls">Stormblade</span><span class="gby">by 幺叁零吖</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1B-VkeOwb9MBVlBTbap7dnRL1e8VB_Xv6j6_nHM79A2I/edit?tab=t.p84g2j89tp0w" target="_blank" rel="noopener"><span class="gname">Iaido Slash Spec</span><span class="gcls">Stormblade</span><span class="gby">by Quan</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1S5Jp3Pr6mIV9rnmxGplk2ijBoxvlFW-UbksDiPuG0K8/edit?tab=t.ll4zdo7mxz18" target="_blank" rel="noopener"><span class="gname">Smite Spec</span><span class="gcls">Verdant Oracle</span><span class="gby">by LeMayo</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1TZ3tNhWZ46C9g0rxI8i6bC5KRhp6wLlJkFqxEoN040A/" target="_blank" rel="noopener"><span class="gname">Lifebind Spec</span><span class="gcls">Verdant Oracle</span><span class="gby">by Layla</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1i_2oGJryrwpB4FapuPTB2VqAM4CBquhD3nIWPo8vQvw/edit?tab=t.0" target="_blank" rel="noopener"><span class="gname">Skyward Spec</span><span class="gcls">Wind Knight</span><span class="gby">by whoisaqua</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1GvL8dgxkbbcOHofx6o452-q4lKwF0QsWRrDqrWKfqTk" target="_blank" rel="noopener"><span class="gname">Vanguard Spec</span><span class="gcls">Wind Knight</span><span class="gby">by Stryder</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1tiwOY_frooNwbyNtmnN_jpcGehxiJqP0-PNkkPZvg00/edit?tab=t.0" target="_blank" rel="noopener"><span class="gname">Earthfort Spec</span><span class="gcls">Heavy Guardian</span><span class="gby">by Yams</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1yBmvZRYrb1-oUlpJ06maoKdvcRWe_OwzBqqElHvBXi0/edit?tab=t.41d9lerlpbno#heading=h.vcousanf6wqi" target="_blank" rel="noopener"><span class="gname">Falconry Spec</span><span class="gcls">Marksman</span><span class="gby">by Elnath</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1yBmvZRYrb1-oUlpJ06maoKdvcRWe_OwzBqqElHvBXi0/edit?tab=t.41d9lerlpbno#heading=h.vcousanf6wqi" target="_blank" rel="noopener"><span class="gname">Wildpack Spec</span><span class="gcls">Marksman</span><span class="gby">by Elnath</span><span class="go">Open ↗</span></a></div></main><footer>All guides belong to their original authors.</footer></section>
+<section class="lang" data-lang="en" lang="en" hidden><header><span class="hits" title="Views" hidden></span><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><circle cx="120" cy="80" r="46"/><circle cx="70" cy="110" r="34"/><circle cx="160" cy="118" r="30"/><rect x="60" y="110" width="110" height="38" rx="19"/></g></svg><div class="wrap"><h1>Blue Protocol: Star Resonance<br>S4 Class Guides</h1><p class="lead">The Rimuru guide can be read right here. The class guides were written in English (one in Chinese), open the originals below.</p></div></header><main><section class="cls" id="cls-rimuru-en"><h2 class="clsh"><span class="clsico" aria-hidden="true">💧</span>Rimuru</h2>
+<details class="guide" id="rimuru-en"><summary><span class="gname">Rimuru Guide</span><span class="gcount">8 ch.</span><span class="gby">by Atriel</span><span class="gver">12/30</span></summary><div class="gbody"><p class="credit">Written by Atriel</p><details class="ch"><summary><span class="no">1</span>Getting to Know Rimuru</summary><div class="ch-body">
+<p><strong>Black Flame Dash (skill 1) and Flame Pierce make up about 80% of total damage</strong><br>Everything comes down to how often and how hard you land these two</p>
+<h2>Stats That Change When You Transform</h2>
+<div class="tw"><table><thead><tr><th>Your stat</th><th>After transforming</th></tr></thead><tbody><tr><td>Strength, Agility, Intellect 2</td><td>ATK 1</td></tr><tr><td>Endurance 1</td><td>Max HP 8</td></tr><tr><td>Haste 1%</td><td>Attack Speed 1% + Black Flame Dash CD recovery 1.5%</td></tr><tr><td>Mastery 1%</td><td>Elemental DMG of Black Flame Dash and Flame Pierce 1.85%</td></tr><tr><td>Versatility</td><td>Unchanged</td></tr></tbody></table></div>
+<h2>Skill Multipliers (T5)</h2>
+<div class="tw"><table><thead><tr><th>Skill</th><th>Multiplier</th><th>CD</th><th>When the Clone copies it</th></tr></thead><tbody><tr><td>Basic attack hit 1 / 2 / 3</td><td>1,120% / 1,344% / 2,016%</td><td>-</td><td>375% / 450% / 675%</td></tr><tr><td><strong>Black Flame Dash</strong> (skill 1)</td><td><strong>10,640%</strong></td><td>6s, 2 charges</td><td>10,640%</td></tr><tr><td><strong>Flame Pierce</strong></td><td><strong>3,640%</strong> per hit</td><td>None (enabled by cores)</td><td>3,640% per hit</td></tr><tr><td>Clone (skill 2)</td><td>-</td><td>30s, lasts 16s</td><td>-</td></tr><tr><td>Megiddo (skill 3, ultimate)</td><td>2,519.9% per hit</td><td>60s</td><td>Not copied</td></tr></tbody></table></div>
+<h2>Magicule Cores</h2>
+<p>You have 6 cores<br>Think of <strong>blue as charged cores and black as spent cores</strong></p>
+<div class="tw"><table><thead><tr><th>Action</th><th>Cores</th></tr></thead><tbody><tr><td>Basic attack through hit 3</td><td>Charges 2</td></tr><tr><td>Black Flame Dash</td><td>Spends 2</td></tr><tr><td>Flame Pierce</td><td>Spends 4</td></tr><tr><td>Megiddo</td><td>Charges all</td></tr></tbody></table></div>
+<p>Spending 8 cores with Black Flame Dash, meaning <strong>every 4 Dashes, gives you 1 Flame Pierce</strong></p>
+<h2>Skill Order</h2>
+<ol><li>Summon the <strong>Clone</strong> first, then use <strong>Black Flame Dash 2 times</strong> right away<br>The Clone copies Dash at the same multiplier, and the first Dash after summoning it refunds 1 charge</li>
+<li>Have 2 Dash charges and 4 cores ready before using the Clone</li>
+<li>Recharge cores with the 3-hit basic attack while using Dash, and once Flame Pierce lights up, save 4 cores and use it</li>
+<li>Use <strong>Megiddo</strong> <strong>after spending all 6 cores</strong> (at 0 cores)<br>All cores recharge and 50% of the CD is refunded, so you can use it <strong>every 30s</strong></li></ol>
+</div></details>
+<details class="ch"><summary><span class="no">2</span>Choosing Your Build</summary><div class="ch-body">
+<p>The Imagine you pair with Rimuru decides between a <strong>Crit build</strong> and a <strong>Mastery build</strong><br>You don't use class skills while transformed, so pick your class by the <strong>stats on its raid gear</strong></p>
+<div class="tw"><table><thead><tr><th></th><th>Crit build</th><th>Mastery build</th></tr></thead><tbody><tr><td><strong>Imagine</strong></td><td><strong>Igoreus</strong></td><td><strong>Veldora</strong> (if you don't have it, Phantom Arachnocrab or Natsu)</td></tr><tr><td><strong>370+360 final gear</strong></td><td><strong>Strongest build</strong></td><td>Lower than the Crit build</td></tr><tr><td><strong>350+340 gear</strong></td><td>About the same as the Mastery build</td><td>About the same as the Crit build</td></tr><tr><td><strong>Stats to build</strong></td><td><strong>Crit slightly above Mastery</strong>, then Haste</td><td><strong>Mastery highest</strong>, then Haste, Crit</td></tr><tr><td><strong>Recommended specs</strong></td><td><strong>Vanguard, Iaido Slash, Falconry</strong></td><td>Veldora: <strong>Vanguard, Falconry</strong><br>Natsu: <strong>Vanguard</strong></td></tr><tr><td><strong>Weapon damage option</strong></td><td><strong>Crit DMG 15%</strong></td><td><strong>Attack DMG 8%</strong></td></tr><tr><td><strong>Weapon stat options</strong></td><td><strong>Crit 6% + Mastery 6%</strong></td><td><strong>Mastery 6% + Haste 6%</strong></td></tr><tr><td><strong>How to play</strong></td><td>Drop the transformation, use Igoreus, then transform again</td><td>Stay transformed the whole time<br>Phantom Arachnocrab is used after dropping the transformation</td></tr></tbody></table></div>
+<ul><li>If you have <strong>Igoreus</strong>, see chapter 3</li>
+<li><strong>For the other Mastery builds</strong>, see chapter 4</li>
+<li>Chapter 5 onward applies to both builds</li></ul>
+<h2>Damage Difference by Build</h2>
+<p>Damage compared with Veldora as the baseline</p>
+<div class="tw"><table><thead><tr><th>Imagine</th><th>370+360 gear</th><th>350+340 gear</th></tr></thead><tbody><tr><td><strong>Igoreus</strong> (Crit build)</td><td><strong>about +4~9%</strong></td><td>about -1~+4%</td></tr><tr><td><strong>Veldora</strong> (Mastery build)</td><td>Baseline</td><td>Baseline</td></tr><tr><td><strong>Phantom Arachnocrab</strong> (Mastery build)</td><td>About the same</td><td>about 0~+4%</td></tr><tr><td><strong>Natsu</strong> (Mastery build)</td><td>about -4~-5%</td><td>about -7~-8%</td></tr></tbody></table></div>
+<ul><li>All calculated at T5 with Vanguard, a sea weapon, Tina and party buffs, over a 2~3 minute fight<br>The higher Igoreus value is with the Life Wave module, margin of error about 2%</li>
+<li>With 350+340 gear, in fights that end within 1 minute, Veldora is about 0.5~3% ahead of Igoreus</li>
+<li>Veldora assumes you <strong>use it right before transforming, then transform</strong></li></ul>
+<h2>What Both Builds Share</h2>
+<ul><li>Ignore Luck, of course</li>
+<li>Life Wave (+10%) and Imagine Manifest's Phantom Amplifier (1.2x) apply only to your <strong>single highest stat</strong></li>
+<li>Mastery directly boosts Black Flame Dash and Flame Pierce, which are about 80% of your damage</li>
+<li>Raising Haste shortens CDs and also <strong>speeds up the animations of basic attacks, Dash and Flame Pierce (cast time)</strong></li></ul>
+<h2>Won't You Run Out of Cores?</h2>
+<p>With more Haste, Dash comes back more often and spends more cores<br>But basic attacks also recharge cores faster, so <strong>you don't need to worry up to about 60% Haste</strong><br>All recommended stats keep Haste at 45% or below</p>
+</div></details>
+<details class="ch"><summary><span class="no">3</span>Crit Build (Igoreus)</summary><div class="ch-body">
+<p>Igoreus can't be used while transformed, so you <strong>drop the transformation → Igoreus → transform again right away</strong><br>The Crit increase stays after you transform</p>
+<ul><li><strong>With 370+360 final gear, Igoreus is the strongest build</strong></li>
+<li>With 350+340 gear it is about the same as Veldora<br>Veldora is slightly stronger in 1-minute fights, Igoreus in 3-minute fights<br>The lower your gear stats, the more Veldora's +89,600 matters</li></ul>
+<h2>Rotation</h2>
+<ol><li><strong>Igoreus → Transform</strong></li>
+<li><strong>Clone → Black Flame Dash 3 times → Megiddo → Black Flame Dash → Flame Pierce</strong></li>
+<li>Recharge cores with basic attacks while using Dash, and use Flame Pierce when it lights up</li>
+<li>When all 3 conditions below are met, drop the transformation and repeat from step 1</li></ol>
+<ul><li>No Flame Pierce is lit</li>
+<li>You just used Flame Pierce, so its <strong>progress is 0</strong></li>
+<li><strong>No Clone is out</strong></li></ul>
+<p>Even if Igoreus is off CD, wait for this timing<br><strong>Dropping the transformation while the Clone is out</strong> makes your damage lower than Veldora's</p>
+<h2>Stats</h2>
+<p><strong>Keep Crit slightly above Mastery</strong>, then Haste</p>
+<ul><li>If you transform right after Igoreus, Crit becomes your highest stat, so Phantom Amplifier applies to <strong>Crit</strong></li>
+<li><strong>Target stats are the same with or without Life Wave</strong><br>Life Wave follows your highest stat in real time, so it goes to Crit when you use Igoreus</li>
+<li>With 350+340 gear Mastery may be higher than Crit, just follow the table below</li>
+<li>Cutting Haste or Versatility for more Crit and Mastery lowers your damage</li></ul>
+<h3>Why Crit Stays Highest</h3>
+<p>Based on 350+340 Vanguard with Life Wave</p>
+<div class="tw"><table><thead><tr><th>Moment</th><th>Crit</th><th>Mastery</th></tr></thead><tbody><tr><td>Before Igoreus (stat window)</td><td>37%</td><td><strong>43%</strong></td></tr><tr><td>Igoreus → Transform, for 20s</td><td><strong>86%</strong></td><td>43%</td></tr><tr><td>After the Igoreus buff ends</td><td><strong>62%</strong></td><td>43%</td></tr></tbody></table></div>
+<ul><li>When you transform after Igoreus, Phantom Amplifier applies to <strong>Crit</strong>, your highest stat at that moment (Crit +14%), and it does not move to Mastery when Igoreus ends, <strong>it stays on Crit until you drop the transformation</strong></li>
+<li>So Life Wave (+10%) also stays on Crit</li>
+<li>Crit is already high enough, so with 350+340 gear Mastery can be higher in the stat window</li>
+<li>If you transform without Igoreus, both go to Mastery, so keep the order <strong>Igoreus → transform right away</strong></li></ul>
+<h2>Class</h2>
+<p><strong>Vanguard, Iaido Slash, Falconry</strong><br>The damage difference is within 1%, so pick whichever is comfortable</p>
+<h2>Weapon</h2>
+<div class="tw"><table><thead><tr><th>Weapon</th><th>Damage option</th><th>Stat options</th></tr></thead><tbody><tr><td><strong>380 Sea</strong></td><td><strong>Crit DMG 15% + PHY Boost 4%</strong></td><td><strong>Crit 6% + Mastery 6%</strong></td></tr><tr><td><strong>370 / 350 Raid</strong></td><td><strong>Crit DMG 15%</strong></td><td>-</td></tr></tbody></table></div>
+<p>Damage options rank <strong>Crit DMG 15% &gt; Attack DMG 8% &gt; ATK 8%</strong><br>Crit DMG and Attack DMG differ by about 1%, so if you already have an Attack DMG weapon, just keep it</p>
+<h2>Target Stats and Gear Tables</h2>
+<ul><li>Values shown in the stat window <strong>before using Igoreus</strong> and before transforming</li>
+<li>Based on 6 raid pieces, 4 regular accessories, and all sigils at the top tier (30%)</li>
+<li>Being off by 1~2% makes almost no difference in damage</li>
+<li>Reforges can go on any piece as long as the counts match<br>Sigils can only be swapped between pieces with the same value</li></ul>
+<details class="tg"><summary>Crit build · 370+360 gear · 380 Sea weapon</summary><div>
+<div class="tw"><table><thead><tr><th>Spec</th><th>Crit</th><th>Haste</th><th>Mastery</th><th>Versatility</th></tr></thead><tbody><tr><td>Vanguard</td><td><strong>48.8%</strong></td><td>34.8%</td><td>48.2%</td><td>28.0%</td></tr><tr><td>Iaido Slash</td><td><strong>49.2%</strong></td><td>33.7%</td><td>47.5%</td><td>31.0%</td></tr><tr><td>Falconry</td><td><strong>48.5%</strong></td><td>34.8%</td><td>47.1%</td><td>31.0%</td></tr></tbody></table></div>
+<figure><a href="img/ri_igo_jilpung_sea_en.webp" target="_blank" rel="noopener"><img src="img/ri_igo_jilpung_sea_en.webp" alt="Crit build · 370+360 gear · 380 Sea weapon" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_igo_baldo_sea_en.webp" target="_blank" rel="noopener"><img src="img/ri_igo_baldo_sea_en.webp" alt="Crit build · 370+360 gear · 380 Sea weapon" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_igo_maehwal_sea_en.webp" target="_blank" rel="noopener"><img src="img/ri_igo_maehwal_sea_en.webp" alt="Crit build · 370+360 gear · 380 Sea weapon" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>Crit build · 350+340 gear · 360 Sea weapon</summary><div>
+<p>Based on a weapon with Crit 6% + Mastery 6% stat options</p>
+<div class="tw"><table><thead><tr><th>Spec</th><th>Crit</th><th>Haste</th><th>Mastery</th><th>Versatility</th></tr></thead><tbody><tr><td>Vanguard</td><td>37.2%</td><td>30.4%</td><td>43.3%</td><td>17.2%</td></tr><tr><td>Iaido Slash</td><td>39.4%</td><td>27.3%</td><td>43.3%</td><td>19.6%</td></tr><tr><td>Falconry</td><td>39.4%</td><td>30.4%</td><td>39.3%</td><td>21.9%</td></tr></tbody></table></div>
+</div></details>
+</div></details>
+<details class="ch"><summary><span class="no">4</span>Mastery Build (Veldora, Arachnocrab, Natsu)</summary><div class="ch-body">
+<h2>Imagine</h2>
+<p><strong>Veldora</strong> is recommended, otherwise <strong>Phantom Arachnocrab</strong> or <strong>Natsu</strong><br>With 350+340 gear, Arachnocrab is also about equal to Veldora or slightly higher (up to 4%)<br>The skill order is the same as chapter 1, only Arachnocrab has its own below</p>
+<h3>Storm Dragon Veldora</h3>
+<p>Can be used even while transformed into Rimuru</p>
+<div class="tw"><table><thead><tr><th>Storm Dragon Veldora (T5)</th><th>Effect</th></tr></thead><tbody><tr><td>Just by equipping</td><td>Chosen stat +89,600</td></tr><tr><td>When used</td><td>Chosen stat +20% for 20s (80s CD)</td></tr></tbody></table></div>
+<p>Choose <strong>Mastery</strong><br>Each time you use Veldora out of combat, it cycles Crit → Haste → Luck → Mastery → Versatility</p>
+<p><strong>Use it right before your first transformation, then transform immediately</strong><br>Phantom Amplifier applies to Mastery already raised by +20%, for about 3% more damage than using it after transforming</p>
+<h3>Natsu</h3>
+<p><strong>Natsu</strong> from the previous collab can replace Veldora<br>Just equipping it gives ATK and MATK +18%, which stays while transformed</p>
+<p><strong>If both are T5, use Veldora</strong>, Natsu is a substitute when you don't have Veldora<br>If you use Natsu, <strong>Vanguard</strong> loses the least and is recommended</p>
+<ul><li><strong>Past 2 minutes, fight length barely matters</strong><br>Natsu does not overtake Veldora in longer fights</li>
+<li><strong>Veldora is even better on bosses with mechanics where you can't attack</strong><br>Such as Nappo (about 15~20s) and Denvel (1 minute or more)<br>You burst during the buff, and Veldora's CD keeps running while you can't attack</li>
+<li>Veldora gains the most when the mechanic comes <strong>right after the buff ends</strong></li>
+<li>On the other hand, Veldora loses out if you can't hit the boss while it is active<br>Time it for after the mechanic ends</li>
+<li>The lower your gear stats, the more Veldora's +89,600 matters and the wider the gap</li>
+<li>Strength and Agility given by Concerto <strong>are multiplied by ATK %, but not by your own Strength, Agility, Intellect %</strong><br>The stronger your Concerto, the better Natsu is than Imagines with Strength, Agility, Intellect +15%</li></ul>
+<h3>Phantom Arachnocrab</h3>
+<p>Mastery +89,600, and Mastery +20% when used, almost the same as Veldora (80s CD)<br>You have to drop the transformation to use it, so it is recommended when you don't have Veldora</p>
+<p><strong>Build it like Veldora, play it like Igoreus</strong></p>
+<ul><li><strong>Build</strong>: stats, weapon, target stats and gear tables are all the same as Veldora</li>
+<li><strong>Rotation</strong>: start with <strong>Arachnocrab → Transform → Clone</strong>, then follow the order in chapter 3</li>
+<li><strong>When to drop the transformation</strong>: no Flame Pierce lit, progress at 0, and no Clone out<br>Dropping it as soon as the CD is ready loses about 3% in a 2-minute fight and about 6% in a 3-minute fight</li></ul>
+<h2>Stats</h2>
+<p><strong>Mastery highest</strong>, then Haste, Crit</p>
+<ul><li>Stat value ranks <strong>Mastery &gt; Haste &gt; Crit &gt; Versatility</strong></li>
+<li>It is best to have both Life Wave and Phantom Amplifier on <strong>Mastery</strong></li></ul>
+<h2>Class</h2>
+<div class="tw"><table><thead><tr><th>Imagine</th><th>Recommended specs</th></tr></thead><tbody><tr><td>Veldora</td><td><strong>Vanguard, Falconry</strong></td></tr><tr><td>Natsu</td><td><strong>Vanguard</strong></td></tr></tbody></table></div>
+<p>With Veldora, Vanguard and Falconry are within 1% of each other, so pick whichever is comfortable</p>
+<h2>Weapon</h2>
+<div class="tw"><table><thead><tr><th>Weapon</th><th>Damage option</th><th>Stat options</th></tr></thead><tbody><tr><td><strong>380 / 360 Sea</strong></td><td><strong>Attack DMG 8% + PHY Boost 4%</strong></td><td><strong>Mastery 6% + Haste 6%</strong></td></tr><tr><td><strong>370 / 350 Raid</strong></td><td><strong>Attack DMG 8%</strong></td><td>-</td></tr></tbody></table></div>
+<p>Damage options rank <strong>Attack DMG 8% &gt; ATK 8% &gt; Crit DMG 15% &gt; main stat 6%</strong><br>If you have DMG Stack, Elite Strike and Agility Boost all equipped, Attack DMG and ATK are about the same</p>
+<h2>Target Stats and Gear Tables</h2>
+<p>The table shows target stats, the picture shows the gear per slot that reaches them</p>
+<ul><li>Based on 6 raid pieces (370 / 350), 4 regular accessories (360 / 340), all sigils at the top tier (30%), in the stat window before transforming</li>
+<li>Being off by 1~2% makes almost no difference in damage</li>
+<li>Reforges can go on any piece as long as the counts match<br>Sigils can only be swapped between pieces with the same value</li>
+<li>Vanguard raid gear already has plenty of Haste and Mastery, so fill in Crit and Versatility, while Falconry has no Mastery, so fill in Mastery and Versatility</li></ul>
+<h3>Veldora</h3>
+<ul><li>Values shown in the stat window <strong>with Storm Dragon Veldora (T5) equipped and Mastery chosen</strong><br>Excludes the 20% gained for 20s when using Veldora and the 10% from Life Wave</li>
+<li>Just make sure that <strong>Mastery is your highest stat</strong></li></ul>
+<details class="tg"><summary>370+360 gear · 380 Sea weapon</summary><div>
+<div class="tw"><table><thead><tr><th>Spec</th><th>Crit</th><th>Haste</th><th>Mastery</th><th>Versatility</th></tr></thead><tbody><tr><td>Vanguard</td><td>35.5%</td><td>43.5%</td><td><strong>61.5%</strong></td><td>38.7%</td></tr><tr><td>Falconry</td><td>39.8%</td><td>45.0%</td><td><strong>56.9%</strong></td><td>40.8%</td></tr></tbody></table></div>
+<figure><a href="img/ri_jilpung_sea_en.webp" target="_blank" rel="noopener"><img src="img/ri_jilpung_sea_en.webp" alt="370+360 gear · 380 Sea weapon" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_maehwal_sea_en.webp" target="_blank" rel="noopener"><img src="img/ri_maehwal_sea_en.webp" alt="370+360 gear · 380 Sea weapon" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>370+360 gear · 370 Raid weapon</summary><div>
+<div class="tw"><table><thead><tr><th>Spec</th><th>Crit</th><th>Haste</th><th>Mastery</th><th>Versatility</th></tr></thead><tbody><tr><td>Vanguard</td><td>36.5%</td><td>39.6%</td><td><strong>57.7%</strong></td><td>39.6%</td></tr><tr><td>Falconry</td><td>43.3%</td><td>40.8%</td><td><strong>52.0%</strong></td><td>40.8%</td></tr></tbody></table></div>
+<figure><a href="img/ri_jilpung_raid_en.webp" target="_blank" rel="noopener"><img src="img/ri_jilpung_raid_en.webp" alt="370+360 gear · 370 Raid weapon" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_maehwal_raid_en.webp" target="_blank" rel="noopener"><img src="img/ri_maehwal_raid_en.webp" alt="370+360 gear · 370 Raid weapon" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>350+340 gear · 360 Sea weapon</summary><div>
+<div class="tw"><table><thead><tr><th>Spec</th><th>Crit</th><th>Haste</th><th>Mastery</th><th>Versatility</th></tr></thead><tbody><tr><td>Vanguard</td><td>27.9%</td><td>36.3%</td><td><strong>57.2%</strong></td><td>31.4%</td></tr><tr><td>Falconry</td><td>32.3%</td><td>38.8%</td><td><strong>51.5%</strong></td><td>34.6%</td></tr></tbody></table></div>
+<figure><a href="img/ri_jilpung_sea350_en.webp" target="_blank" rel="noopener"><img src="img/ri_jilpung_sea350_en.webp" alt="350+340 gear · 360 Sea weapon" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_maehwal_sea350_en.webp" target="_blank" rel="noopener"><img src="img/ri_maehwal_sea350_en.webp" alt="350+340 gear · 360 Sea weapon" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>350+340 gear · 350 Raid weapon</summary><div>
+<div class="tw"><table><thead><tr><th>Spec</th><th>Crit</th><th>Haste</th><th>Mastery</th><th>Versatility</th></tr></thead><tbody><tr><td>Vanguard</td><td>28.7%</td><td>31.8%</td><td><strong>52.8%</strong></td><td>32.1%</td></tr><tr><td>Falconry</td><td>35.1%</td><td>33.9%</td><td><strong>46.5%</strong></td><td>34.6%</td></tr></tbody></table></div>
+<figure><a href="img/ri_jilpung_raid350_en.webp" target="_blank" rel="noopener"><img src="img/ri_jilpung_raid350_en.webp" alt="350+340 gear · 350 Raid weapon" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_maehwal_raid350_en.webp" target="_blank" rel="noopener"><img src="img/ri_maehwal_raid350_en.webp" alt="350+340 gear · 350 Raid weapon" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<h3>Natsu</h3>
+<ul><li>Without the Mastery from Veldora, the target stats change<br>Skill order, weapon options, Psychoscope, imprints, modules and food stay the same</li>
+<li>Using the Veldora gear tables as they are costs about 1% damage on Vanguard and 2~6% on Falconry</li>
+<li>Only for <strong>Falconry + Raid weapon</strong>, make <strong>Haste the highest</strong> instead of Mastery<br>The gap to Crit is small, so make sure Haste is higher than Crit</li>
+<li>With a Raid weapon, Vanguard does <strong>about 6%</strong> more damage than Falconry</li></ul>
+<details class="tg"><summary>Natsu · 370+360 gear · 380 Sea weapon</summary><div>
+<div class="tw"><table><thead><tr><th>Spec</th><th>Crit</th><th>Haste</th><th>Mastery</th><th>Versatility</th></tr></thead><tbody><tr><td>Vanguard</td><td>32.1%</td><td>40.8%</td><td><strong>53.4%</strong></td><td>35.8%</td></tr><tr><td>Falconry</td><td>39.8%</td><td>43.5%</td><td><strong>47.1%</strong></td><td>31.0%</td></tr></tbody></table></div>
+<figure><a href="img/ri_natsu_jilpung_sea_en.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_jilpung_sea_en.webp" alt="Natsu · 370+360 gear · 380 Sea weapon" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_natsu_maehwal_sea_en.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_maehwal_sea_en.webp" alt="Natsu · 370+360 gear · 380 Sea weapon" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>Natsu · 370+360 gear · 370 Raid weapon</summary><div>
+<div class="tw"><table><thead><tr><th>Spec</th><th>Crit</th><th>Haste</th><th>Mastery</th><th>Versatility</th></tr></thead><tbody><tr><td>Vanguard</td><td>33.1%</td><td>38.3%</td><td><strong>49.3%</strong></td><td>36.8%</td></tr><tr><td>Falconry</td><td>43.3%</td><td><strong>43.8%</strong></td><td>38.6%</td><td>28.0%</td></tr></tbody></table></div>
+<figure><a href="img/ri_natsu_jilpung_raid_en.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_jilpung_raid_en.webp" alt="Natsu · 370+360 gear · 370 Raid weapon" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_natsu_maehwal_raid_en.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_maehwal_raid_en.webp" alt="Natsu · 370+360 gear · 370 Raid weapon" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>Natsu · 350+340 gear · 360 Sea weapon</summary><div>
+<div class="tw"><table><thead><tr><th>Spec</th><th>Crit</th><th>Haste</th><th>Mastery</th><th>Versatility</th></tr></thead><tbody><tr><td>Vanguard</td><td>23.8%</td><td>33.3%</td><td><strong>47.0%</strong></td><td>27.9%</td></tr><tr><td>Falconry</td><td>32.3%</td><td>35.4%</td><td><strong>39.3%</strong></td><td>26.0%</td></tr></tbody></table></div>
+<figure><a href="img/ri_natsu_jilpung_sea350_en.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_jilpung_sea350_en.webp" alt="Natsu · 350+340 gear · 360 Sea weapon" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_natsu_maehwal_sea350_en.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_maehwal_sea350_en.webp" alt="Natsu · 350+340 gear · 360 Sea weapon" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+<details class="tg"><summary>Natsu · 350+340 gear · 350 Raid weapon</summary><div>
+<div class="tw"><table><thead><tr><th>Spec</th><th>Crit</th><th>Haste</th><th>Mastery</th><th>Versatility</th></tr></thead><tbody><tr><td>Vanguard</td><td>24.5%</td><td>30.1%</td><td><strong>42.5%</strong></td><td>28.6%</td></tr><tr><td>Falconry</td><td>35.1%</td><td><strong>35.8%</strong></td><td>30.6%</td><td>21.9%</td></tr></tbody></table></div>
+<figure><a href="img/ri_natsu_jilpung_raid350_en.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_jilpung_raid350_en.webp" alt="Natsu · 350+340 gear · 350 Raid weapon" width="1600" height="868" loading="lazy"></a></figure>
+<figure><a href="img/ri_natsu_maehwal_raid350_en.webp" target="_blank" rel="noopener"><img src="img/ri_natsu_maehwal_raid350_en.webp" alt="Natsu · 350+340 gear · 350 Raid weapon" width="1600" height="868" loading="lazy"></a></figure>
+</div></details>
+</div></details>
+<details class="ch"><summary><span class="no">5</span>Shared Setup</summary><div class="ch-body">
+<h2>Modules</h2>
+<p>Everyone owns different modules, so add up the scores below to compare<br><strong>Score = the damage % gained from that one effect alone</strong></p>
+<div class="tw"><table><thead><tr><th>Module</th><th>Mastery build Lv6</th><th>Mastery build Lv5</th><th>Crit build Lv6</th><th>Crit build Lv5</th></tr></thead><tbody><tr><td><strong class="hot">DMG Stack</strong> (keeping 4 stacks)</td><td><strong>11.2</strong></td><td>7.1</td><td><strong>10.6</strong></td><td>6.6</td></tr><tr><td><strong class="hot">Life Wave</strong></td><td><strong>7.3</strong></td><td>4.5</td><td><strong>9.2</strong></td><td>5.5</td></tr><tr><td><strong class="hot">Elite Strike</strong> (elites, bosses)</td><td><strong>6.5</strong></td><td>4.0</td><td><strong>6.2</strong></td><td>3.8</td></tr><tr><td><strong class="hot">Agility Boost</strong></td><td><strong>6.0</strong></td><td>3.8</td><td><strong>5.7</strong></td><td>3.5</td></tr><tr><td><strong class="hot">Strength Boost</strong></td><td><strong>5.4</strong></td><td>3.4</td><td><strong>5.2</strong></td><td>3.2</td></tr><tr><td><strong class="hot">Attack SPD</strong></td><td><strong>4.5</strong></td><td>2.9</td><td><strong>about 2</strong></td><td>about 1.5</td></tr><tr><td><strong class="hot">Crit Focus</strong></td><td><strong>about 4</strong></td><td>about 2.4</td><td><strong>5.1</strong></td><td>3.0</td></tr><tr><td>Agile (while not getting hit)</td><td>8.4</td><td>5.4</td><td>7.8</td><td>4.9</td></tr><tr><td>Special Attack</td><td>0.9</td><td>0.7</td><td>-</td><td>-</td></tr></tbody></table></div>
+<ul><li>Added scores are for rough comparison, treat a gap within 1 point as about equal</li>
+<li><strong>Special Attack and Expertise Skill Damage Increase do not apply to Rimuru</strong><br>I measured both myself to confirm<br>The Special Attack score only counts the ATK and main stat that come with the module</li>
+<li>Agile disappears when you get hit and comes back after 5s without being hit<br>Not recommended in real fights</li>
+<li>DMG Stack, Elite Strike and Agility Boost are damage increases that <strong>add together</strong> with elite DMG from food and boss DMG from accessories<br>The more you use together, the less each one is worth</li>
+<li>The order is the same for Vanguard and Falconry, and for Sea and Raid weapons</li>
+<li>The Crit build has the same order, except Crit Focus is better than Attack SPD</li></ul>
+<h2>How Many Raid Pieces?</h2>
+<p><strong>6 pieces</strong> is best<br>Raid set effects don't work while transformed, so 4~5 pieces is only slightly worse and there is no need to rush</p>
+<h2>Choosing a Weapon</h2>
+<ul><li>The 380 Sea weapon does <strong>about 10%</strong> more damage than the 370 Raid weapon, and the stat and module rankings are the same</li>
+<li>Wind / Light Bonus and class-specific options have <strong>no effect</strong></li></ul>
+<p>Options differ by build, see chapters 3 and 4</p>
+<h2>Accessory Purple Stats</h2>
+<p>For bosses, <strong>4x Boss DMG</strong> is best, followed by ATK, then Attack Speed<br>Damage increases add together, so with DMG Stack, Elite Strike and Agility Boost all equipped it ends up close to 4x ATK</p>
+<h2>Party Imagines</h2>
+<div class="tw"><table><thead><tr><th>Role</th><th>Recommended</th></tr></thead><tbody><tr><td>Concerto</td><td><strong>Kartgriff + Tina</strong></td></tr><tr><td>Tank</td><td><strong>Dream Manifestor + Brigand Leader or Void Watcher</strong></td></tr></tbody></table></div>
+<ul><li>Brigand Leader covers a very wide area and lasts slightly longer<br>Void Watcher covers a small area, but Rimuru is melee so it is easy to receive<br>Counting duration, the two are about equal</li>
+<li>Basilisk has low value because Rimuru's elemental DMG is already high from Mastery and Imagine Manifest</li></ul>
+</div></details>
+<details class="ch"><summary><span class="no">6</span>Psychoscope</summary><div class="ch-body">
+<p>Use <strong>node 4, Imagine Manifest</strong></p>
+<figure><a href="img/ri_simsang.webp" target="_blank" rel="noopener"><img src="img/ri_simsang.webp" alt="Psychoscope" width="655" height="677" loading="lazy"></a></figure>
+<h2>Node Choices</h2>
+<div class="tw"><table><thead><tr><th>Node to take</th><th>Effect</th><th>Node to skip</th></tr></thead><tbody><tr><td><strong>Solid Shift</strong></td><td>Oath DMG +5% while transformed</td><td>Steady Form (only works while not transformed)</td></tr><tr><td><strong>Chain</strong></td><td>Oath DMG +0.5% each time you deal damage, up to +5% (lasts 2s)</td><td>Cycle (active only 15s out of every 30s)</td></tr><tr><td><strong>Refine</strong></td><td>Refined ATK +15%</td><td>-</td></tr><tr><td><strong>Phantom Amplifier</strong></td><td>Highest stat x1.2 and Armor +30% while transformed</td><td>Charged Burst (only builds up from class skills)</td></tr><tr><td><strong>Resonance Refinement</strong></td><td>Refined ATK +10%</td><td>Resonance Harmony (elemental DMG +3%)</td></tr><tr><td><strong>Manifest Overflow</strong></td><td>From 3,000 Oath Strength, elemental DMG +0.1% per 10</td><td>-</td></tr></tbody></table></div>
+<ul><li><strong>Phantom Amplifier</strong> applies to your highest stat at the moment you transform<br>Mastery for Veldora and Natsu, Crit for Igoreus</li>
+<li>Resonance Refinement and Resonance Harmony are within 1% of each other</li>
+<li>Because of <strong>Manifest Overflow</strong>, damage keeps rising the further Oath Strength goes past 3,000</li></ul>
+<h2>Why Imagine Manifest</h2>
+<ul><li>It directly raises the elemental DMG of Rimuru's skills and your highest stat</li>
+<li>Disillusion Worldbreak only deals fixed damage based on Oath Strength every few seconds, so it is lower</li>
+<li>Cumulative Engraving takes a long time to stack ATK, so it is weak early on</li></ul>
+</div></details>
+<details class="ch"><summary><span class="no">7</span>Factors and Imprints</summary><div class="ch-body">
+<p>It is best to fill <strong>all 10 Attribute Imprints with Oath DMG</strong></p>
+<h2>Factors</h2>
+<div class="tw"><table><thead><tr><th>Factor</th><th>Recommended</th></tr></thead><tbody><tr><td>Inspiration, Singularity, Class Stasis</td><td>Anything (all affect class skills, which you don't use while transformed)</td></tr><tr><td><strong>Stasis</strong></td><td><strong>X1</strong> (reduces damage taken from enemies within 5m)</td></tr></tbody></table></div>
+<p>The <strong>Attribute Imprint slots</strong> matter more than the effects, so make all 5 of them G3</p>
+<h2>Attribute Imprints</h2>
+<ul><li>Identical imprints all add together<br>Oath DMG is still the best even for the 10th</li>
+<li>If you can't roll Oath DMG, use <strong>ATK</strong> or <strong>Refined ATK</strong></li>
+<li>Class Imprints only affect class skills, so don't spend materials on them</li></ul>
+</div></details>
+<details class="ch"><summary><span class="no">8</span>Food and Serums</summary><div class="ch-body">
+<h2>Food</h2>
+<p><strong>Mimetic Grilled Shrimp Lv.3</strong> (ATK +355, DMG to elites and above +10%)<br>Much better than food that only raises ATK</p>
+<h2>Serums</h2>
+<p><strong>ATK Poultice Lv.3</strong><br>Elemental serums and candles have <strong>no effect</strong></p>
+</div></details></div></details></section>
+<div class="enlist"><a class="enrow" href="https://docs.google.com/document/d/1qU7JklDV8-gIsovIdkoDmABx4ciAXgyiyfj0dn6dIgU/edit?tab=t.4wvaxrbtqbe9#heading=h.ncmvveax3eg8" target="_blank" rel="noopener"><span class="gname">Icicle Spec</span><span class="gcls">Frost Mage</span><span class="gby">by ear123</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1gF6-wFAV2uGRIIs-SptUnnKYwir5rxkLLzGEdvqjkWI/edit?tab=t.0#heading=h.ly37epn6mcg9" target="_blank" rel="noopener"><span class="gname">Concerto Spec</span><span class="gcls">Beat Performer</span><span class="gby">by AceEverio &amp; June</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1RCjVxAzGEy2lMKt7MMKl4SN4xTeGGKZ9Z4Uy3Mjlqdc/edit?tab=t.ypu1dlgilmfo#heading=h.pcxyyy9z32op" target="_blank" rel="noopener"><span class="gname">Dissonance Spec</span><span class="gcls">Beat Performer</span><span class="gby">by Arti</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1b1bYs3oFUsiuzQBEBQ2DTiGeUypWWbdhx5F5upfC7DY/edit?tab=t.to8itj4q748i" target="_blank" rel="noopener"><span class="gname">Formless Spec</span><span class="gcls">Twin Striker</span><span class="gby">by NirycoMcNugget</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1-WfwfvWFddhF9IYEle4jacFdK-2ka4K9JU91_IjhgtM/" target="_blank" rel="noopener"><span class="gname">Moonstrike Spec</span><span class="gcls">Stormblade</span><span class="gby">by Elletear</span><span class="go">Open ↗</span></a><a class="enrow" href="https://www.kdocs.cn/l/clBeTqu0gc0L" target="_blank" rel="noopener"><span class="gname">Moonstrike Spec</span><span class="gcls">Stormblade</span><span class="gby">by 幺叁零吖</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1B-VkeOwb9MBVlBTbap7dnRL1e8VB_Xv6j6_nHM79A2I/edit?tab=t.p84g2j89tp0w" target="_blank" rel="noopener"><span class="gname">Iaido Slash Spec</span><span class="gcls">Stormblade</span><span class="gby">by Quan</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1S5Jp3Pr6mIV9rnmxGplk2ijBoxvlFW-UbksDiPuG0K8/edit?tab=t.ll4zdo7mxz18" target="_blank" rel="noopener"><span class="gname">Smite Spec</span><span class="gcls">Verdant Oracle</span><span class="gby">by LeMayo</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1TZ3tNhWZ46C9g0rxI8i6bC5KRhp6wLlJkFqxEoN040A/" target="_blank" rel="noopener"><span class="gname">Lifebind Spec</span><span class="gcls">Verdant Oracle</span><span class="gby">by Layla</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1i_2oGJryrwpB4FapuPTB2VqAM4CBquhD3nIWPo8vQvw/edit?tab=t.0" target="_blank" rel="noopener"><span class="gname">Skyward Spec</span><span class="gcls">Wind Knight</span><span class="gby">by whoisaqua</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1GvL8dgxkbbcOHofx6o452-q4lKwF0QsWRrDqrWKfqTk" target="_blank" rel="noopener"><span class="gname">Vanguard Spec</span><span class="gcls">Wind Knight</span><span class="gby">by Stryder</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1tiwOY_frooNwbyNtmnN_jpcGehxiJqP0-PNkkPZvg00/edit?tab=t.0" target="_blank" rel="noopener"><span class="gname">Earthfort Spec</span><span class="gcls">Heavy Guardian</span><span class="gby">by Yams</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1yBmvZRYrb1-oUlpJ06maoKdvcRWe_OwzBqqElHvBXi0/edit?tab=t.41d9lerlpbno#heading=h.vcousanf6wqi" target="_blank" rel="noopener"><span class="gname">Falconry Spec</span><span class="gcls">Marksman</span><span class="gby">by Elnath</span><span class="go">Open ↗</span></a><a class="enrow" href="https://docs.google.com/document/d/1yBmvZRYrb1-oUlpJ06maoKdvcRWe_OwzBqqElHvBXi0/edit?tab=t.41d9lerlpbno#heading=h.vcousanf6wqi" target="_blank" rel="noopener"><span class="gname">Wildpack Spec</span><span class="gcls">Marksman</span><span class="gby">by Elnath</span><span class="go">Open ↗</span></a></div></main><footer>All guides belong to their original authors.</footer></section>
 <script>
 {
 const KEY='bpsr-lang';
